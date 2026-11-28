@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.169](#v1-1-169)** — 2026-11-28
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.168](#v1-1-168)** — 2026-11-28
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.167](#v1-1-167)** — 2026-11-28
@@ -405,6 +407,40 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-169"></a>
+## 1.1.169 — 2026-11-28
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### For testers: recording
+
+This build writes more to the log when you record, so we can see why a take could not be inserted ("These takes
+could not be read back"). It logs the audio devices and sample rates at the start of a take, each take file as it
+was written, your answer to any sample-rate question, and the reason a take was not inserted.
+
+To help us:
+
+1. Set up Audio I/O as you had it, arm two tracks and choose an input for each in the track header's In box.
+2. Press Record, then Play. Record about 10 seconds, then Stop.
+3. Insert the takes. If a sample-rate question appears, note its text and which button you pressed.
+4. Choose Help > Log File..., and send us `soundBlade.log` with your note.
+
+### Fixed
+
+- **Ctrl-click and Option-click on a track's M, S and R buttons work again.** Ctrl-click acts on every selected
+  track and Option-click on every track in the Edit Group. The click used to clear the track selection first, so
+  Ctrl-click acted on one track only.
+
+### Changed
+
+- **Clearer tooltips** for the M, S and R buttons, and for Enable SRC and Process at EDL Rate in Audio I/O Settings.
+
+Everything in 1.1.168 is included.
+
+[Back to the list of versions](#versions)
 
 ---
 
