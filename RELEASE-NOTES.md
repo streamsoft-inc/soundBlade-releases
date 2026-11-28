@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.167](#v1-1-167)** — 2026-11-28
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.166](#v1-1-166)** — 2026-11-27
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.165](#v1-1-165)** — 2026-11-26
@@ -401,6 +403,50 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-167"></a>
+## 1.1.167 — 2026-11-28
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **The Default CrossFade is applied exactly as saved.** Each half keeps its own duration, fade type (Root-cosine
+  included) and % Overlap, and the Edit Pt Offset is applied. A Root-cosine 0.020 s default with Out 0 %, In 0 % and
+  an offset of -0.020 s now gives both fades over the 20 ms before the edit point, wherever a cross-fade is made:
+  Create CrossFade, insert and replace edits, paste, a recorded take, and recalling the default in Edit Fade Mode. It
+  used to come out as a butt splice.
+- **Delete and ripple cross-fades the join** with the Default CrossFade, each side running on into the audio that
+  was deleted. It used to leave a butt splice.
+- **Edit Fade Mode: Auto Zoom zooms when you tick it.** It used to wait for the next edit.
+- **Edit Fade Mode: zooming keeps the edit point where it is on screen.** If it still jumps, please send the log
+  (Help > Log File...): each zoom in Edit Fade Mode now writes an "EFM zoom" line.
+- **Several processing fixes from a code review**: a render with a missing sound file refuses and names it; an export
+  is written under a temporary name and only renamed once it has finished, so a failed or cancelled export leaves no
+  partial file; a failed set of one-file-per-track exports deletes what it wrote; a track with no name exports as
+  "Track N"; a dropped recording block is written as silence; Album View joins wait for the songs' plug-in latency.
+- **Release builds guard against invalid numbers** reliably again (a meter or loudness figure that was never
+  measured could read 0 in a Release build).
+
+### Changed
+
+- **Edit Fade Mode remembers its ticks** (Audition Both, Nudge Auto Audition, Lock Sound, Ripple Till Black, Align
+  Fades, Auto Zoom, Defer In Fade) for the next session and every EDL. **Audition Both is on by default.**
+- **The clip title bar is very lightly tinted**, so the waveform peaks show through it. The clip name tag stays
+  solid, and the bar is still where you click to select a clip.
+- **Process at EDL Rate** (Audio I/O Settings, under Enable SRC): plays every EDL at its own sample rate and converts
+  once, after the master, to the interface's rate. Playback only: recording is refused while it converts, and
+  exports are not affected. The EDL's sample-rate button shows the conversion in green ("352.8 > 96k").
+- **Enable SRC moved to Audio I/O Settings** and is now app-wide.
+- **CPU meter** to the right of the Project window's logo: how much of real time the playback thread uses.
+- **Tracks Not Free** offers **At End** beside New Tracks.
+- **Measure leaves out the Desk fader and polarity**, on every render type: it reports the delivery's loudness.
+
+Everything in 1.1.166 is included.
+
+[Back to the list of versions](#versions)
 
 ---
 
