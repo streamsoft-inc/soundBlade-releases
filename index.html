@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-169"><span class="v">1.1.169</span><span class="d">2026-11-28</span></a></li>
 <li><a href="#v1-1-168"><span class="v">1.1.168</span><span class="d">2026-11-28</span></a></li>
 <li><a href="#v1-1-167"><span class="v">1.1.167</span><span class="d">2026-11-28</span></a></li>
 <li><a href="#v1-1-166"><span class="v">1.1.166</span><span class="d">2026-11-27</span></a></li>
@@ -200,6 +201,15 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-169"><h2>1.1.169 <span class="date">2026-11-28</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>For testers: recording</h3>
+<p>This build writes more to the log when you record, so we can see why a take could not be inserted ("These takes could not be read back"). It logs the audio devices and sample rates at the start of a take, each take file as it was written, your answer to any sample-rate question, and the reason a take was not inserted.</p>
+<p>To help us:</p>
+<p>1. Set up Audio I/O as you had it, arm two tracks and choose an input for each in the track header's In box. 2. Press Record, then Play. Record about 10 seconds, then Stop. 3. Insert the takes. If a sample-rate question appears, note its text and which button you pressed. 4. Choose Help &gt; Log File..., and send us <code>soundBlade.log</code> with your note.</p>
+<h3>Fixed</h3>
+<ul><li><p><strong>Ctrl-click and Option-click on a track's M, S and R buttons work again.</strong> Ctrl-click acts on every selected track and Option-click on every track in the Edit Group. The click used to clear the track selection first, so Ctrl-click acted on one track only.</p></li></ul>
+<h3>Changed</h3>
+<ul><li><p><strong>Clearer tooltips</strong> for the M, S and R buttons, and for Enable SRC and Process at EDL Rate in Audio I/O Settings.</p></li></ul>
+<p>Everything in 1.1.168 is included.</p></details></section>
 <section id="v1-1-168"><h2>1.1.168 <span class="date">2026-11-28</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
 <ul><li><strong>Edit Fade Mode: Space plays both sides of the edit.</strong> Space now does what the panel's Play button does: with Audition Both ticked it plays the Out and In fades together, with a roll either side. It used to play from the edit point onwards, so the Out side was never heard and Audition Both made no difference. An Edit Point you click in a lane still plays from there.</li><li><strong>Only you change the Default Fades.</strong> Opening a legacy soundBlade HD EDL used to overwrite (and save) the Default CrossFade with that EDL's own. It no longer does: a default changes only when you save one.</li><li><strong>The Text View follows Settings at once.</strong> Changing its density or font size in Application Settings &gt; Editing Tools updates every open Text View immediately, not at the next resize.</li><li><p><strong>The Text View's bottom edge can be dragged again</strong> to change its height (the cursor now changes over it).</p></li></ul>
 <h3>Changed</h3>
