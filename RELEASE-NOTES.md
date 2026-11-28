@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.168](#v1-1-168)** — 2026-11-28
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.167](#v1-1-167)** — 2026-11-28
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.166](#v1-1-166)** — 2026-11-27
@@ -403,6 +405,41 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-168"></a>
+## 1.1.168 — 2026-11-28
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **Edit Fade Mode: Space plays both sides of the edit.** Space now does what the panel's Play button does: with
+  Audition Both ticked it plays the Out and In fades together, with a roll either side. It used to play from the
+  edit point onwards, so the Out side was never heard and Audition Both made no difference. An Edit Point you click
+  in a lane still plays from there.
+- **Only you change the Default Fades.** Opening a legacy soundBlade HD EDL used to overwrite (and save) the Default
+  CrossFade with that EDL's own. It no longer does: a default changes only when you save one.
+- **The Text View follows Settings at once.** Changing its density or font size in Application Settings > Editing
+  Tools updates every open Text View immediately, not at the next resize.
+- **The Text View's bottom edge can be dragged again** to change its height (the cursor now changes over it).
+
+### Changed
+
+- **Edit Fade Mode: Auto Zoom starts unticked.** Once you tick or untick it, your choice is remembered.
+- **Fades stop at the clip title bar** instead of being drawn over it, and the title bar has a thin border.
+
+### Setting your Default CrossFade
+
+To make a cross-fade your default, set it up in Edit Fade Mode, click **Save...**, leave **Name** empty and choose
+**DefaultCrossFade** from the menu, then **Save**. Every new cross-fade then gets exactly those settings: each
+side's duration, fade type and % Overlap, and the Edit Pt Offset. A name typed in the Name field saves an ordinary
+Fade Library fade instead of the default.
+
+Everything in 1.1.167 is included.
+
+[Back to the list of versions](#versions)
 
 ---
 
