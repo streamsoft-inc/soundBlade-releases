@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.171](#v1-1-171)** — 2026-11-29
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.170](#v1-1-170)** — 2026-11-29
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.169](#v1-1-169)** — 2026-11-28
@@ -409,6 +411,25 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-171"></a>
+## 1.1.171 — 2026-11-29
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Project window title bar.** A saved Project shows its folder's icon next to its name. Drag it to take the
+  Project file to Finder, Mail and so on; right-click, Ctrl-click or Cmd-click shows the path menu (the file and
+  each folder above it), and choosing one shows it in Finder.
+- **Audio I/O Settings.** The "Monitor output" line is larger, and a new **Audio MIDI Setup...** button, to the
+  right of Assign Speakers..., opens Apple's Audio MIDI Setup.
+
+Everything in 1.1.170 is included.
+
+[Back to the list of versions](#versions)
 
 ---
 
