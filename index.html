@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-170"><span class="v">1.1.170</span><span class="d">2026-11-29</span></a></li>
 <li><a href="#v1-1-169"><span class="v">1.1.169</span><span class="d">2026-11-28</span></a></li>
 <li><a href="#v1-1-168"><span class="v">1.1.168</span><span class="d">2026-11-28</span></a></li>
 <li><a href="#v1-1-167"><span class="v">1.1.167</span><span class="d">2026-11-28</span></a></li>
@@ -201,6 +202,13 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-170"><h2>1.1.170 <span class="date">2026-11-29</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><strong>Record at the input device's rate, with the monitor on another device.</strong> Recording follows the input interface's own clock while you monitor on a different device; the conversion delay is measured while running and the take is placed accordingly.</li><li><strong>Gain ruler reads headroom in dB.</strong></li><li><strong>Remove Panner / Restore Panner</strong> on the track menu. The pan setting is kept when removed.</li><li><p><strong>Muted segments are shown.</strong> A track's M button is outlined in orange while any of its segments is muted, and right-click on the track offers Select Muted Segments.</p></li></ul>
+<h3>Edit Fade Mode and editing</h3>
+<ul><li><strong>Cmd+Return</strong> closes Edit Fade Mode with OK.</li><li><strong>Find &amp; Set Points</strong> deselects its clip, so Backspace ripples as expected.</li><li><strong>Delete between cross-fades</strong> no longer leaves a scrap of the cross-fade lead.</li><li>A fade pinned at a clip edge keeps its place only when the edge has no room to move.</li><li><p>The Overlap square no longer jumps off the length dot.</p></li></ul>
+<h3>Other</h3>
+<ul><li>The Project window shows its file's icon in the title bar.</li><li><p>An ADM's declared loudness is read at any bit depth.</p></li></ul>
+<p>Everything in 1.1.169 is included.</p></details></section>
 <section id="v1-1-169"><h2>1.1.169 <span class="date">2026-11-28</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>For testers: recording</h3>
 <p>This build writes more to the log when you record, so we can see why a take could not be inserted ("These takes could not be read back"). It logs the audio devices and sample rates at the start of a take, each take file as it was written, your answer to any sample-rate question, and the reason a take was not inserted.</p>
 <p>To help us:</p>
