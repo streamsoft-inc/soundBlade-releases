@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.170](#v1-1-170)** — 2026-11-29
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.169](#v1-1-169)** — 2026-11-28
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.168](#v1-1-168)** — 2026-11-28
@@ -407,6 +409,40 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-170"></a>
+## 1.1.170 — 2026-11-29
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Record at the input device's rate, with the monitor on another device.** Recording follows the input
+  interface's own clock while you monitor on a different device; the conversion delay is measured while running
+  and the take is placed accordingly.
+- **Gain ruler reads headroom in dB.**
+- **Remove Panner / Restore Panner** on the track menu. The pan setting is kept when removed.
+- **Muted segments are shown.** A track's M button is outlined in orange while any of its segments is muted, and
+  right-click on the track offers Select Muted Segments.
+
+### Edit Fade Mode and editing
+
+- **Cmd+Return** closes Edit Fade Mode with OK.
+- **Find & Set Points** deselects its clip, so Backspace ripples as expected.
+- **Delete between cross-fades** no longer leaves a scrap of the cross-fade lead.
+- A fade pinned at a clip edge keeps its place only when the edge has no room to move.
+- The Overlap square no longer jumps off the length dot.
+
+### Other
+
+- The Project window shows its file's icon in the title bar.
+- An ADM's declared loudness is read at any bit depth.
+
+Everything in 1.1.169 is included.
+
+[Back to the list of versions](#versions)
 
 ---
 
