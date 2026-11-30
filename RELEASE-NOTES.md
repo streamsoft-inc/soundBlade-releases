@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.172](#v1-1-172)** — 2026-11-30
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.171](#v1-1-171)** — 2026-11-29
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.170](#v1-1-170)** — 2026-11-29
@@ -411,6 +413,56 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-172"></a>
+## 1.1.172 — 2026-11-30
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **The EDL follows Assign Speakers, as the Preview and the Player do.** With speakers assigned for your output device in
+  Audio I/O Settings, the EDL's monitor routes each speaker to the output you chose, whatever map the EDL was saved with.
+  This fixes Lss / Rss coming out the wide speakers (and the rest of the layout shifted, with nothing in the top rears) on a
+  device whose wiring is not in SMPTE order. Only a **named layout** you picked for the EDL keeps its own map; a layout the
+  wiring cannot carry keeps the EDL's own outputs while the device has them. Assign Speakers is saved per application: set
+  it in soundBlade's Audio I/O Settings as well as the Player's.
+- **The Desk has six plug-in rows**: three bus-wide (rows 1 to 3) and three pair rows (rows 4 to 6). The Album Bus has the same
+  six. A Desk saved before this loses its old pair-row plug-ins.
+  - **Right-click a plug-in > Move Plug-in Up / Move Plug-in Down** moves it one row, within its kind: bus-wide rows with
+    bus-wide, pair rows with pair rows. A pair row moves with all its cells. It is greyed while playing.
+  - A **Plug-ins** triangle in the Desk window hides the plug-in rows, so the meters have the window.
+- **Export DDP asks before converting.** A DDP is always 44.1 kHz / 16 bit. From an EDL at any other rate you are now told it
+  will be sample-rate converted and dithered, and can cancel.
+- **Dropping several files** has a third choice, **Append to Multiple Tracks**: each file goes on its own track, one under
+  the next, at the end of that track's audio. The new clips are selected afterwards, and clips take the file's own name.
+- **A WAVE file with no .wav name** (no extension, or named like `Wave.1`) can be dropped or opened: it is recognised by what
+  is inside it.
+- **Copying a plug-in** with Cmd-C and pasting it with Cmd-V into another EDL or a new Project now works, and a plug-in shared
+  across an Edit Group pastes as one shared plug-in.
+- **Auro-Cx is not supported at this time.** The app says so and does not add the file.
+- **The Preview** (also in the Player):
+  - The time display moved to the button row between the file buttons and the transport. Triangles on the Overview, the
+    Measurement and the album close each one; everything to its right moves left and the meters centre.
+  - The Monitor meters match the Desk meters in width, height and type, and the Solo / Mute letters show on narrow buttons.
+  - The Monitor menu offers Auro's configurations for every file; one your Assign Speakers map cannot carry shows greyed, and
+    a layout the map cannot carry uses its own outputs, which you set in Monitor > Speaker Layout.
+  - **Streamed files** (Artist Connection) show their sample rate, bit depth, channels and length in the file list instead of
+    only "streaming". The library's first row can be selected, an Auro file shows the Auro logo, and a double-click says
+    "<name> added to File List, click AC to switch".
+
+Everything in 1.1.171 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Whether a device with a non-SMPTE wiring now plays 7.1.4 and 9.1.6 EDLs to the right speakers, with Assign Speakers set.
+- Whether Move Plug-in Up / Down leaves the sound as expected, and whether a moved plug-in keeps its settings.
+
+[Back to the list of versions](#versions)
 
 ---
 
