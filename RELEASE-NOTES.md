@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.173](#v1-1-173)** — 2026-12-01
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.172](#v1-1-172)** — 2026-11-30
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.171](#v1-1-171)** — 2026-11-29
@@ -413,6 +415,39 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-173"></a>
+## 1.1.173 — 2026-12-01
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Input monitoring.** A record-armed track's input is now heard. A new **A** button sits under M on the track's record row (the In
+  box is narrower to make room).
+  - **A (Auto, the default):** you hear the input while the track is armed and the transport is stopped, and while recording;
+    otherwise you hear playback.
+  - **I (Input):** click the button to light it: you hear the input whenever the track is armed, playing included.
+  - Monitoring only: it is never recorded into the take or an export. While playing or recording it goes through the track's
+    volume, mute / solo and output, and is heard without the EDL's plug-in delay; with the transport stopped it goes straight
+    to the monitor (the Desk strip and master chain are not in that path).
+  - Option-click acts on the track's Edit Group, Ctrl-click on the selected tracks. The setting is saved in the EDL.
+  - Not heard when the input device and the EDL run at different sample rates, nor from an M channel.
+- **Tools > ARA Test...** (hold Ctrl at launch to show the Tools menu in a release build) hosts one ARA plug-in on a sound file,
+  with a Render Test, as a first check of ARA hosting. It is a test window only; nothing is added to the EDL.
+
+Everything in 1.1.172 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Whether you hear the armed input before Record and during it, with Auto and with Input, on your interface.
+- Whether the delay of the monitored input is acceptable for what you need (it is one device buffer plus the engine's).
+
+[Back to the list of versions](#versions)
 
 ---
 
