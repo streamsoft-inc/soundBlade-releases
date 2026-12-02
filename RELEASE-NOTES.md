@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.174](#v1-1-174)** — 2026-12-02
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.173](#v1-1-173)** — 2026-12-01
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.172](#v1-1-172)** — 2026-11-30
@@ -415,6 +417,49 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-174"></a>
+## 1.1.174 — 2026-12-02
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Auto-Save.** Application Settings > General > Auto-Save: Off (the default), 1, 5 or 10 minutes. It saves the open
+  Project exactly as Save Project does, backups included, and only when something has changed. It never saves while
+  playing or recording, while a dialog is open or a mouse button is down, during an Edit Fade Mode session or a background
+  job, nor a Project that has never been saved or one opened from a backup.
+- **Auro's configurations in every speaker layout menu**: the EDL's Monitor (Speaker Layout) dialog, its Source menu and
+  dialog, and the Preview's Speaker Layout dialog, for every EDL and file.
+- **A track's output menu names the real output.** Each speaker shows the device output it actually plays on through your
+  Assign Speakers map (or "folded into <layout>", "Binaural", "no output"). It used to show the Source speaker's number,
+  which was wrong on a device not wired in SMPTE order.
+
+### Fixed
+
+- **Crash changing the sample rate of the interface** (for example a Metric Halo from 96 to 192 kHz) with Audio I/O
+  Settings open, when the input and output are separate devices and "Input device sets the rate" is ticked. soundBlade now
+  reopens both devices at the new rate. If it still goes wrong, please send Help > Log File...
+- **Crash in the Test Suite** when it opened the recorder.
+- **A multichannel file dropped or opened into an EDL follows the EDL's Monitor layout**, as in the Player: a file that does
+  not say what its channels are, with the same channel count as the Monitor layout, takes that layout's speaker names in its
+  order (Film order too). A 9.1.4 or 9.1.6 file no longer puts its wides on the top middles. A file wider than 10 channels
+  is no longer split into a 7.1.2 bed and objects; one that matches no layout stays Ch 1..N.
+- **Input monitoring with the transport stopped now honours Solo.**
+
+Everything in 1.1.173 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Whether changing your interface's rate with Audio I/O Settings open now works without a crash.
+- Whether a 9.1.x file dropped into a new EDL with a 9.1.x Monitor plays on the right speakers.
+- Whether Auto-Save ever gets in your way.
+
+[Back to the list of versions](#versions)
 
 ---
 
