@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-175"><span class="v">1.1.175</span><span class="d">2026-12-02</span></a></li>
 <li><a href="#v1-1-174"><span class="v">1.1.174</span><span class="d">2026-12-02</span></a></li>
 <li><a href="#v1-1-173"><span class="v">1.1.173</span><span class="d">2026-12-01</span></a></li>
 <li><a href="#v1-1-172"><span class="v">1.1.172</span><span class="d">2026-11-30</span></a></li>
@@ -206,6 +207,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-175"><h2>1.1.175 <span class="date">2026-12-02</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><strong>Audio I/O Settings: separate Input and Output rate and buffer rows.</strong> With the input and output on two devices and "Input device sets the rate" ticked, the rows read <strong>Input sample rate</strong> and <strong>Input buffer size</strong>, and two new rows set the monitor output's <strong>Output sample rate</strong> and <strong>Output buffer size</strong>. Each output device remembers its own choice, and every Project window reopens its pair with them. The old "Monitor output: ... Hz" line is gone.</li><li><p><strong>The Speaker Layout dialog chooses the layout and the naming only.</strong> Outputs are set in <strong>Assign Speakers</strong>, which the dialog now opens with a button. The output rows, Order, Incremental Outputs, saved names and Custom are gone from the Preview's and the EDL's dialogs and from Project Settings. The Source Channels dialog and the EDL's Source Layout dialog keep their rows, because they describe the material.</p></li></ul>
+<h3>Changed</h3>
+<ul><li><p>EDLs no longer save a speaker map or named layouts; older projects open normally and their saved maps are ignored. Your Assign Speakers map decides which outputs the speakers play on.</p></li></ul>
+<p>Everything in 1.1.174 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Whether the new Output rows in Audio I/O Settings reopen at the rate and buffer you chose, on a two-device setup.</li><li>Whether the Speaker Layout dialog plus Assign Speakers covers everything you used the output rows for.</li></ul></details></section>
 <section id="v1-1-174"><h2>1.1.174 <span class="date">2026-12-02</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
 <ul><li><strong>Auto-Save.</strong> Application Settings &gt; General &gt; Auto-Save: Off (the default), 1, 5 or 10 minutes. It saves the open Project exactly as Save Project does, backups included, and only when something has changed. It never saves while playing or recording, while a dialog is open or a mouse button is down, during an Edit Fade Mode session or a background job, nor a Project that has never been saved or one opened from a backup.</li><li><strong>Auro's configurations in every speaker layout menu</strong>: the EDL's Monitor (Speaker Layout) dialog, its Source menu and dialog, and the Preview's Speaker Layout dialog, for every EDL and file.</li><li><p><strong>A track's output menu names the real output.</strong> Each speaker shows the device output it actually plays on through your Assign Speakers map (or "folded into &lt;layout&gt;", "Binaural", "no output"). It used to show the Source speaker's number, which was wrong on a device not wired in SMPTE order.</p></li></ul>
 <h3>Fixed</h3>
