@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.175](#v1-1-175)** — 2026-12-02
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.174](#v1-1-174)** — 2026-12-02
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.173](#v1-1-173)** — 2026-12-01
@@ -417,6 +419,40 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-175"></a>
+## 1.1.175 — 2026-12-02
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Audio I/O Settings: separate Input and Output rate and buffer rows.** With the input and output on two devices and
+  "Input device sets the rate" ticked, the rows read **Input sample rate** and **Input buffer size**, and two new rows set
+  the monitor output's **Output sample rate** and **Output buffer size**. Each output device remembers its own choice, and
+  every Project window reopens its pair with them. The old "Monitor output: ... Hz" line is gone.
+- **The Speaker Layout dialog chooses the layout and the naming only.** Outputs are set in **Assign Speakers**, which the
+  dialog now opens with a button. The output rows, Order, Incremental Outputs, saved names and Custom are gone from the
+  Preview's and the EDL's dialogs and from Project Settings. The Source Channels dialog and the EDL's Source Layout dialog
+  keep their rows, because they describe the material.
+
+### Changed
+
+- EDLs no longer save a speaker map or named layouts; older projects open normally and their saved maps are ignored.
+  Your Assign Speakers map decides which outputs the speakers play on.
+
+Everything in 1.1.174 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Whether the new Output rows in Audio I/O Settings reopen at the rate and buffer you chose, on a two-device setup.
+- Whether the Speaker Layout dialog plus Assign Speakers covers everything you used the output rows for.
+
+[Back to the list of versions](#versions)
 
 ---
 
