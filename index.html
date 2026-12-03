@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-176"><span class="v">1.1.176</span><span class="d">2026-12-03</span></a></li>
 <li><a href="#v1-1-175"><span class="v">1.1.175</span><span class="d">2026-12-02</span></a></li>
 <li><a href="#v1-1-174"><span class="v">1.1.174</span><span class="d">2026-12-02</span></a></li>
 <li><a href="#v1-1-173"><span class="v">1.1.173</span><span class="d">2026-12-01</span></a></li>
@@ -207,6 +208,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-176"><h2>1.1.176 <span class="date">2026-12-03</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><strong>ARA plug-ins on segments.</strong> Right-click a segment &gt; <strong>ARA Plugin...</strong> and choose an ARA plug-in (for example SpectraLayers or Photon). The plug-in reads that segment's file and its result is what plays and what exports; the rest of the file plays as before. Several segments can each have their own. The segment shows an "ARA" mark, the plug-in's own edits are saved with the EDL, and Remove puts the plain file back (undoable). Play waits while a plug-in loads or analyses, and Export is refused until it has finished.</li><li><p><strong>Opening the Preview with an armed track asks first.</strong> Opening the Preview could stop an EDL's input monitoring, so soundBlade now asks (Open Anyway / Cancel) when a track is armed on a device input, warns once if you arm a track while the Preview is open, and closes the Preview's audio device while its window is hidden.</p></li></ul>
+<h3>Changed</h3>
+<ul><li><strong>Built on JUCE 9.0.5</strong> (was 7.0.12). Everything should look and work as before; please report anything that does not, especially plug-in windows, text entry and audio device setup.</li><li><p>The overview's "Bed configuration" row is now <strong>Channel Configuration</strong>.</p></li></ul>
+<p>Everything in 1.1.175 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>ARA: which plug-in you used, whether playback and the export match what the plug-in shows, and whether it keeps up in real time.</li><li>Anything that behaves differently from 1.1.175 (the JUCE 9 move touches the whole app).</li></ul></details></section>
 <section id="v1-1-175"><h2>1.1.175 <span class="date">2026-12-02</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
 <ul><li><strong>Audio I/O Settings: separate Input and Output rate and buffer rows.</strong> With the input and output on two devices and "Input device sets the rate" ticked, the rows read <strong>Input sample rate</strong> and <strong>Input buffer size</strong>, and two new rows set the monitor output's <strong>Output sample rate</strong> and <strong>Output buffer size</strong>. Each output device remembers its own choice, and every Project window reopens its pair with them. The old "Monitor output: ... Hz" line is gone.</li><li><p><strong>The Speaker Layout dialog chooses the layout and the naming only.</strong> Outputs are set in <strong>Assign Speakers</strong>, which the dialog now opens with a button. The output rows, Order, Incremental Outputs, saved names and Custom are gone from the Preview's and the EDL's dialogs and from Project Settings. The Source Channels dialog and the EDL's Source Layout dialog keep their rows, because they describe the material.</p></li></ul>
 <h3>Changed</h3>
