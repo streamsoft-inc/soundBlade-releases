@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.176](#v1-1-176)** — 2026-12-03
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.175](#v1-1-175)** — 2026-12-02
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.174](#v1-1-174)** — 2026-12-02
@@ -419,6 +421,42 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-176"></a>
+## 1.1.176 — 2026-12-03
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **ARA plug-ins on segments.** Right-click a segment > **ARA Plugin...** and choose an ARA plug-in (for example
+  SpectraLayers or Photon). The plug-in reads that segment's file and its result is what plays and what exports; the
+  rest of the file plays as before. Several segments can each have their own. The segment shows an "ARA" mark, the
+  plug-in's own edits are saved with the EDL, and Remove puts the plain file back (undoable). Play waits while a
+  plug-in loads or analyses, and Export is refused until it has finished.
+- **Opening the Preview with an armed track asks first.** Opening the Preview could stop an EDL's input monitoring, so
+  soundBlade now asks (Open Anyway / Cancel) when a track is armed on a device input, warns once if you arm a track
+  while the Preview is open, and closes the Preview's audio device while its window is hidden.
+
+### Changed
+
+- **Built on JUCE 9.0.5** (was 7.0.12). Everything should look and work as before; please report anything that does not,
+  especially plug-in windows, text entry and audio device setup.
+- The overview's "Bed configuration" row is now **Channel Configuration**.
+
+Everything in 1.1.175 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- ARA: which plug-in you used, whether playback and the export match what the plug-in shows, and whether it keeps up
+  in real time.
+- Anything that behaves differently from 1.1.175 (the JUCE 9 move touches the whole app).
+
+[Back to the list of versions](#versions)
 
 ---
 
