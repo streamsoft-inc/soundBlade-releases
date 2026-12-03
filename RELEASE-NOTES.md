@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.177](#v1-1-177)** — 2026-12-03
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.176](#v1-1-176)** — 2026-12-03
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.175](#v1-1-175)** — 2026-12-02
@@ -421,6 +423,57 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-177"></a>
+## 1.1.177 — 2026-12-03
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **EDL > Add Tracks...** asks how many tracks and adds them all at once.
+- **New Project > Speaker Layouts...** (last row of the New Project window) opens a menu: Surround (5.1, 7.1), Immersive
+  (5.1.2, 7.1.2, 7.1.4, 9.1.6), Auro (9.1, 11.1, 13.1) and My Layout (your saved speaker layout default). You get one
+  EDL with one ungrouped track per speaker, each routed to its speaker, with Source and Monitor set to that layout.
+  Layouts wider than 7.1 start with Tiny tracks.
+- **ADM Role > Object** now also makes each selected track an object standing at its speaker (one Undo step). The track
+  header's Objects button shows for layouts with height speakers and for Object-role tracks, not only once there is
+  pan data.
+- **Move onto Speaker** (the Panner/Objects inspector's button, or right-click an object in the room): puts the object
+  exactly on the speaker you choose. A still object moves whole; a moving one gets a keyframe at the playhead. One Undo.
+- **Track Height** is in the track header's right-click menu (Mini to Extra Large, for every selected track).
+- **ADM Snap (channelLock)** is now read, kept on every keyframe, saved in the EDL and written back on Export ADM. It is
+  carried, not rendered: nothing pans with it yet.
+- **Edit Fade Mode** (from a tester's report): Cmd+Space plays a lane selection, that clip alone, through the Desk with
+  plug-ins skipped past its edge; unticking Audition Both restores the Out and In mutes; dragging the In edit point steps
+  one-to-one and the In audio follows your hand (Option-drag slips it); the clip strip is a quiet grey.
+- **Keyboard Shortcuts > Find** searches by a pressed or typed shortcut.
+
+### Changed
+
+- Track headers at Tiny: the R and A buttons are as small as S and M, and the record row lines up.
+- **Assemble Album** now builds each song from the Preview's own tracks, so streamed files and Auro-Cx files assemble. A
+  failed import names the file.
+- The SACD and Immersive options are checked at launch; a command used before the answer waits for it.
+
+### Fixed
+
+- RF64 files (including a 6 GB master) open with their audio again.
+- A streamed Auro-Cx file reads its own layout (13.1).
+
+Everything in 1.1.176 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- The layout starters, especially Auro, and the Object role on a real 7.1.2 bed plus objects ADM.
+- Edit Fade Mode: Cmd+Space on a selection in each lane, with and without plug-ins.
+- Anything that behaves differently from 1.1.176.
+
+[Back to the list of versions](#versions)
 
 ---
 
