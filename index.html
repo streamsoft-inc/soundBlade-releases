@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-180"><span class="v">1.1.180</span><span class="d">2026-12-04</span></a></li>
 <li><a href="#v1-1-179"><span class="v">1.1.179</span><span class="d">2026-12-04</span></a></li>
 <li><a href="#v1-1-178"><span class="v">1.1.178</span><span class="d">2026-12-04</span></a></li>
 <li><a href="#v1-1-177"><span class="v">1.1.177</span><span class="d">2026-12-03</span></a></li>
@@ -211,6 +212,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-180"><h2>1.1.180 <span class="date">2026-12-04</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
+<ul><li><p><strong>Distortion on a monitored input with Master plug-ins, with "Input device sets the rate" (Audio I/O).</strong> With the input on one device (for example MT VAD at 384 kHz) and the monitor on another, adding Master plug-ins to a monitored input could make the monitor stutter and distort. The log showed the input device delivering only half of its blocks once soundBlade took more than about half of each block. The input device's callback now only takes the audio and returns; soundBlade processes it on its own thread. Monitoring may be up to one input block later (about 2.7 ms at 1024 samples / 384 kHz). Recording gets every input sample as before.</p></li></ul>
+<h3>New</h3>
+<ul><li><p><strong>More log lines for "Input device sets the rate".</strong> Once a second, when something is wrong: how much of its rate the input device delivered, any input lost because processing fell behind, and how often the monitor buffer ran dry. The "Input monitor heartbeat" line also gives the Master plug-ins' delay (output latency).</p></li></ul>
+<p>Everything in 1.1.179 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>With the same setup as before (MT VAD at 384 kHz, monitor on the Ginkgo 88, tracks armed, Master plug-ins such as DRC3 and Flux): is the monitor clean now, at 512, 1024 and 2048? Please send the log (Help &gt; Log File...) either way.</li><li>Please record a take in that setup and check it plays back without gaps.</li></ul></details></section>
 <section id="v1-1-179"><h2>1.1.179 <span class="date">2026-12-04</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
 <ul><li><p><strong>Input monitoring log.</strong> While a track is armed for monitoring, the log line "Input monitor heartbeat" (written every 2 seconds, Help &gt; Log File...) now also says how busy the audio callback was: its average and worst block time as a percentage of the block's length, and how many blocks ran over. This is to find out why Master plug-ins on a monitored input can distort at a high input rate (for example 384 kHz).</p></li></ul>
 <p>Everything in 1.1.178 is included.</p>
