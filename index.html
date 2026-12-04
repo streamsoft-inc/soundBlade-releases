@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-179"><span class="v">1.1.179</span><span class="d">2026-12-04</span></a></li>
 <li><a href="#v1-1-178"><span class="v">1.1.178</span><span class="d">2026-12-04</span></a></li>
 <li><a href="#v1-1-177"><span class="v">1.1.177</span><span class="d">2026-12-03</span></a></li>
 <li><a href="#v1-1-176"><span class="v">1.1.176</span><span class="d">2026-12-03</span></a></li>
@@ -210,6 +211,12 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-179"><h2>1.1.179 <span class="date">2026-12-04</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><p><strong>Input monitoring log.</strong> While a track is armed for monitoring, the log line "Input monitor heartbeat" (written every 2 seconds, Help &gt; Log File...) now also says how busy the audio callback was: its average and worst block time as a percentage of the block's length, and how many blocks ran over. This is to find out why Master plug-ins on a monitored input can distort at a high input rate (for example 384 kHz).</p></li></ul>
+<p>Everything in 1.1.178 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>If a Master plug-in distorts the monitored input: please send the log (Help &gt; Log File...) covering a minute of it, with the input rate, buffer size and which plug-in. Does a larger input buffer or fewer armed channels clear it?</li></ul></details></section>
 <section id="v1-1-178"><h2>1.1.178 <span class="date">2026-12-04</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
 <ul><li><p><strong>Input monitoring through the Desk while stopped.</strong> An armed track's input (the button under <strong>M</strong> set to <strong>A</strong> or <strong>I</strong>) now goes through the EDL's Desk when the transport is stopped: the Desk fader and polarity, the Master plug-ins, the Desk meters and the fold to your monitor. The input is delayed by the Master plug-ins' latency. It does not go through the track's own Desk Event plug-ins. The input device must run at the EDL's sample rate.</p></li></ul>
 <p>Everything in 1.1.177 is included.</p>
