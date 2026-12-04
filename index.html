@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-178"><span class="v">1.1.178</span><span class="d">2026-12-04</span></a></li>
 <li><a href="#v1-1-177"><span class="v">1.1.177</span><span class="d">2026-12-03</span></a></li>
 <li><a href="#v1-1-176"><span class="v">1.1.176</span><span class="d">2026-12-03</span></a></li>
 <li><a href="#v1-1-175"><span class="v">1.1.175</span><span class="d">2026-12-02</span></a></li>
@@ -209,6 +210,12 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-178"><h2>1.1.178 <span class="date">2026-12-04</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><p><strong>Input monitoring through the Desk while stopped.</strong> An armed track's input (the button under <strong>M</strong> set to <strong>A</strong> or <strong>I</strong>) now goes through the EDL's Desk when the transport is stopped: the Desk fader and polarity, the Master plug-ins, the Desk meters and the fold to your monitor. The input is delayed by the Master plug-ins' latency. It does not go through the track's own Desk Event plug-ins. The input device must run at the EDL's sample rate.</p></li></ul>
+<p>Everything in 1.1.177 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>With a track armed and stopped: whether you hear the input through your Master plug-ins, and whether the Desk meters move with it.</li><li>Whether pressing Play from there starts cleanly, with no burst of the monitored input.</li></ul></details></section>
 <section id="v1-1-177"><h2>1.1.177 <span class="date">2026-12-03</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
 <ul><li><strong>EDL &gt; Add Tracks...</strong> asks how many tracks and adds them all at once.</li><li><strong>New Project &gt; Speaker Layouts...</strong> (last row of the New Project window) opens a menu: Surround (5.1, 7.1), Immersive (5.1.2, 7.1.2, 7.1.4, 9.1.6), Auro (9.1, 11.1, 13.1) and My Layout (your saved speaker layout default). You get one EDL with one ungrouped track per speaker, each routed to its speaker, with Source and Monitor set to that layout. Layouts wider than 7.1 start with Tiny tracks.</li><li><strong>ADM Role &gt; Object</strong> now also makes each selected track an object standing at its speaker (one Undo step). The track header's Objects button shows for layouts with height speakers and for Object-role tracks, not only once there is pan data.</li><li><strong>Move onto Speaker</strong> (the Panner/Objects inspector's button, or right-click an object in the room): puts the object exactly on the speaker you choose. A still object moves whole; a moving one gets a keyframe at the playhead. One Undo.</li><li><strong>Track Height</strong> is in the track header's right-click menu (Mini to Extra Large, for every selected track).</li><li><strong>ADM Snap (channelLock)</strong> is now read, kept on every keyframe, saved in the EDL and written back on Export ADM. It is carried, not rendered: nothing pans with it yet.</li><li><strong>Edit Fade Mode</strong> (from a tester's report): Cmd+Space plays a lane selection, that clip alone, through the Desk with plug-ins skipped past its edge; unticking Audition Both restores the Out and In mutes; dragging the In edit point steps one-to-one and the In audio follows your hand (Option-drag slips it); the clip strip is a quiet grey.</li><li><p><strong>Keyboard Shortcuts &gt; Find</strong> searches by a pressed or typed shortcut.</p></li></ul>
 <h3>Changed</h3>
