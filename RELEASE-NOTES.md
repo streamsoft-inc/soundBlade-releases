@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.181](#v1-1-181)** — 2026-12-04
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.180](#v1-1-180)** — 2026-12-04
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.179](#v1-1-179)** — 2026-12-04
@@ -429,6 +431,45 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-181"></a>
+## 1.1.181 — 2026-12-04
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **Denormal numbers are flushed to zero during playback and monitoring.** Nothing set this on soundBlade's audio
+  threads, so its own processing (delay compensation, gains, filters, sample-rate conversion) could slow down many
+  times over on extremely small numbers, for example while a plug-in's tail decays: an uneven load. Only values below
+  about 10^-38 change, far below any 24-bit or 16-bit step. Exports are not changed.
+
+### New
+
+- **Plug-in timing in the log while monitoring an input.** While an armed EDL monitors its input, the log now gives,
+  every 2 seconds, the time each plug-in takes per block and the time each stage of processing takes (lines starting
+  "Input monitor CPU"). This is to find why two Master plug-ins together (for example DRC3 and Elixir) take far longer
+  than either one alone when "Input device sets the rate" is on.
+- **Load spread in the log.** The same 2-second lines show how the blocks' processing times are spread (how many took
+  under a quarter of their length, up to over one and a half), so a steady load can be told from a bursty one, and
+  how many denormal samples each plug-in handed back and how many reached the Master bus.
+
+Everything in 1.1.180 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With "Input device sets the rate" on (MT VAD at 384 kHz, monitor on the Ginkgo 88, tracks armed): monitor with one
+  Master plug-in, then add the second until the sound breaks up, and leave it for 10 seconds. Then remove one plug-in
+  without changing the buffer size, and leave it for 10 seconds. Please note the times, and send the log
+  (Help > Log File...).
+- Please repeat that at 512, 1024 and 2048 samples, with one plug-in in bypass, and say which buffer size sounded
+  best: the log now shows how even the load is at each.
+
+[Back to the list of versions](#versions)
 
 ---
 
