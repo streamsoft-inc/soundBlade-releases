@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-181"><span class="v">1.1.181</span><span class="d">2026-12-04</span></a></li>
 <li><a href="#v1-1-180"><span class="v">1.1.180</span><span class="d">2026-12-04</span></a></li>
 <li><a href="#v1-1-179"><span class="v">1.1.179</span><span class="d">2026-12-04</span></a></li>
 <li><a href="#v1-1-178"><span class="v">1.1.178</span><span class="d">2026-12-04</span></a></li>
@@ -212,6 +213,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-181"><h2>1.1.181 <span class="date">2026-12-04</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
+<ul><li><p><strong>Denormal numbers are flushed to zero during playback and monitoring.</strong> Nothing set this on soundBlade's audio threads, so its own processing (delay compensation, gains, filters, sample-rate conversion) could slow down many times over on extremely small numbers, for example while a plug-in's tail decays: an uneven load. Only values below about 10^-38 change, far below any 24-bit or 16-bit step. Exports are not changed.</p></li></ul>
+<h3>New</h3>
+<ul><li><strong>Plug-in timing in the log while monitoring an input.</strong> While an armed EDL monitors its input, the log now gives, every 2 seconds, the time each plug-in takes per block and the time each stage of processing takes (lines starting "Input monitor CPU"). This is to find why two Master plug-ins together (for example DRC3 and Elixir) take far longer than either one alone when "Input device sets the rate" is on.</li><li><p><strong>Load spread in the log.</strong> The same 2-second lines show how the blocks' processing times are spread (how many took under a quarter of their length, up to over one and a half), so a steady load can be told from a bursty one, and how many denormal samples each plug-in handed back and how many reached the Master bus.</p></li></ul>
+<p>Everything in 1.1.180 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>With "Input device sets the rate" on (MT VAD at 384 kHz, monitor on the Ginkgo 88, tracks armed): monitor with one Master plug-in, then add the second until the sound breaks up, and leave it for 10 seconds. Then remove one plug-in without changing the buffer size, and leave it for 10 seconds. Please note the times, and send the log (Help &gt; Log File...).</li><li>Please repeat that at 512, 1024 and 2048 samples, with one plug-in in bypass, and say which buffer size sounded best: the log now shows how even the load is at each.</li></ul></details></section>
 <section id="v1-1-180"><h2>1.1.180 <span class="date">2026-12-04</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
 <ul><li><p><strong>Distortion on a monitored input with Master plug-ins, with "Input device sets the rate" (Audio I/O).</strong> With the input on one device (for example MT VAD at 384 kHz) and the monitor on another, adding Master plug-ins to a monitored input could make the monitor stutter and distort. The log showed the input device delivering only half of its blocks once soundBlade took more than about half of each block. The input device's callback now only takes the audio and returns; soundBlade processes it on its own thread. Monitoring may be up to one input block later (about 2.7 ms at 1024 samples / 384 kHz). Recording gets every input sample as before.</p></li></ul>
 <h3>New</h3>
