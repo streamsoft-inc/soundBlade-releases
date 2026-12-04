@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.178](#v1-1-178)** — 2026-12-04
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.177](#v1-1-177)** — 2026-12-03
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.176](#v1-1-176)** — 2026-12-03
@@ -423,6 +425,32 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-178"></a>
+## 1.1.178 — 2026-12-04
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Input monitoring through the Desk while stopped.** An armed track's input (the button under **M** set to **A** or
+  **I**) now goes through the EDL's Desk when the transport is stopped: the Desk fader and polarity, the Master plug-ins,
+  the Desk meters and the fold to your monitor. The input is delayed by the Master plug-ins' latency. It does not go
+  through the track's own Desk Event plug-ins. The input device must run at the EDL's sample rate.
+
+Everything in 1.1.177 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With a track armed and stopped: whether you hear the input through your Master plug-ins, and whether the Desk meters
+  move with it.
+- Whether pressing Play from there starts cleanly, with no burst of the monitored input.
+
+[Back to the list of versions](#versions)
 
 ---
 
