@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.180](#v1-1-180)** — 2026-12-04
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.179](#v1-1-179)** — 2026-12-04
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.178](#v1-1-178)** — 2026-12-04
@@ -427,6 +429,40 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-180"></a>
+## 1.1.180 — 2026-12-04
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **Distortion on a monitored input with Master plug-ins, with "Input device sets the rate" (Audio I/O).** With the
+  input on one device (for example MT VAD at 384 kHz) and the monitor on another, adding Master plug-ins to a
+  monitored input could make the monitor stutter and distort. The log showed the input device delivering only half of
+  its blocks once soundBlade took more than about half of each block. The input device's callback now only takes the
+  audio and returns; soundBlade processes it on its own thread. Monitoring may be up to one input block later
+  (about 2.7 ms at 1024 samples / 384 kHz). Recording gets every input sample as before.
+
+### New
+
+- **More log lines for "Input device sets the rate".** Once a second, when something is wrong: how much of its rate
+  the input device delivered, any input lost because processing fell behind, and how often the monitor buffer ran
+  dry. The "Input monitor heartbeat" line also gives the Master plug-ins' delay (output latency).
+
+Everything in 1.1.179 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With the same setup as before (MT VAD at 384 kHz, monitor on the Ginkgo 88, tracks armed, Master plug-ins such as
+  DRC3 and Flux): is the monitor clean now, at 512, 1024 and 2048? Please send the log (Help > Log File...) either way.
+- Please record a take in that setup and check it plays back without gaps.
+
+[Back to the list of versions](#versions)
 
 ---
 
