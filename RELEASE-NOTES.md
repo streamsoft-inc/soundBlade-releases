@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.179](#v1-1-179)** — 2026-12-04
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.178](#v1-1-178)** — 2026-12-04
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.177](#v1-1-177)** — 2026-12-03
@@ -425,6 +427,31 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-179"></a>
+## 1.1.179 — 2026-12-04
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Input monitoring log.** While a track is armed for monitoring, the log line "Input monitor heartbeat" (written every
+  2 seconds, Help > Log File...) now also says how busy the audio callback was: its average and worst block time as a
+  percentage of the block's length, and how many blocks ran over. This is to find out why Master plug-ins on a monitored
+  input can distort at a high input rate (for example 384 kHz).
+
+Everything in 1.1.178 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- If a Master plug-in distorts the monitored input: please send the log (Help > Log File...) covering a minute of it,
+  with the input rate, buffer size and which plug-in. Does a larger input buffer or fewer armed channels clear it?
+
+[Back to the list of versions](#versions)
 
 ---
 
