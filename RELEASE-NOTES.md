@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.182](#v1-1-182)** — 2026-12-05
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.181](#v1-1-181)** — 2026-12-04
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.180](#v1-1-180)** — 2026-12-04
@@ -431,6 +433,50 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-182"></a>
+## 1.1.182 — 2026-12-05
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **The Desk's LOCK lamp is now DROP.** Testers read LOCK as clock sync; it meant the EDL's sample rate was locked,
+  and it flashed red for a dropout. Now:
+  - **The sample-rate pill** (e.g. "384.0k") is lit green once the EDL's rate is locked. Its tooltip says so, and
+    names the monitor output's rate when the monitor is converted (Audio I/O > Input device sets the rate).
+  - **DROP** is dark normally and **flashes red** when part of the audio played as silence: playback or recording
+    fell behind, the audio device overloaded, or, with "Input device sets the rate", the buffer between the input
+    and output devices ran dry or overflowed, or input was lost. Its tooltip says which.
+- **DITHER on the Desk is right with "Input device sets the rate".** In that mode the monitor dither (your Project
+  setting) is applied after the conversion to the output's rate, at the output's word length, so that it stays the
+  last thing done. The Desk read the EDL's own dither, which is off in that mode, so the lamp stayed dark and a click
+  could never turn monitoring dither off. The lamp, the click and the tooltip now follow the dither really applied;
+  the tooltip names the output rate and bit depth.
+- **Import MTFF works for every layout, not only 7.1.4.** An MTFF does not say which speakers its channels are, and
+  the import routed channel N to speaker N of whatever layout the new EDL started on: right only for 12 channels on
+  7.1.4. Heights of a 5.1.4 file came out of the rear surrounds, and channels 13 and up of a 7.1.6, 9.1.4 or 9.1.6
+  file were silent. Now:
+  - a file with as many channels as your Monitor layout takes that layout's speaker names, in the order of your
+    Assign Speakers wiring (SMPTE or Film), and the EDL's Source and Monitor are set to it;
+  - any other file asks which layout its channels are in (the layouts with that many speakers, in SMPTE order), or
+    Channel Based to import them as Ch 1..N. Cancel imports nothing and closes nothing.
+
+Everything in 1.1.181 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With "Input device sets the rate" on: is the Desk's DITHER lamp lit, and does its tooltip name your output's rate
+  and bit depth? Does a click turn monitoring dither off and on again?
+- Does DROP flash when you would expect a dropout, and stay dark otherwise?
+- Import MTFF masters in 5.1, 7.1, 5.1.4, 7.1.6, 9.1.4 and 9.1.6: are the tracks named and do they play from the
+  right speakers?
+
+[Back to the list of versions](#versions)
 
 ---
 
