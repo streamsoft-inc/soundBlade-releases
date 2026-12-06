@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.184](#v1-1-184)** — 2026-12-06
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.183](#v1-1-183)** — 2026-12-06
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.182](#v1-1-182)** — 2026-12-05
@@ -435,6 +437,29 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-184"></a>
+## 1.1.184 — 2026-12-06
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **Some MTFF files would not open** ("an MTFF format not supported yet"). A Pyramix 5.1 master at 384 kHz leaves a
+  second channel-count field in its header empty, and soundBlade refused it. It now opens, and imports as 5.1.
+
+Everything in 1.1.183 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Import MTFF masters in 5.1, 7.1, 5.1.4, 7.1.4, 7.1.6, 9.1.4 and 9.1.6: does each open, and do the tracks play from the
+  right speakers? If one is refused, send the message and Help > Log File.
+
+[Back to the list of versions](#versions)
 
 ---
 
