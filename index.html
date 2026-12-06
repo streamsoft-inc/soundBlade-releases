@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-184"><span class="v">1.1.184</span><span class="d">2026-12-06</span></a></li>
 <li><a href="#v1-1-183"><span class="v">1.1.183</span><span class="d">2026-12-06</span></a></li>
 <li><a href="#v1-1-182"><span class="v">1.1.182</span><span class="d">2026-12-05</span></a></li>
 <li><a href="#v1-1-181"><span class="v">1.1.181</span><span class="d">2026-12-04</span></a></li>
@@ -215,6 +216,12 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-184"><h2>1.1.184 <span class="date">2026-12-06</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
+<ul><li><p><strong>Some MTFF files would not open</strong> ("an MTFF format not supported yet"). A Pyramix 5.1 master at 384 kHz leaves a second channel-count field in its header empty, and soundBlade refused it. It now opens, and imports as 5.1.</p></li></ul>
+<p>Everything in 1.1.183 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Import MTFF masters in 5.1, 7.1, 5.1.4, 7.1.4, 7.1.6, 9.1.4 and 9.1.6: does each open, and do the tracks play from the right speakers? If one is refused, send the message and Help &gt; Log File.</li></ul></details></section>
 <section id="v1-1-183"><h2>1.1.183 <span class="date">2026-12-06</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
 <ul><li><strong>Dither follows what is written, and floating-point output is never dithered.</strong> - An export dithers to the depth of the <strong>file</strong> it writes. Before, it used the Project's Bit Resolution, so a 16-bit export was dithered at 24 bits and then rounded without dither. - A 32-bit float file is not dithered. With Export dither set to <strong>On</strong>, Export asks first; <strong>Dither Anyway</strong> dithers at the Project's integer depth (24 bits when that is float). - Binaural files (Export &gt; Binaural, and the Preview's Render) are now dithered last, at the file's depth. - Monitoring: when your output device's format is float, or Bit Resolution is "32-bit float", the Desk's DITHER lamp stays dark and its tooltip says why. Turning monitoring dither <strong>On</strong> there asks; <strong>Dither Anyway</strong> dithers at the Project's integer depth. Your answer is kept until the mode leaves On.</li><li><p><strong>Import MTFF places channels as the Reference Player does.</strong> On a 9.1.6 Monitor, a 7.1.4 MTFF had its front heights on the wides. Now a file with as many channels as your Monitor layout takes that layout's speakers in the order of your Assign Speakers wiring. A count that fits only one layout (12 = 7.1.4, 16 = 9.1.6) is that layout in SMPTE order, its tracks named Ch 1..N, and plays through your Monitor layout as any 7.1.4 does. Only an ambiguous count asks. The Monitor is never changed; Help &gt; Log File shows an "Import MTFF:" line with what it chose.</p></li></ul>
 <h3>Fixed</h3>
