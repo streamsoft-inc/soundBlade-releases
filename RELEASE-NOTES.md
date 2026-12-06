@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.185](#v1-1-185)** — 2026-12-06
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.184](#v1-1-184)** — 2026-12-06
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.183](#v1-1-183)** — 2026-12-06
@@ -437,6 +439,40 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-185"></a>
+## 1.1.185 — 2026-12-06
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Delete Cross-Fade now heals.** Where removing a cross-fade changes nothing you hear (the two segments are the same
+  file and channel, continuous to the sample, same gain, polarity and mute, no ARA, no object automation), the two
+  segments become one. It is in the fade's right-click menu and in **Edit > Delete Cross-Fade**, and Edit Lock repeats
+  it in the other EDLs. One Undo.
+- **Clip Gain has its own window**, in the look of the legacy Segment Gain window. Edit > Set Clip Gain opens the same window.
+- **OK is on the right, always.** On every dialog the affirmative button (OK, Save, Export, Choose, Create) is the
+  rightmost, with Cancel to its left.
+
+### Fixed
+
+- **A .prj double-clicked in the Finder now opens on its own**, without the Start Window beside it.
+
+Everything in 1.1.184 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Delete Cross-Fade on a cross-fade inside one continuous recording (it should merge into one segment) and on one
+  between two different takes (it should keep the join as before).
+- Double-click a .prj with soundBlade quit, then again with it running: one window each time?
+- Right-click a segment > Clip Gain...: does the window behave as you expect?
+
+[Back to the list of versions](#versions)
 
 ---
 
