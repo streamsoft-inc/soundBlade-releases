@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.186](#v1-1-186)** — 2026-12-06
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.185](#v1-1-185)** — 2026-12-06
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.184](#v1-1-184)** — 2026-12-06
@@ -439,6 +441,37 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-186"></a>
+## 1.1.186 — 2026-12-06
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **"Input device sets the rate": monitoring no longer stays distorted after a dropout.** After the app stalled, the
+  buffer between the input and output devices kept the stall's audio and its delay never came back down, until the
+  buffer size changed or the app was reopened. It now re-centres by itself (one short skip), and **clicking DROP on
+  the Desk empties the buffer at once.** Measured with stalls of 30, 80 and 200 ms: each returns to the normal delay
+  within a second.
+- **Desk peak hold and meters read low.** They saw about one block in 37 at 512 samples / 384 kHz. They now show the
+  highest sample of the last 100 ms, in the EDL Desk, the Album Desk and the Preview. It is a sample peak: Measure's
+  true peak can read a few tenths higher.
+- The input-clock worker now runs with flush-to-zero, as the other audio threads do.
+
+Everything in 1.1.185 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With MT VAD in at 384 kHz and the monitor on another device: cause a dropout (busy machine, small buffer), then
+  listen. Does the sound recover by itself? Does clicking DROP clear it?
+- Do the Desk's peak hold values now agree with what you see on a meter you trust?
+
+[Back to the list of versions](#versions)
 
 ---
 
