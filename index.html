@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-187"><span class="v">1.1.187</span><span class="d">2026-12-06</span></a></li>
 <li><a href="#v1-1-186"><span class="v">1.1.186</span><span class="d">2026-12-06</span></a></li>
 <li><a href="#v1-1-185"><span class="v">1.1.185</span><span class="d">2026-12-06</span></a></li>
 <li><a href="#v1-1-184"><span class="v">1.1.184</span><span class="d">2026-12-06</span></a></li>
@@ -218,6 +219,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-187"><h2>1.1.187 <span class="date">2026-12-06</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
+<ul><li><strong>Delete Cross-Fade now heals the join.</strong> It is offered only where removing the cross-fade changes nothing: the same file, continuous to the sample, same gain, polarity and mute. The two clips become one (with the Edit Group's), in one Undo step. Also in Edit &gt; Delete Cross-Fade, at the Edit Point (else the playhead).</li><li><strong>Clip Gain has its own window</strong>, in the look of the legacy Segment Gain dialog: larger text, the arrows beside the number, and a 280 x 420 window. <strong>Reverse Polarity now works on the whole selection</strong> (a stereo pair on two mono tracks was greyed out before) and is applied only if you change the tick. Edit &gt; Set Clip Gain opens the same window.</li><li><p><strong>OK is on the right, on every dialog</strong> (Cancel to its left).</p></li></ul>
+<h3>Fixed</h3>
+<ul><li><p><strong>Double-clicking a Project in the Finder opens only that Project</strong>, not the Start Window or the last Project as well.</p></li></ul>
+<p>Everything in 1.1.186 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Delete Cross-Fade on a join of the same file, and on one of two different files (it should not be offered).</li><li>Clip Gain on a single clip, a stereo pair and a mixed selection, with Reverse Polarity.</li></ul></details></section>
 <section id="v1-1-186"><h2>1.1.186 <span class="date">2026-12-06</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
 <ul><li><strong>"Input device sets the rate": monitoring no longer stays distorted after a dropout.</strong> After the app stalled, the buffer between the input and output devices kept the stall's audio and its delay never came back down, until the buffer size changed or the app was reopened. It now re-centres by itself (one short skip), and <strong>clicking DROP on the Desk empties the buffer at once.</strong> Measured with stalls of 30, 80 and 200 ms: each returns to the normal delay within a second.</li><li><strong>Desk peak hold and meters read low.</strong> They saw about one block in 37 at 512 samples / 384 kHz. They now show the highest sample of the last 100 ms, in the EDL Desk, the Album Desk and the Preview. It is a sample peak: Measure's true peak can read a few tenths higher.</li><li><p>The input-clock worker now runs with flush-to-zero, as the other audio threads do.</p></li></ul>
 <p>Everything in 1.1.185 is included.</p>
