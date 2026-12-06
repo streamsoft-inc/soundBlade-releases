@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.187](#v1-1-187)** — 2026-12-06
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.186](#v1-1-186)** — 2026-12-06
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.185](#v1-1-185)** — 2026-12-06
@@ -441,6 +443,38 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-187"></a>
+## 1.1.187 — 2026-12-06
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **Delete Cross-Fade now heals the join.** It is offered only where removing the cross-fade changes nothing: the same
+  file, continuous to the sample, same gain, polarity and mute. The two clips become one (with the Edit Group's), in
+  one Undo step. Also in Edit > Delete Cross-Fade, at the Edit Point (else the playhead).
+- **Clip Gain has its own window**, in the look of the legacy Segment Gain dialog: larger text, the arrows beside the
+  number, and a 280 x 420 window. **Reverse Polarity now works on the whole selection** (a stereo pair on two mono
+  tracks was greyed out before) and is applied only if you change the tick. Edit > Set Clip Gain opens the same window.
+- **OK is on the right, on every dialog** (Cancel to its left).
+
+### Fixed
+
+- **Double-clicking a Project in the Finder opens only that Project**, not the Start Window or the last Project as well.
+
+Everything in 1.1.186 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Delete Cross-Fade on a join of the same file, and on one of two different files (it should not be offered).
+- Clip Gain on a single clip, a stereo pair and a mixed selection, with Reverse Polarity.
+
+[Back to the list of versions](#versions)
 
 ---
 
