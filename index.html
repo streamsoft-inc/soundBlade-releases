@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-186"><span class="v">1.1.186</span><span class="d">2026-12-06</span></a></li>
 <li><a href="#v1-1-185"><span class="v">1.1.185</span><span class="d">2026-12-06</span></a></li>
 <li><a href="#v1-1-184"><span class="v">1.1.184</span><span class="d">2026-12-06</span></a></li>
 <li><a href="#v1-1-183"><span class="v">1.1.183</span><span class="d">2026-12-06</span></a></li>
@@ -217,6 +218,12 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-186"><h2>1.1.186 <span class="date">2026-12-06</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
+<ul><li><strong>"Input device sets the rate": monitoring no longer stays distorted after a dropout.</strong> After the app stalled, the buffer between the input and output devices kept the stall's audio and its delay never came back down, until the buffer size changed or the app was reopened. It now re-centres by itself (one short skip), and <strong>clicking DROP on the Desk empties the buffer at once.</strong> Measured with stalls of 30, 80 and 200 ms: each returns to the normal delay within a second.</li><li><strong>Desk peak hold and meters read low.</strong> They saw about one block in 37 at 512 samples / 384 kHz. They now show the highest sample of the last 100 ms, in the EDL Desk, the Album Desk and the Preview. It is a sample peak: Measure's true peak can read a few tenths higher.</li><li><p>The input-clock worker now runs with flush-to-zero, as the other audio threads do.</p></li></ul>
+<p>Everything in 1.1.185 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>With MT VAD in at 384 kHz and the monitor on another device: cause a dropout (busy machine, small buffer), then listen. Does the sound recover by itself? Does clicking DROP clear it?</li><li>Do the Desk's peak hold values now agree with what you see on a meter you trust?</li></ul></details></section>
 <section id="v1-1-185"><h2>1.1.185 <span class="date">2026-12-06</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
 <ul><li><strong>Delete Cross-Fade now heals.</strong> Where removing a cross-fade changes nothing you hear (the two segments are the same file and channel, continuous to the sample, same gain, polarity and mute, no ARA, no object automation), the two segments become one. It is in the fade's right-click menu and in <strong>Edit &gt; Delete Cross-Fade</strong>, and Edit Lock repeats it in the other EDLs. One Undo.</li><li><strong>Clip Gain has its own window</strong>, in the look of the legacy Segment Gain window. Edit &gt; Set Clip Gain opens the same window.</li><li><p><strong>OK is on the right, always.</strong> On every dialog the affirmative button (OK, Save, Export, Choose, Create) is the rightmost, with Cancel to its left.</p></li></ul>
 <h3>Fixed</h3>
