@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.183](#v1-1-183)** — 2026-12-06
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.182](#v1-1-182)** — 2026-12-05
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.181](#v1-1-181)** — 2026-12-04
@@ -433,6 +435,58 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-183"></a>
+## 1.1.183 — 2026-12-06
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **Dither follows what is written, and floating-point output is never dithered.**
+  - An export dithers to the depth of the **file** it writes. Before, it used the Project's Bit Resolution, so a
+    16-bit export was dithered at 24 bits and then rounded without dither.
+  - A 32-bit float file is not dithered. With Export dither set to **On**, Export asks first; **Dither Anyway**
+    dithers at the Project's integer depth (24 bits when that is float).
+  - Binaural files (Export > Binaural, and the Preview's Render) are now dithered last, at the file's depth.
+  - Monitoring: when your output device's format is float, or Bit Resolution is "32-bit float", the Desk's DITHER lamp
+    stays dark and its tooltip says why. Turning monitoring dither **On** there asks; **Dither Anyway** dithers at the
+    Project's integer depth. Your answer is kept until the mode leaves On.
+- **Import MTFF places channels as the Reference Player does.** On a 9.1.6 Monitor, a 7.1.4 MTFF had its front heights
+  on the wides. Now a file with as many channels as your Monitor layout takes that layout's speakers in the order of your
+  Assign Speakers wiring. A count that fits only one layout (12 = 7.1.4, 16 = 9.1.6) is that layout in SMPTE order, its
+  tracks named Ch 1..N, and plays through your Monitor layout as any 7.1.4 does. Only an ambiguous count asks. The Monitor
+  is never changed; Help > Log File shows an "Import MTFF:" line with what it chose.
+
+### Fixed
+
+- **Edit Fade Mode, Cmd+Space on a lane selection** played only the selected clip, so a stereo pair on two mono tracks
+  (one Edit Group) played its left channel alone. It now plays the clip and its Edit Group's clips together, still
+  through the Desk with plug-ins skipped past the clip's edge.
+
+### For testers
+
+- **Tools > Find Best Buffer Size...** (visible when you hold Ctrl while launching soundBlade). With your EDLs open it
+  tries 512, 1024, 2048 and 4096 on the open device, measures how long each block takes, counts dropouts, puts your buffer
+  size back and recommends the smallest size that is safe. Run it with your heaviest Project, stopped, and send the report.
+
+Everything in 1.1.182 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Export 16, 24 and 32-bit float with Export dither Auto and On: is the file dithered only where you expect, and does
+  the question appear for float?
+- Monitoring on a device with a float format: is DITHER dark, and does On ask?
+- Import MTFF masters in 5.1, 7.1, 5.1.4, 7.1.4, 7.1.6, 9.1.4 and 9.1.6 on different Monitor layouts: do the tracks play
+  from the right speakers?
+- A stereo pair in Edit Fade Mode: does Cmd+Space play both channels?
+- Find Best Buffer Size: send the report and your interface.
+
+[Back to the list of versions](#versions)
 
 ---
 
