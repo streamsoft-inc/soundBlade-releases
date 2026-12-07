@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-188"><span class="v">1.1.188</span><span class="d">2026-12-07</span></a></li>
 <li><a href="#v1-1-187"><span class="v">1.1.187</span><span class="d">2026-12-06</span></a></li>
 <li><a href="#v1-1-186"><span class="v">1.1.186</span><span class="d">2026-12-06</span></a></li>
 <li><a href="#v1-1-185"><span class="v">1.1.185</span><span class="d">2026-12-06</span></a></li>
@@ -219,6 +220,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-188"><h2>1.1.188 <span class="date">2026-12-07</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
+<ul><li><strong>The waveform no longer wears away during playback.</strong> The playhead repainted a thin column around itself, and each column it passed was left without the outline joins to its neighbours, so fine detail vanished as it went by (most obvious zoomed in to about 5 seconds). A click used to bring it back; it now stays correct.</li><li><strong>Command-Option-Control drags BOTH sides of an edit</strong>, in the lane and in Edit Fade Mode. In the lane the chord now always arms the Fade Tool (with the Fade Tool preference on it used to switch it off, leaving a one-sided trim). In Edit Fade Mode it is a plain drag that moves both sides, no longer the Overlap drag or the menu. Option alone still means this side only.</li><li><p><strong>Undo inside an open Edit Fade Mode session</strong> now puts back every edit made since it opened and keeps the window open. It had nothing to undo before, because the session is saved as one step at OK.</p></li></ul>
+<h3>Changed</h3>
+<ul><li><strong>Clip Gain:</strong> Normalize is removed, and Set Clip Gain is on Command-Option-G.</li><li><strong>The selected-clip yellow is softer.</strong></li><li><strong>New EDL is added at the bottom of the Project.</strong></li><li><p><strong>One Destination per Project</strong> (Application Settings &gt; General, on by default): setting a Destination clears it from the other EDLs, as Source does. Untick it to keep one Destination per EDL.</p></li></ul>
+<p>Everything in 1.1.187 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Zoom to about 5 seconds and play: does the waveform keep its detail as the playhead passes?</li><li>Command-Option-Control drag at an edit, in the lane and in Edit Fade Mode, then Undo in Edit Fade Mode.</li></ul></details></section>
 <section id="v1-1-187"><h2>1.1.187 <span class="date">2026-12-06</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
 <ul><li><strong>Delete Cross-Fade now heals the join.</strong> It is offered only where removing the cross-fade changes nothing: the same file, continuous to the sample, same gain, polarity and mute. The two clips become one (with the Edit Group's), in one Undo step. Also in Edit &gt; Delete Cross-Fade, at the Edit Point (else the playhead).</li><li><strong>Clip Gain has its own window</strong>, in the look of the legacy Segment Gain dialog: larger text, the arrows beside the number, and a 280 x 420 window. <strong>Reverse Polarity now works on the whole selection</strong> (a stereo pair on two mono tracks was greyed out before) and is applied only if you change the tick. Edit &gt; Set Clip Gain opens the same window.</li><li><p><strong>OK is on the right, on every dialog</strong> (Cancel to its left).</p></li></ul>
 <h3>Fixed</h3>
