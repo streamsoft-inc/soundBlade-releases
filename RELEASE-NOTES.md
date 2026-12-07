@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.188](#v1-1-188)** — 2026-12-07
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.187](#v1-1-187)** — 2026-12-06
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.186](#v1-1-186)** — 2026-12-06
@@ -443,6 +445,44 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-188"></a>
+## 1.1.188 — 2026-12-07
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **The waveform no longer wears away during playback.** The playhead repainted a thin column around itself, and each
+  column it passed was left without the outline joins to its neighbours, so fine detail vanished as it went by (most
+  obvious zoomed in to about 5 seconds). A click used to bring it back; it now stays correct.
+- **Command-Option-Control drags BOTH sides of an edit**, in the lane and in Edit Fade Mode. In the lane the chord now
+  always arms the Fade Tool (with the Fade Tool preference on it used to switch it off, leaving a one-sided trim). In
+  Edit Fade Mode it is a plain drag that moves both sides, no longer the Overlap drag or the menu. Option alone still
+  means this side only.
+- **Undo inside an open Edit Fade Mode session** now puts back every edit made since it opened and keeps the window
+  open. It had nothing to undo before, because the session is saved as one step at OK.
+
+### Changed
+
+- **Clip Gain:** Normalize is removed, and Set Clip Gain is on Command-Option-G.
+- **The selected-clip yellow is softer.**
+- **New EDL is added at the bottom of the Project.**
+- **One Destination per Project** (Application Settings > General, on by default): setting a Destination clears it from
+  the other EDLs, as Source does. Untick it to keep one Destination per EDL.
+
+Everything in 1.1.187 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Zoom to about 5 seconds and play: does the waveform keep its detail as the playhead passes?
+- Command-Option-Control drag at an edit, in the lane and in Edit Fade Mode, then Undo in Edit Fade Mode.
+
+[Back to the list of versions](#versions)
 
 ---
 
