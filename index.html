@@ -54,6 +54,7 @@
 <header><h1>soundBlade 3.0 — Release Notes</h1><p class="nda">soundBlade 3.0 Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-190"><span class="v">1.1.190</span><span class="d">2026-12-08</span></a></li>
 <li><a href="#v1-1-189"><span class="v">1.1.189</span><span class="d">2026-12-08</span></a></li>
 <li><a href="#v1-1-188"><span class="v">1.1.188</span><span class="d">2026-12-07</span></a></li>
 <li><a href="#v1-1-187"><span class="v">1.1.187</span><span class="d">2026-12-06</span></a></li>
@@ -221,6 +222,16 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-190"><h2>1.1.190 <span class="date">2026-12-08</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><strong>Application Settings &gt; Fades: the Default Fades can be edited there.</strong> One row each for Default Fade-In, Default Fade-Out, Default CrossFade Out and Default CrossFade In: Length (seconds), Shape, and for the cross-fade halves an Overlap %, plus the CrossFade Edit Point Offset. Click a field to type a value. A change applies at once to every open EDL. The cross-fade halves also offer Root-linear and Root-cosine. Defaults can still be saved from Edit Fade Mode's Fade Library under a Default name, and Reset still puts every one back to factory.</li><li><p><strong>Clip gain from the keyboard:</strong> with a clip selected, Cmd+Up / Cmd+Down change its gain by 1 dB, Option+Cmd+Up / Down by 0.1 dB (each clip keeps its own level; one Undo per press). With no clip selected they zoom, as before.</p></li></ul>
+<h3>Fixed</h3>
+<ul><li><strong>Application Settings &gt; Fades:</strong> the Edit Fade Mode Nudge caption no longer sits on top of the "Reset All Default Fades to Factory" button.</li><li><strong>Edit Fade Mode: Prev and Next show the fade they go to.</strong> The lanes kept showing the fade just left. The view is centred on the new fade; it is zoomed only when Auto Zoom is ticked.</li><li><p><strong>Text View: a name indented with spaces stays indented</strong> after the edit is done (the spaces were saved but not drawn). Choose several rows (Shift or Cmd) and indent one to indent them all.</p></li></ul>
+<h3>Changed</h3>
+<ul><li><strong>Text View:</strong> Compact rows are tighter (18 px). The columns' order and widths are saved in the EDL. Lighter grey look.</li><li><p><strong>The headroom readout</strong> is measured over the whole view, and shows "..." while the file is still being scanned rather than a figure that then changes.</p></li></ul>
+<p>Everything in 1.1.189 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Change a Default Fade in Application Settings &gt; Fades, then make a cross-fade: is it the one you set?</li><li>Edit Fade Mode: step with Prev / Next, with Auto Zoom on and off.</li><li>Text View: indent a run of segment names; try Compact.</li></ul></details></section>
 <section id="v1-1-189"><h2>1.1.189 <span class="date">2026-12-08</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
 <ul><li><strong>Reset in the Preview's loudness pane no longer stops playback.</strong> It clears the measurement, puts the file's declared figures back, and the meter starts measuring again from where the audio is.</li><li><strong>Quit works with Application Settings or Project Settings open</strong> (and any other settings dialog). The dialog is closed first and the Quit carries on, asking about unsaved changes as usual.</li><li><p><strong>A file's channels follow the way your speakers are wired.</strong> A multichannel file that does not say what its channels are, and has as many channels as the Monitor layout, is now read in the order Assign Speakers wires your room, whatever that order is. A room wired with Lw/Rw on outputs 5 and 6 (the Dolby Atmos Renderer's order) named those channels Lss/Rss and played them there. Applies to a file dropped into an EDL, Import MTFF and the Preview. A wiring not on outputs 1 to N still reads SMPTE.</p></li></ul>
 <h3>Changed</h3>
