@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.190](#v1-1-190)** — 2026-12-08
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.189](#v1-1-189)** — 2026-12-08
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.188](#v1-1-188)** — 2026-12-07
@@ -447,6 +449,50 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-190"></a>
+## 1.1.190 — 2026-12-08
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Application Settings > Fades: the Default Fades can be edited there.** One row each for Default Fade-In,
+  Default Fade-Out, Default CrossFade Out and Default CrossFade In: Length (seconds), Shape, and for the cross-fade
+  halves an Overlap %, plus the CrossFade Edit Point Offset. Click a field to type a value. A change applies at once
+  to every open EDL. The cross-fade halves also offer Root-linear and Root-cosine. Defaults can still be saved from
+  Edit Fade Mode's Fade Library under a Default name, and Reset still puts every one back to factory.
+- **Clip gain from the keyboard:** with a clip selected, Cmd+Up / Cmd+Down change its gain by 1 dB, Option+Cmd+Up /
+  Down by 0.1 dB (each clip keeps its own level; one Undo per press). With no clip selected they zoom, as before.
+
+### Fixed
+
+- **Application Settings > Fades:** the Edit Fade Mode Nudge caption no longer sits on top of the
+  "Reset All Default Fades to Factory" button.
+- **Edit Fade Mode: Prev and Next show the fade they go to.** The lanes kept showing the fade just left. The view is
+  centred on the new fade; it is zoomed only when Auto Zoom is ticked.
+- **Text View: a name indented with spaces stays indented** after the edit is done (the spaces were saved but not
+  drawn). Choose several rows (Shift or Cmd) and indent one to indent them all.
+
+### Changed
+
+- **Text View:** Compact rows are tighter (18 px). The columns' order and widths are saved in the EDL. Lighter grey look.
+- **The headroom readout** is measured over the whole view, and shows "..." while the file is still being scanned
+  rather than a figure that then changes.
+
+Everything in 1.1.189 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Change a Default Fade in Application Settings > Fades, then make a cross-fade: is it the one you set?
+- Edit Fade Mode: step with Prev / Next, with Auto Zoom on and off.
+- Text View: indent a run of segment names; try Compact.
+
+[Back to the list of versions](#versions)
 
 ---
 
