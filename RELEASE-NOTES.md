@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.191](#v1-1-191)** — 2026-12-08
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.190](#v1-1-190)** — 2026-12-08
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.189](#v1-1-189)** — 2026-12-08
@@ -449,6 +451,50 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-191"></a>
+## 1.1.191 — 2026-12-08
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New: Import SACD Image
+
+- **Plain SACD image files (.iso) open**, as well as SACD DDP, UCMF and Sony CMF folders. An encrypted disc's audio
+  cannot be read from an .iso.
+- **The multichannel area is imported too.** Each area of the disc becomes a DSF (the multichannel one is saved beside
+  the stereo one as "<name> (Multichannel).dsf"), and one new window opens with an EDL per area. The multichannel EDL
+  has a track per speaker (L R C LFE Ls Rs) on a 5.1 Source layout, in one Edit Group, with its own marks. A
+  five-channel area has no LFE track. Export SACD Image still writes a stereo area only.
+- **Japanese, Korean and Chinese disc text is read** (and Big5 Traditional Chinese). Export SACD Image cannot write
+  such text back yet; the import's notes say so.
+- **A track window opens once the disc is read.** It lists the tracks with their ISRCs and lengths, every tick empty,
+  and offers two results:
+  - **Import:** the whole disc as EDLs, as above. Greyed while a track is ticked or a range is typed.
+  - **Extract...:** the ticked tracks, one file each ("01 Title.dsf"), or a From / To stretch (mm:ss:ff, 75 frames a
+    second) as one file, into a folder you choose. It asks before replacing a file. No EDL is made.
+- **Extract as DSF, DSDIFF, or DSDIFF with the DST kept.** A DSF carries the track's title, performer, the disc title
+  and the ISRC in its tags. A DSDIFF carries the stretch's track starts, index points and their text. "DSDIFF with the
+  DST kept" copies the disc's compressed frames as they are, with no decoding (fast); it is offered for a DST disc only.
+
+### Fixed
+
+- **Import SACD Image's save dialog** no longer cuts a typed name such as "Mix.1" to "Mix.dsf".
+
+Everything in 1.1.190 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Import a disc that has a multichannel area: do both EDLs open, and does the 5.1 one play on the right speakers?
+- Open an .iso.
+- A disc with Japanese, Korean or Chinese text: does it read correctly?
+- Extract a few tracks as DSF, then as DSDIFF, then as DSDIFF with the DST kept, and open them in another application
+  (Pyramix, a player): do they play, and are the tags and markers there?
+
+[Back to the list of versions](#versions)
 
 ---
 
