@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.189](#v1-1-189)** — 2026-12-08
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.188](#v1-1-188)** — 2026-12-07
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.187](#v1-1-187)** — 2026-12-06
@@ -445,6 +447,53 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-189"></a>
+## 1.1.189 — 2026-12-08
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **Reset in the Preview's loudness pane no longer stops playback.** It clears the measurement, puts the file's
+  declared figures back, and the meter starts measuring again from where the audio is.
+- **Quit works with Application Settings or Project Settings open** (and any other settings dialog). The dialog is
+  closed first and the Quit carries on, asking about unsaved changes as usual.
+- **A file's channels follow the way your speakers are wired.** A multichannel file that does not say what its
+  channels are, and has as many channels as the Monitor layout, is now read in the order Assign Speakers wires your
+  room, whatever that order is. A room wired with Lw/Rw on outputs 5 and 6 (the Dolby Atmos Renderer's order) named
+  those channels Lss/Rss and played them there. Applies to a file dropped into an EDL, Import MTFF and the Preview.
+  A wiring not on outputs 1 to N still reads SMPTE.
+
+### Changed
+
+- **Monitor dither, Automatic:** also dithers when the file is finer than an integer output with nothing else
+  changing it (a 32-bit float file to a 24-bit device). A floating-point output is never dithered, and neither is a
+  float file on a 32-bit integer device.
+- **The Preview's DIRECT lamp lights only when the file goes out exactly as it is:** no processing, no
+  conversion to a shorter word length, Main Output at 0 dB, no dither. "DIRECT+G" is gone. When it is out, its tooltip
+  says why. A 32-bit float MTFF on a 32-bit device can now light it.
+- **A DITHER lamp in the Preview**, under DIRECT: lit while dithering; its tooltip gives the bit depth and type.
+- **Source Channels: a third file order, WAVE (Microsoft):** L R C LFE, the rear pair before the side pair, then
+  the tops, for 5.1, 7.1, 5.1.4 and 7.1.4. SMPTE (the Dolby Atmos Renderer's input order) and Film (Pro Tools' order)
+  as before.
+- **Find Best Buffer Size** now also tries 256 samples (256 to 4096), and opens from a button in Application Settings >
+  General, beside Keyboard Shortcuts. It is no longer in the Tools menu.
+
+Everything in 1.1.188 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Play a 32-bit float file on a 24-bit device: is DITHER lit and DIRECT out, and does the tooltip say why?
+- Quit with Application Settings or Project Settings open.
+- If your room is wired in an order other than SMPTE: drop an unlabelled multichannel file into an EDL. Do the track
+  names and outputs match your speakers?
+
+[Back to the list of versions](#versions)
 
 ---
 
