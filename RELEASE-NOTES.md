@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.193](#v1-1-193)** — 2026-12-11
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.192](#v1-1-192)** — 2026-12-11
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. soundBlade 3.0 is now soundBlade Mastering. The app installs as "soundBlade Mastering.app"; the menu bar still reads soundBlade, and your settings, logs and licence are unchanged. On first launch it offers to move an old "soundBlade 3.0.app" to the Trash (it asks; "Keep" is remembered).
 - **[1.1.191](#v1-1-191)** — 2026-12-08
@@ -386,6 +388,49 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-193"></a>
+## 1.1.193 — 2026-12-11
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **A binaural export keeps its source's loudness, and says so.** A binaural render puts every speaker into two ears,
+  so a master delivered at -18 LUFS / -1 dBTP came out several dB louder and over full scale. Every binaural file
+  (Export ▸ Binaural, and the Preview's Render ▸ Binaural) is now set to the source's integrated loudness by one gain
+  over the whole file; nothing is limited. At the end of the export a window lists, for each binaural file, the
+  source's loudness and true peak, the binaural render's, the gain applied and what was written, with a warning if
+  the file goes over full scale. The same lines are in the log ("Binaural loudness:"). Listening on headphones keeps
+  its present level, so the exported file can now be quieter than what you hear.
+- **Open… picks folders too** in the Preview. A folder brings all the audio inside it, sub-folders included, exactly
+  as dropping it does; a DDP folder opens its image.
+
+### Fixed
+
+- **Binaural with SOFA (HRTF) now plays the LFE**, 10 dB up and in both ears, not placed (as Apple and Dolby do).
+  Until now the SOFA renderer left the LFE out entirely. Apple and Auro handle the LFE themselves, unchanged.
+
+- **Binaural with SOFA (HRTF) played far too loud.** The HRTF file's level was set from a measurement below the head
+  instead of straight ahead, so every direction came out 7 to 16 dB hot, by a different amount for each HRTF file.
+  Now a speaker straight ahead reaches each ear at its own level; the five supplied HRTF files play within about 3 dB
+  of each other. SOFA is much quieter than in 1.1.192, in playback and in binaural exports.
+
+Everything in 1.1.192 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Export an ADM delivered at -18 LUFS / -1 dBTP to **Binaural**: does the report show the file at the source's
+  loudness, and is the true peak where you expect? Please send the report's lines.
+- With **Binaural** on and **SOFA (HRTF)**: is the level now close to Apple's, and does the LFE sit right?
+- With **Auro** as the binaural renderer: is there any case with no sound? If so, send the log and say which file,
+  layout and sample rate.
+
+[Back to the list of versions](#versions)
 
 ---
 
