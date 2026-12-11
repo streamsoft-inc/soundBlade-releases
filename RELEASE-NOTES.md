@@ -1,287 +1,222 @@
-# soundBlade 3.0 — Release Notes
+# soundBlade Mastering — Release Notes
 
-**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+**soundBlade Mastering Beta. An NDA must be signed to use this software.**
 
 Every release, newest first. Each links to its full notes below.
 
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.192](#v1-1-192)** — 2026-12-11
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. soundBlade 3.0 is now soundBlade Mastering. The app installs as "soundBlade Mastering.app"; the menu bar still reads soundBlade, and your settings, logs and licence are unchanged. On first launch it offers to move an old "soundBlade 3.0.app" to the Trash (it asks; "Keep" is remembered).
 - **[1.1.191](#v1-1-191)** — 2026-12-08
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.190](#v1-1-190)** — 2026-12-08
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.189](#v1-1-189)** — 2026-12-08
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.188](#v1-1-188)** — 2026-12-07
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.187](#v1-1-187)** — 2026-12-06
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.186](#v1-1-186)** — 2026-12-06
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.185](#v1-1-185)** — 2026-12-06
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.184](#v1-1-184)** — 2026-12-06
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.183](#v1-1-183)** — 2026-12-06
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.182](#v1-1-182)** — 2026-12-05
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.181](#v1-1-181)** — 2026-12-04
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.180](#v1-1-180)** — 2026-12-04
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.179](#v1-1-179)** — 2026-12-04
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.178](#v1-1-178)** — 2026-12-04
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.177](#v1-1-177)** — 2026-12-03
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.176](#v1-1-176)** — 2026-12-03
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.175](#v1-1-175)** — 2026-12-02
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.174](#v1-1-174)** — 2026-12-02
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.173](#v1-1-173)** — 2026-12-01
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.172](#v1-1-172)** — 2026-11-30
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.171](#v1-1-171)** — 2026-11-29
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.170](#v1-1-170)** — 2026-11-29
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.169](#v1-1-169)** — 2026-11-28
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.168](#v1-1-168)** — 2026-11-28
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.167](#v1-1-167)** — 2026-11-28
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.166](#v1-1-166)** — 2026-11-27
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.165](#v1-1-165)** — 2026-11-26
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.164](#v1-1-164)** — 2026-11-26
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.163](#v1-1-163)** — 2026-11-26
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.162](#v1-1-162)** — 2026-11-26
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.161](#v1-1-161)** — 2026-11-26
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.160](#v1-1-160)** — 2026-11-25
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.159](#v1-1-159)** — 2026-11-25
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.158](#v1-1-158)** — 2026-11-25
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.157](#v1-1-157)** — 2026-11-23
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.156](#v1-1-156)** — 2026-11-23
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.155](#v1-1-155)** — 2026-11-22
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.154](#v1-1-154)** — 2026-11-22
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.153](#v1-1-153)** — 2026-11-22
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.152](#v1-1-152)** — 2026-11-22
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.151](#v1-1-151)** — 2026-11-21
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build updates the User Guide for Edit Fade Mode. The program itself is unchanged from 1.1.150.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build updates the User Guide for Edit Fade Mode. The program itself is unchanged from 1.1.150.
 - **[1.1.150](#v1-1-150)** — 2026-11-21
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build rebuilds the editing in Edit Fade Mode to follow the original soundBlade HD behaviour.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build rebuilds the editing in Edit Fade Mode to follow the original soundBlade HD behaviour.
 - **[1.1.149](#v1-1-149)** — 2026-11-21
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build adds pass-through to the User Guide. The program itself is unchanged from 1.1.148.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build adds pass-through to the User Guide. The program itself is unchanged from 1.1.148.
 - **[1.1.148](#v1-1-148)** — 2026-11-21
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build fixes the click that could follow a seamless join between two files in the Preview.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build fixes the click that could follow a seamless join between two files in the Preview.
 - **[1.1.147](#v1-1-147)** — 2026-11-21
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build adds pass-through of Dolby streams to a receiver over HDMI, and answers a tester's report on ADM, MKV and AC Connect.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build adds pass-through of Dolby streams to a receiver over HDMI, and answers a tester's report on ADM, MKV and AC Connect.
 - **[1.1.146](#v1-1-146)** — 2026-11-20
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build fixes two faults when playing from the phone (AC Connect): an album that skipped its first tracks, and soundBlade not closing when quit while a stream was playing.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build fixes two faults when playing from the phone (AC Connect): an album that skipped its first tracks, and soundBlade not closing when quit while a stream was playing.
 - **[1.1.145](#v1-1-145)** — 2026-11-20
-  - This build fixes a crash on quit while streaming or uploading, refuses MKV files sent from the phone (AC Connect), and adds Clear List to the Preview's file list menus.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. This build fixes a crash on quit while streaming or uploading, refuses MKV files sent from the phone (AC Connect), and adds Clear List to the Preview's file list menus.
 - **[1.1.144](#v1-1-144)** — 2026-11-19
-  - This build adds choosing an MKV's audio stream and its picture in the Preview, decodes Auro albums played from Artist Connection, and makes the Preview's Play wait for the audio device after a sample rate change.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. This build adds choosing an MKV's audio stream and its picture in the Preview, decodes Auro albums played from Artist Connection, and makes the Preview's Play wait for the audio device after a sample rate change.
 - **[1.1.143](#v1-1-143)** — 2026-11-17
-  - This build adds pair rows to the Desk and changes how the internal loop is connected.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. This build adds pair rows to the Desk and changes how the internal loop is connected.
 - **[1.1.142](#v1-1-142)** — 2026-11-17
-  - This build carries the AC Connect fixes that were missing from 1.1.141, and the work done since: burning a CD, importing an SACD image, Desk Events that stay with their audio, and a newer version of the iLok protection.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. This build carries the AC Connect fixes that were missing from 1.1.141, and the work done since: burning a CD, importing an SACD image, Desk Events that stay with their audio, and a newer version of the iLok protection.
 - **[1.1.141](#v1-1-141)** — 2026-11-15
-  - More fixes to how plug-ins play, following 1.1.140: after a sample rate change, on the Master, in what Save stores, and a crash when adding some plug-ins to the Master.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. More fixes to how plug-ins play, following 1.1.140: after a sample rate change, on the Master, in what Save stores, and a crash when adding some plug-ins to the Master.
 - **[1.1.140](#v1-1-140)** — 2026-11-15
-  - Playback now nulls against an export when plug-ins are in the EDL, moved files are asked for once, and the Export window remembers how you left it.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Playback now nulls against an export when plug-ins are in the EDL, moved files are asked for once, and the Export window remembers how you left it.
 - **[1.1.139](#v1-1-139)** — 2026-11-11
-  - ADM Source as the mix, Save As Default for your room's layout, object sizes in the room, new Loop modes in the Preview, and fixes to record metering.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. ADM Source as the mix, Save As Default for your room's layout, object sizes in the room, new Loop modes in the Preview, and fixes to record metering.
 - **[1.1.138](#v1-1-138)** — 2026-11-11
-  - DDEX from Mark Info, Import DDEX, export from Album Info, upload to Artist Connection, and a Preview laid out in four columns.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. DDEX from Mark Info, Import DDEX, export from Album Info, upload to Artist Connection, and a Preview laid out in four columns.
 - **[1.1.137](#v1-1-137)** — 2026-11-10
-  - 9.1.6 and 9.1.4 now use the standard SMPTE channel order, the Preview lets you say what a file's channels are, and disc images bring their album and track details with them.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. 9.1.6 and 9.1.4 now use the standard SMPTE channel order, the Preview lets you say what a file's channels are, and disc images bring their album and track details with them.
 - **[1.1.136](#v1-1-136)** — 2026-11-08
-  - Pyramix MTFF masters, track rows in the Preview, MKV files, Exclusive Access, and bit-perfect playback shown by a DIRECT lamp.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Pyramix MTFF masters, track rows in the Preview, MKV files, Exclusive Access, and bit-perfect playback shown by a DIRECT lamp.
 - **[1.1.135](#v1-1-135)** — 2026-11-07
-  - Text View works again, a selected clip comes first for Delete, Cut and Copy, Save keeps backups, and one EDL can now record another.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Text View works again, a selected clip comes first for Delete, Cut and Copy, Save keeps backups, and one EDL can now record another.
 - **[1.1.134](#v1-1-134)** — 2026-11-06
-  - Play starts sooner, playback now lands where the export does, and an export crash is fixed.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Play starts sooner, playback now lands where the export does, and an export crash is fixed.
 - **[1.1.133](#v1-1-133)** — 2026-11-05
-  - DDP and SACD from the Album View, a Destination that stays set, and a progress display for the SA-CD Verifier.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. DDP and SACD from the Album View, a Destination that stays set, and a progress display for the SA-CD Verifier.
 - **[1.1.132](#v1-1-132)** — 2026-11-05
-  - One fix to the Preview.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. One fix to the Preview.
 - **[1.1.131](#v1-1-131)** — 2026-11-05
-  - A new 9.1.4 layout, artwork on your tracks, a reworked Preview, and plug-in problems that now stop an export instead of being left out of it.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. A new 9.1.4 layout, artwork on your tracks, a reworked Preview, and plug-in problems that now stop an export instead of being left out of it.
 - **[1.1.130](#v1-1-130)** — 2026-11-04
-  - SACD export — fixes from the 1.1.129 tester report
-  - SA-CD Verifier no longer crashes
-  - Hybrid without a CD DDP
-  - Only what goes to the plant
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.129](#v1-1-129)** — 2026-11-04
-  - SACD export
-  - The SA-CD Verifier
-  - DSD fades (new option, off by default — please listen)
-  - Smart splice points removed
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.128](#v1-1-128)** — 2026-11-03
-  - SACD export — what's new after the first tester report
-  - Hybrid discs
-  - Convert SACD Cutting Master
-  - MD5 checksum file
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.127](#v1-1-127)** — 2026-11-01
-  - DST compression
-  - DSD64 only
-  - Butt splices only
-  - Clips may not overlap
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.126](#v1-1-126)** — 2026-11-01
-  - New: DSD files (.dsf) — please test
-  - Coming: SACD export (not in this build)
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.125](#v1-1-125)** — 2026-10-26
-  - Azimuth
-  - Elevation
-  - Distance
-  - Correct angles
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.124](#v1-1-124)** — 2026-10-25
-  - Copy protection
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.123](#v1-1-123)** — 2026-10-24
-  - Exports and playback null
-  - Editing
-  - Playback
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.122](#v1-1-122)** — 2026-10-23
-  - Copy and Paste
-  - Exporting files that come back into the EDL
-  - Test Suite
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.121](#v1-1-121)** — 2026-10-23
-  - Sonic Mastering EQ
-  - Album View
-  - Export ADM
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.120](#v1-1-120)** — 2026-10-22
-  - Album View
-  - Assemble Album
-  - Layouts
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.119](#v1-1-119)** — 2026-10-22
-  - Meters
-  - Preview: Album Info
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.118](#v1-1-118)** — 2026-10-21
-  - Named speaker layouts
-  - Monitor outputs
-  - Text
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.117](#v1-1-117)** — 2026-10-19
-  - Playback: plug-ins rendered ahead
-  - The playhead and meters follow the sound
-  - Editing
-  - Keyboard Shortcuts
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.116](#v1-1-116)** — 2026-10-13
-  - Album View: Sync to Stereo Reference
-  - Open File with several files
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.115](#v1-1-115)** — 2026-10-13
-  - Edit Fade Mode
-  - Album View
-  - EDL tabs
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.114](#v1-1-114)** — 2026-10-12
-  - The Album Desk
-  - The Album View
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.113](#v1-1-113)** — 2026-10-12
-  - EDL tabs
-  - The Album View tab
-  - Export
-  - Mark Info
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.112](#v1-1-112)** — 2026-10-11
-  - Monitoring: nothing in extra speakers
-  - Panner / Objects window
-  - The EDL
-  - Files window and Artist Connection
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.111](#v1-1-111)** — 2026-10-11
-  - Fixed: Master Desk plug-ins on wide layouts
-  - New Project window
-  - The EDL
-  - Choosing plug-ins
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.110](#v1-1-110)** — 2026-10-09
-  - ADMs with objects: the bed is never changed
-  - What each file becomes
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.109](#v1-1-109)** — 2026-10-09
-  - ADMs with objects play in 7.1.4 — this changes the sound
-  - Render (Preview)
-  - Exports keep heights silent
-  - Faster renders of MP4, FLAC and Auro
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.108](#v1-1-108)** — 2026-10-09
-  - Binaural now plays the master as authored
-  - Auro-Matic Upmix (Preview, monitoring only)
-  - Save deliverables from the Preview
-  - Preview meters
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.107](#v1-1-107)** — 2026-10-07
-  - Auro-3D: named as Auro names them
-  - Artist Connection
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.106](#v1-1-106)** — 2026-10-06
-  - Objects: room-centric (changes what plays and prints)
-  - Auro-3D and Auro-Cx
-  - Preview
-  - EDL
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.105](#v1-1-105)** — 2026-10-04
-  - Artist Connection: albums and sharing for review
-  - Claude can control soundBlade (off by default)
-  - AC Connect (off by default, on your network)
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.104](#v1-1-104)** — 2026-10-04
-  - Removing the last file asks whether to delete the album info too
-  - Hover a file to see its whole name
-  - Hover the room
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.103](#v1-1-103)** — 2026-10-03
-  - Preview window — checking a stereo album
-  - Metadata
-  - DDEX
-  - Loudness
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.102](#v1-1-102)** — 2026-09-27
-  - Speaker layouts
-  - Preview window
-  - Waveform caches
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.101](#v1-1-101)** — 2026-09-26
-  - A clip fade you hear is now bit-for-bit the fade that exports
-  - One small change you may notice
-  - Null test a fade
-  - Play a busy EDL at a 512 buffer
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.100](#v1-1-100)** — 2026-09-26
-  - This release answers the latest round of tester reports.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. This release answers the latest round of tester reports.
 - **[1.1.99](#v1-1-99)** — 2026-09-26
-  - Fixed: playback could hear a plug-in out of time against the other tracks
-  - Fixed: changing a plug-in while playing could slide the mix
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software.
 - **[1.1.98](#v1-1-98)** — 2026-09-26
-  - Please update from 1.1.97. It fixes an export problem in 1.1.97.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Please update from 1.1.97. It fixes an export problem in 1.1.97.
 - **[1.1.97](#v1-1-97)** — 2026-09-25
-  - Streaming export is now the default.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Streaming export is now the default.
 - **[1.1.96](#v1-1-96)** — 2026-09-25
-  - A new way to export — a second at a time, straight to disk — ready to try, and a fix for plug-ins on very short Desk Events.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. A new way to export — a second at a time, straight to disk — ready to try, and a fix for plug-ins on very short Desk Events.
 - **[1.1.95](#v1-1-95)** — 2026-09-25
-  - Plug-ins in Edit Groups, plug-in latency, and playback that no longer drops out when the disk falls behind.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Plug-ins in Edit Groups, plug-in latency, and playback that no longer drops out when the disk falls behind.
 - **[1.1.94](#v1-1-94)** — 2026-09-24
-  - One change to the Export window.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. One change to the Export window.
 - **[1.1.93](#v1-1-93)** — 2026-09-24
-  - Export fixes and a better question at the end of every export.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Export fixes and a better question at the end of every export.
 - **[1.1.92](#v1-1-92)** — 2026-09-24
-  - Two things testers asked for.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Two things testers asked for.
 - **[1.1.91](#v1-1-91)** — 2026-09-24
-  - DDEX arrives in the Preview, plus layout and header fixes.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. DDEX arrives in the Preview, plus layout and header fixes.
 - **[1.1.90](#v1-1-90)** — 2026-09-23
-  - A small follow-up to 1.1.89.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. A small follow-up to 1.1.89.
 - **[1.1.89](#v1-1-89)** — 2026-09-23
-  - Metadata you can gather, import and deliver: a metadata record beside every file, import from CSV or Excel into Mark Info and the Preview, a cover image for the album, and exported songs that carry it all with them. Plus a compact EDL header for locked EDLs.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Metadata you can gather, import and deliver: a metadata record beside every file, import from CSV or Excel into Mark Info and the Preview, a cover image for the album, and exported songs that carry it all with them. Plus a compact EDL header for locked EDLs.
 - **[1.1.88](#v1-1-88)** — 2026-09-22
-  - Speaker naming in SMPTE or ITU-R, a Room view seen from the listener's seat, diffuse objects heard as diffuse, and ADM object timing read correctly. This release also carries the playback corrections prepared as 1.1.87, which was withdrawn before most testers received it.
+  - soundBlade 3.0 Beta. An NDA must be signed to use this software. Speaker naming in SMPTE or ITU-R, a Room view seen from the listener's seat, diffuse objects heard as diffuse, and ADM object timing read correctly. This release also carries the playback corrections prepared as 1.1.87, which was withdrawn before most testers received it.
 - **[1.1.87](#v1-1-87)** — 2026-09-21
   - Audio correctness: nothing left over when you press Play, Desk Events that start and end on the sample you put them on, and an object panner that moves smoothly and prints what you monitored.
 - **[1.1.86](#v1-1-86)** — 2026-09-21
@@ -454,10 +389,99 @@ Every release, newest first. Each links to its full notes below.
 
 ---
 
+<a name="v1-1-192"></a>
+## 1.1.192 — 2026-12-11
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. **soundBlade 3.0 is now soundBlade Mastering.** The app installs as "soundBlade Mastering.app"; the menu bar still reads soundBlade, and your settings, logs and licence are unchanged. On first launch it offers to move an old "soundBlade 3.0.app" to the Trash (it asks; "Keep" is remembered).
+
+### New: Capture
+
+**An EDL re-recorded onto itself, in real time, while you listen**: Export Selection and Insert, but played and
+recorded instead of rendered. In the **EDL** menu:
+
+- **Capture Selection** plays the selection (a time range, or selected clips) and stops by itself at its end.
+- **Capture (Wild)** plays from the Edit Point (or the playhead) until you press Stop.
+
+Each track is recorded **after its own plug-ins** (Desk Events and Edit Group plug-ins) and **before its fader**, one
+file per track, named and placed by **Windows > New Soundfile Settings**. On Stop, each file replaces that span on its
+own track (cross-faded at the edges, as an insert is), **one Undo** puts it all back. It asks first, unless Edit
+Recording is ticked; a capture that is silent or lost audio always asks.
+
+- **Which tracks:** with tracks selected, those tracks' Edit Groups; otherwise every unmuted track with audio there.
+  Muted tracks are not captured.
+- **No Master chain:** a track's capture is that track, as Export Selection and Insert prints it. The Desk, Master
+  plug-ins and monitoring do not reach the files.
+- **No second EDL, no M channels, no arming.** Capture is refused while a track is armed, while Loop is on, or while
+  Process at EDL Rate converts.
+- **Artist Connection (streamed) clips can be captured**, which an export cannot do.
+
+### Recording
+
+- **A take that is digital silence is never inserted without asking**, even with Edit Recording ticked. The Stop
+  report names it.
+- **Recording from an M channel that nothing sends to is refused**, naming the tracks. (An M channel carries audio
+  only when a track in ANOTHER EDL has its **Out** box set to it; an EDL cannot record its own output: use Capture.)
+- **Tooltips** on Record, R, O, OBJ, and the In and Out boxes now say how arming, record-enable and M channels fit
+  together.
+
+### The panner
+
+- **The Panner/Objects window opens beside the button you clicked** (a track's O button or OBJ box).
+- **Set Output…** in the panner sends the track to a fixed output and removes the panner. The pan is kept: choose
+  "Panned" in the same menu, or right-click the track > Restore Panner, to give it back.
+
+### Fixed
+
+- **A Stereo EDL no longer keeps a 7.1.4 Desk.** A track panned by hand (its O button) counted as an ADM object and
+  widened the Desk, the Master plug-ins and every export to 7.1.4 for good; choosing Stereo again did not bring it
+  back. Only an ADM's own objects do that now. A Stereo EDL already stuck on 7.1.4 returns to Stereo when opened.
+- **The Monitor button's amber text is explained in its tooltip:** amber means the Monitor is not the Source; you hear
+  a fold-down, and the Desk and exports stay the Source.
+- **Open Project / Open EDL no longer try to read an audio file or a huge file as an old soundBlade document** (which
+  could hang the app).
+
+### Changed since 1.1.191
+
+- **One Settings window** (soundBlade ▸ Settings…, Cmd-,): a list on the left, Find bottom left, every change applies
+  at once. **Assign Speakers** is now in Application Settings; the Binaural page is **Speakers**; the Project's
+  Speakers page is gone. Project Settings: Waveform Detail is on **View**; General is split into **Recording** and
+  **Folders**.
+- **The Preview**: the Open button reads **Files**; File > Open File opens into the Preview when it is in front;
+  **File > Save Playlist…**; right-click files to **Upload to <studio>**. Its Monitor menu lists the room's own layout
+  and shows wider layouts greyed. The top half can be dragged taller.
+- **Auro-Matic Upmix now upmixes stereo** onto a wider room too (never mono, never binaural material).
+- **Dolby TrueHD, DTS and Auro-Cx are off by default.** Opening one shows a warning (with "Do not show this again").
+  Hold **Ctrl-Shift** at launch to turn them on for one run.
+- **The Preview: DSD to a DSD DAC (DoP)** and **Enable USB Volume Control**, per device in Audio I/O Settings, and **a
+  main fader level per file**.
+- **Find Best Buffer Size** shows a plain result with a score per size.
+- **Licence Not Found** window: clearer text with an iLok attached, **Check Now**, and Restart as the default after
+  30 s.
+- **Apple Spatial Audio** is offered as a binaural renderer.
+
+Everything in 1.1.191 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- **Capture Selection** on an EDL with plug-ins on its tracks: does the captured audio sound exactly like what played,
+  land in place, and leave the track's fader where it was? Does Undo put the original back?
+- **Capture (Wild):** start, stop by hand. Does the inserted clip end where you stopped?
+- In a Stereo EDL, pan a track with O, switch the Monitor to 7.1.4 and back to Stereo: does the Desk return to two
+  channels?
+- Open the panner from a track: does the window appear beside the button? Does Set Output… put the track back on a
+  speaker?
+- If you recorded from M channels before: arm a track on an M nothing sends to and press Play. Is the message clear?
+
+[Back to the list of versions](#versions)
+
+---
+
 <a name="v1-1-191"></a>
 ## 1.1.191 — 2026-12-08
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New: Import SACD Image
 
@@ -501,7 +525,7 @@ Everything in 1.1.190 is included.
 <a name="v1-1-190"></a>
 ## 1.1.190 — 2026-12-08
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -545,7 +569,7 @@ Everything in 1.1.189 is included.
 <a name="v1-1-189"></a>
 ## 1.1.189 — 2026-12-08
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Fixed
 
@@ -592,7 +616,7 @@ Everything in 1.1.188 is included.
 <a name="v1-1-188"></a>
 ## 1.1.188 — 2026-12-07
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Fixed
 
@@ -630,7 +654,7 @@ Everything in 1.1.187 is included.
 <a name="v1-1-187"></a>
 ## 1.1.187 — 2026-12-06
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Changed
 
@@ -662,7 +686,7 @@ Everything in 1.1.186 is included.
 <a name="v1-1-186"></a>
 ## 1.1.186 — 2026-12-06
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Fixed
 
@@ -693,7 +717,7 @@ Everything in 1.1.185 is included.
 <a name="v1-1-185"></a>
 ## 1.1.185 — 2026-12-06
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -727,7 +751,7 @@ Everything in 1.1.184 is included.
 <a name="v1-1-184"></a>
 ## 1.1.184 — 2026-12-06
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Fixed
 
@@ -750,7 +774,7 @@ Everything in 1.1.183 is included.
 <a name="v1-1-183"></a>
 ## 1.1.183 — 2026-12-06
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Changed
 
@@ -802,7 +826,7 @@ Everything in 1.1.182 is included.
 <a name="v1-1-182"></a>
 ## 1.1.182 — 2026-12-05
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Changed
 
@@ -846,7 +870,7 @@ Everything in 1.1.181 is included.
 <a name="v1-1-181"></a>
 ## 1.1.181 — 2026-12-04
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Changed
 
@@ -885,7 +909,7 @@ Everything in 1.1.180 is included.
 <a name="v1-1-180"></a>
 ## 1.1.180 — 2026-12-04
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Fixed
 
@@ -919,7 +943,7 @@ Everything in 1.1.179 is included.
 <a name="v1-1-179"></a>
 ## 1.1.179 — 2026-12-04
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -944,7 +968,7 @@ Everything in 1.1.178 is included.
 <a name="v1-1-178"></a>
 ## 1.1.178 — 2026-12-04
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -970,7 +994,7 @@ Everything in 1.1.177 is included.
 <a name="v1-1-177"></a>
 ## 1.1.177 — 2026-12-03
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1021,7 +1045,7 @@ Everything in 1.1.176 is included.
 <a name="v1-1-176"></a>
 ## 1.1.176 — 2026-12-03
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1057,7 +1081,7 @@ Everything in 1.1.175 is included.
 <a name="v1-1-175"></a>
 ## 1.1.175 — 2026-12-02
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1091,7 +1115,7 @@ Everything in 1.1.174 is included.
 <a name="v1-1-174"></a>
 ## 1.1.174 — 2026-12-02
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1134,7 +1158,7 @@ Everything in 1.1.173 is included.
 <a name="v1-1-173"></a>
 ## 1.1.173 — 2026-12-01
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1167,7 +1191,7 @@ Everything in 1.1.172 is included.
 <a name="v1-1-172"></a>
 ## 1.1.172 — 2026-11-30
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1217,7 +1241,7 @@ Everything in 1.1.171 is included.
 <a name="v1-1-171"></a>
 ## 1.1.171 — 2026-11-29
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1236,7 +1260,7 @@ Everything in 1.1.170 is included.
 <a name="v1-1-170"></a>
 ## 1.1.170 — 2026-11-29
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1270,7 +1294,7 @@ Everything in 1.1.169 is included.
 <a name="v1-1-169"></a>
 ## 1.1.169 — 2026-11-28
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### For testers: recording
 
@@ -1304,7 +1328,7 @@ Everything in 1.1.168 is included.
 <a name="v1-1-168"></a>
 ## 1.1.168 — 2026-11-28
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Fixed
 
@@ -1339,7 +1363,7 @@ Everything in 1.1.167 is included.
 <a name="v1-1-167"></a>
 ## 1.1.167 — 2026-11-28
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Fixed
 
@@ -1383,7 +1407,7 @@ Everything in 1.1.166 is included.
 <a name="v1-1-166"></a>
 ## 1.1.166 — 2026-11-27
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Fixed
 
@@ -1411,7 +1435,7 @@ Everything in 1.1.165 is included.
 <a name="v1-1-165"></a>
 ## 1.1.165 — 2026-11-26
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1442,7 +1466,7 @@ Everything in 1.1.164 is included.
 <a name="v1-1-164"></a>
 ## 1.1.164 — 2026-11-26
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1472,7 +1496,7 @@ Everything in 1.1.163 is included.
 <a name="v1-1-163"></a>
 ## 1.1.163 — 2026-11-26
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1494,7 +1518,7 @@ Everything in 1.1.162 is included.
 <a name="v1-1-162"></a>
 ## 1.1.162 — 2026-11-26
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1518,7 +1542,7 @@ Everything in 1.1.161 is included.
 <a name="v1-1-161"></a>
 ## 1.1.161 — 2026-11-26
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1549,7 +1573,7 @@ Everything in 1.1.160 is included.
 <a name="v1-1-160"></a>
 ## 1.1.160 — 2026-11-25
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1576,7 +1600,7 @@ Everything in 1.1.159 is included.
 <a name="v1-1-159"></a>
 ## 1.1.159 — 2026-11-25
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Fixed
 
@@ -1595,7 +1619,7 @@ Everything in 1.1.158 is included.
 <a name="v1-1-158"></a>
 ## 1.1.158 — 2026-11-25
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1638,7 +1662,7 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 <a name="v1-1-157"></a>
 ## 1.1.157 — 2026-11-23
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1679,7 +1703,7 @@ is in the files, and any Auro decoder playing them gaplessly does the same.
 <a name="v1-1-156"></a>
 ## 1.1.156 — 2026-11-23
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1763,7 +1787,7 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 <a name="v1-1-155"></a>
 ## 1.1.155 — 2026-11-22
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Fixed
 
@@ -1796,7 +1820,7 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 <a name="v1-1-154"></a>
 ## 1.1.154 — 2026-11-22
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1832,7 +1856,7 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 <a name="v1-1-153"></a>
 ## 1.1.153 — 2026-11-22
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### New
 
@@ -1872,7 +1896,7 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 <a name="v1-1-152"></a>
 ## 1.1.152 — 2026-11-22
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 
 ### Changed
 
@@ -1906,7 +1930,7 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 <a name="v1-1-151"></a>
 ## 1.1.151 — 2026-11-21
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build updates the User Guide for Edit Fade Mode. The program itself is unchanged from 1.1.150.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build updates the User Guide for Edit Fade Mode. The program itself is unchanged from 1.1.150.
 
 ### User Guide
 
@@ -1932,7 +1956,7 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build upda
 <a name="v1-1-150"></a>
 ## 1.1.150 — 2026-11-21
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build rebuilds the editing in Edit Fade Mode to follow the original soundBlade HD behaviour.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build rebuilds the editing in Edit Fade Mode to follow the original soundBlade HD behaviour.
 
 ### Edit Fade Mode
 
@@ -1993,7 +2017,7 @@ cross-fade after editing it.
 <a name="v1-1-149"></a>
 ## 1.1.149 — 2026-11-21
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build adds pass-through to the User Guide. The program itself is unchanged from 1.1.148.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build adds pass-through to the User Guide. The program itself is unchanged from 1.1.148.
 
 ### User Guide
 
@@ -2017,7 +2041,7 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build adds
 <a name="v1-1-148"></a>
 ## 1.1.148 — 2026-11-21
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build fixes the click that could follow a seamless join between two files in the Preview.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build fixes the click that could follow a seamless join between two files in the Preview.
 
 ### Preview
 
@@ -2046,7 +2070,7 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build fixe
 <a name="v1-1-147"></a>
 ## 1.1.147 — 2026-11-21
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build adds pass-through of Dolby streams to a receiver over HDMI, and answers a tester's report on ADM, MKV and AC Connect.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build adds pass-through of Dolby streams to a receiver over HDMI, and answers a tester's report on ADM, MKV and AC Connect.
 
 ### Pass-through to a receiver (new, for testing)
 
@@ -2118,7 +2142,7 @@ but does not document, so it may behave differently on other Macs and receivers.
 <a name="v1-1-146"></a>
 ## 1.1.146 — 2026-11-20
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build fixes two faults when playing from the phone (AC Connect): an album that skipped its first tracks, and soundBlade not closing when quit while a stream was playing.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build fixes two faults when playing from the phone (AC Connect): an album that skipped its first tracks, and soundBlade not closing when quit while a stream was playing.
 
 ### AC Connect (playing from the Pure Audio Streaming app)
 
@@ -2152,7 +2176,7 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build fixe
 <a name="v1-1-145"></a>
 ## 1.1.145 — 2026-11-20
 
-This build fixes a crash on quit while streaming or uploading, refuses MKV files sent from the phone (AC Connect), and adds Clear List to the Preview's file list menus.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** This build fixes a crash on quit while streaming or uploading, refuses MKV files sent from the phone (AC Connect), and adds Clear List to the Preview's file list menus.
 
 ### Fixes
 
@@ -2189,7 +2213,7 @@ This build fixes a crash on quit while streaming or uploading, refuses MKV files
 <a name="v1-1-144"></a>
 ## 1.1.144 — 2026-11-19
 
-This build adds choosing an MKV's audio stream and its picture in the Preview, decodes Auro albums played from Artist Connection, and makes the Preview's Play wait for the audio device after a sample rate change.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** This build adds choosing an MKV's audio stream and its picture in the Preview, decodes Auro albums played from Artist Connection, and makes the Preview's Play wait for the audio device after a sample rate change.
 
 ### MKV files (Preview, and every EDL that opens them)
 
@@ -2237,7 +2261,7 @@ This build adds choosing an MKV's audio stream and its picture in the Preview, d
 <a name="v1-1-143"></a>
 ## 1.1.143 — 2026-11-17
 
-This build adds pair rows to the Desk and changes how the internal loop is connected.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** This build adds pair rows to the Desk and changes how the internal loop is connected.
 
 ### Desk: rows 3 and 4 are pair rows
 
@@ -2287,7 +2311,7 @@ This build adds pair rows to the Desk and changes how the internal loop is conne
 <a name="v1-1-142"></a>
 ## 1.1.142 — 2026-11-17
 
-This build carries the AC Connect fixes that were missing from 1.1.141, and the work done since: burning a CD, importing an SACD image, Desk Events that stay with their audio, and a newer version of the iLok protection.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** This build carries the AC Connect fixes that were missing from 1.1.141, and the work done since: burning a CD, importing an SACD image, Desk Events that stay with their audio, and a newer version of the iLok protection.
 
 ### AC Connect (playing from the Pure Audio Streaming app)
 
@@ -2375,7 +2399,7 @@ This build carries the AC Connect fixes that were missing from 1.1.141, and the 
 <a name="v1-1-141"></a>
 ## 1.1.141 — 2026-11-15
 
-More fixes to how plug-ins play, following 1.1.140: after a sample rate change, on the Master, in what Save stores, and a crash when adding some plug-ins to the Master.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** More fixes to how plug-ins play, following 1.1.140: after a sample rate change, on the Master, in what Save stores, and a crash when adding some plug-ins to the Master.
 
 ### Plug-ins and the sample rate
 
@@ -2448,7 +2472,7 @@ More fixes to how plug-ins play, following 1.1.140: after a sample rate change, 
 <a name="v1-1-140"></a>
 ## 1.1.140 — 2026-11-15
 
-Playback now nulls against an export when plug-ins are in the EDL, moved files are asked for once, and the Export window remembers how you left it.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Playback now nulls against an export when plug-ins are in the EDL, moved files are asked for once, and the Export window remembers how you left it.
 
 ### Playback and export match
 
@@ -2503,7 +2527,7 @@ the right latency at 88.2 kHz and above (an export was late by 1536 samples at
 <a name="v1-1-139"></a>
 ## 1.1.139 — 2026-11-11
 
-ADM Source as the mix, Save As Default for your room's layout, object sizes in the room, new Loop modes in the Preview, and fixes to record metering.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** ADM Source as the mix, Save As Default for your room's layout, object sizes in the room, new Loop modes in the Preview, and fixes to record metering.
 
 ### ADM masters
 
@@ -2577,7 +2601,7 @@ ADM Source as the mix, Save As Default for your room's layout, object sizes in t
 <a name="v1-1-138"></a>
 ## 1.1.138 — 2026-11-11
 
-DDEX from Mark Info, Import DDEX, export from Album Info, upload to Artist Connection, and a Preview laid out in four columns.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** DDEX from Mark Info, Import DDEX, export from Album Info, upload to Artist Connection, and a Preview laid out in four columns.
 
 ### DDEX
 
@@ -2644,7 +2668,7 @@ DDEX from Mark Info, Import DDEX, export from Album Info, upload to Artist Conne
 <a name="v1-1-137"></a>
 ## 1.1.137 — 2026-11-10
 
-9.1.6 and 9.1.4 now use the standard SMPTE channel order, the Preview lets you say what a file's channels are, and disc images bring their album and track details with them.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** 9.1.6 and 9.1.4 now use the standard SMPTE channel order, the Preview lets you say what a file's channels are, and disc images bring their album and track details with them.
 
 ### 9.1.6 and 9.1.4 in SMPTE order
 
@@ -2706,7 +2730,7 @@ When the Artist Connection app plays to soundBlade's Preview:
 <a name="v1-1-136"></a>
 ## 1.1.136 — 2026-11-08
 
-Pyramix MTFF masters, track rows in the Preview, MKV files, Exclusive Access, and bit-perfect playback shown by a DIRECT lamp.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Pyramix MTFF masters, track rows in the Preview, MKV files, Exclusive Access, and bit-perfect playback shown by a DIRECT lamp.
 
 ### Pyramix MTFF
 
@@ -2813,7 +2837,7 @@ application holds the device, playback stops and soundBlade says so.
 <a name="v1-1-135"></a>
 ## 1.1.135 — 2026-11-07
 
-Text View works again, a selected clip comes first for Delete, Cut and Copy, Save keeps backups, and one EDL can now record another.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Text View works again, a selected clip comes first for Delete, Cut and Copy, Save keeps backups, and one EDL can now record another.
 
 ### Text View
 
@@ -2932,7 +2956,7 @@ Everything else is as in 1.1.134.
 <a name="v1-1-134"></a>
 ## 1.1.134 — 2026-11-06
 
-Play starts sooner, playback now lands where the export does, and an export crash is fixed.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Play starts sooner, playback now lands where the export does, and an export crash is fixed.
 
 ### Play no longer waits for plug-ins it cannot reach
 
@@ -3053,7 +3077,7 @@ Everything else is as in 1.1.133.
 <a name="v1-1-133"></a>
 ## 1.1.133 — 2026-11-05
 
-DDP and SACD from the Album View, a Destination that stays set, and a progress display for the SA-CD Verifier.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** DDP and SACD from the Album View, a Destination that stays set, and a progress display for the SA-CD Verifier.
 
 ### New: Export DDP and SACD from the Album View
 
@@ -3119,7 +3143,7 @@ Everything else is as in 1.1.132.
 <a name="v1-1-132"></a>
 ## 1.1.132 — 2026-11-05
 
-One fix to the Preview.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** One fix to the Preview.
 
 ### Fix: the Layout pane's Out column follows the speaker layout
 
@@ -3136,7 +3160,7 @@ Everything else is as in 1.1.131.
 <a name="v1-1-131"></a>
 ## 1.1.131 — 2026-11-05
 
-A new 9.1.4 layout, artwork on your tracks, a reworked Preview, and plug-in problems that now stop an export instead of being left out of it.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** A new 9.1.4 layout, artwork on your tracks, a reworked Preview, and plug-in problems that now stop an export instead of being left out of it.
 
 ### New: 9.1.4 speaker layout
 
@@ -3228,6 +3252,8 @@ Everything else is as in 1.1.130.
 <a name="v1-1-130"></a>
 ## 1.1.130 — 2026-11-04
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### SACD export — fixes from the 1.1.129 tester report
 
 Thank you — and great to hear the DSD clicks between tracks are gone, and that the UCMF →
@@ -3309,6 +3335,8 @@ Everything else is as in 1.1.129.
 <a name="v1-1-129"></a>
 ## 1.1.129 — 2026-11-04
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### SACD export
 
 #### The SA-CD Verifier
@@ -3384,6 +3412,8 @@ Everything else is as in 1.1.128.
 <a name="v1-1-128"></a>
 ## 1.1.128 — 2026-11-03
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### SACD export — what's new after the first tester report
 
 Thank you for the first reports — and yes, Pyramix imports the Sony CMF.
@@ -3450,6 +3480,8 @@ Everything else is as in 1.1.127.
 <a name="v1-1-127"></a>
 ## 1.1.127 — 2026-11-01
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### New: Export SACD Image — please test
 
 **File > Export > Export SACD Image…** writes an SACD cutting master from an EDL of
@@ -3512,6 +3544,8 @@ Everything else is as in 1.1.126.
 
 <a name="v1-1-126"></a>
 ## 1.1.126 — 2026-11-01
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### New: DSD files (.dsf) — please test
 
@@ -3585,6 +3619,8 @@ Everything else is as in 1.1.125.
 <a name="v1-1-125"></a>
 ## 1.1.125 — 2026-10-26
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### New: Speaker Position correction — please test
 
 If your speakers are not exactly where the layout says they should be, soundBlade can
@@ -3649,6 +3685,8 @@ Everything else is as in 1.1.124.
 <a name="v1-1-124"></a>
 ## 1.1.124 — 2026-10-25
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Copy protection
 
 - The app is now shipped with its debug symbols stripped, as a release should be.
@@ -3662,6 +3700,8 @@ Everything else is as in 1.1.123.
 
 <a name="v1-1-123"></a>
 ## 1.1.123 — 2026-10-24
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### Exports and playback null
 
@@ -3715,6 +3755,8 @@ Everything else is as in 1.1.122.
 <a name="v1-1-122"></a>
 ## 1.1.122 — 2026-10-23
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Copy and Paste
 
 - **Copy with a time selection or In/Out copies only that region** -- not the
@@ -3763,6 +3805,8 @@ Everything else is as in 1.1.121.
 <a name="v1-1-121"></a>
 ## 1.1.121 — 2026-10-23
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Sonic Mastering EQ
 
 - **New plug-in, included on this disk image**: run
@@ -3809,6 +3853,8 @@ Everything else is as in 1.1.120.
 <a name="v1-1-120"></a>
 ## 1.1.120 — 2026-10-22
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Album View
 
 - **The album plays.** It could play silence, with the Monitor meters moving
@@ -3850,6 +3896,8 @@ Everything else is as in 1.1.119.
 <a name="v1-1-119"></a>
 ## 1.1.119 — 2026-10-22
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Meters
 
 - Each **Monitor** meter shows, under its speaker name, the **output** it goes
@@ -3878,6 +3926,8 @@ Everything else is as in 1.1.118.
 
 <a name="v1-1-118"></a>
 ## 1.1.118 — 2026-10-21
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### Named speaker layouts
 
@@ -3931,6 +3981,8 @@ Everything else is as in 1.1.117.
 
 <a name="v1-1-117"></a>
 ## 1.1.117 — 2026-10-19
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### Playback: plug-ins rendered ahead
 
@@ -4008,6 +4060,8 @@ Everything else is as in 1.1.116.
 <a name="v1-1-116"></a>
 ## 1.1.116 — 2026-10-13
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Album View: Sync to Stereo Reference
 
 - **Edit > Sync to Stereo Reference** (under Sync To Matching), in the Album
@@ -4043,6 +4097,8 @@ Everything else is as in 1.1.115.
 
 <a name="v1-1-115"></a>
 ## 1.1.115 — 2026-10-13
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### Edit Fade Mode
 
@@ -4112,6 +4168,8 @@ Everything else is as in 1.1.114.
 <a name="v1-1-114"></a>
 ## 1.1.114 — 2026-10-12
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### The Album Desk
 
 - **The album's Main Output fader is on the Album Desk**, in its master
@@ -4136,6 +4194,8 @@ Everything else is as in 1.1.113.
 
 <a name="v1-1-113"></a>
 ## 1.1.113 — 2026-10-12
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### EDL tabs
 
@@ -4226,6 +4286,8 @@ Everything else is as in 1.1.112.
 <a name="v1-1-112"></a>
 ## 1.1.112 — 2026-10-11
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Monitoring: nothing in extra speakers
 
 - **On a wider monitor, the speakers your mix does not have stay silent.**
@@ -4302,6 +4364,8 @@ Everything else is as in 1.1.111.
 
 <a name="v1-1-111"></a>
 ## 1.1.111 — 2026-10-11
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### Fixed: Master Desk plug-ins on wide layouts
 
@@ -4389,6 +4453,8 @@ Everything else is as in 1.1.110.
 <a name="v1-1-110"></a>
 ## 1.1.110 — 2026-10-09
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### ADMs with objects: the bed is never changed
 
 - **Correcting 1.1.109**, which showed such an ADM's Source as 7.1.4: **the
@@ -4452,6 +4518,8 @@ Everything else is as in 1.1.109.
 
 <a name="v1-1-109"></a>
 ## 1.1.109 — 2026-10-09
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### ADMs with objects play in 7.1.4 — this changes the sound
 
@@ -4536,6 +4604,8 @@ Everything else is as in 1.1.108.
 
 <a name="v1-1-108"></a>
 ## 1.1.108 — 2026-10-09
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### Binaural now plays the master as authored
 
@@ -4628,6 +4698,8 @@ Everything else is as in 1.1.107.
 <a name="v1-1-107"></a>
 ## 1.1.107 — 2026-10-07
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Auro-3D: named as Auro names them
 
 - **An Auro file (a carrier or Auro-Cx) is named by the configuration it
@@ -4678,6 +4750,8 @@ Everything else is as in 1.1.106.
 
 <a name="v1-1-106"></a>
 ## 1.1.106 — 2026-10-06
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### Objects: room-centric (changes what plays and prints)
 
@@ -4741,6 +4815,8 @@ Everything else is as in 1.1.105.
 <a name="v1-1-105"></a>
 ## 1.1.105 — 2026-10-04
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Artist Connection: albums and sharing for review
 
 - **Create Album** from a folder or a selection: tracks in Track Number
@@ -4793,6 +4869,8 @@ Everything else is as in 1.1.104.
 <a name="v1-1-104"></a>
 ## 1.1.104 — 2026-10-04
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Preview window
 
 - **Removing the last file asks whether to delete the album info too** — its
@@ -4815,6 +4893,8 @@ Everything else is as in 1.1.103.
 
 <a name="v1-1-103"></a>
 ## 1.1.103 — 2026-10-03
+
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
 
 ### Preview window — checking a stereo album
 
@@ -4911,6 +4991,8 @@ Everything else is as in 1.1.102.
 <a name="v1-1-102"></a>
 ## 1.1.102 — 2026-09-27
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Speaker layouts
 
 - **"Custom" is shown wherever it applies.** When a layout's speaker-to-output
@@ -4967,6 +5049,8 @@ Everything else is as in 1.1.101.
 <a name="v1-1-101"></a>
 ## 1.1.101 — 2026-09-26
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Fades play exactly as they export
 
 - **A clip fade you hear is now bit-for-bit the fade that exports.** Playback
@@ -5002,7 +5086,7 @@ Everything else is as in 1.1.100.
 <a name="v1-1-100"></a>
 ## 1.1.100 — 2026-09-26
 
-This release answers the latest round of tester reports.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** This release answers the latest round of tester reports.
 
 ### SRPs
 
@@ -5071,6 +5155,8 @@ Everything else is as in 1.1.99.
 <a name="v1-1-99"></a>
 ## 1.1.99 — 2026-09-26
 
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.**
+
 ### Fixed: playback could hear a plug-in out of time against the other tracks
 
 - **A plug-in that reports its latency a moment after it starts was heard late
@@ -5118,7 +5204,7 @@ Everything else is as in 1.1.98.
 <a name="v1-1-98"></a>
 ## 1.1.98 — 2026-09-26
 
-**Please update from 1.1.97.** It fixes an export problem in 1.1.97.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** **Please update from 1.1.97.** It fixes an export problem in 1.1.97.
 
 ### Fixed: 1.1.97 could export part of a mix late
 
@@ -5163,7 +5249,7 @@ Everything else is as in 1.1.97.
 <a name="v1-1-97"></a>
 ## 1.1.97 — 2026-09-25
 
-Streaming export is now the default.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Streaming export is now the default.
 
 ### Streaming export is ON by default
 
@@ -5212,7 +5298,7 @@ Everything else is as in 1.1.96.
 <a name="v1-1-96"></a>
 ## 1.1.96 — 2026-09-25
 
-A new way to export — a second at a time, straight to disk — ready to try, and a fix for plug-ins on very short Desk Events.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** A new way to export — a second at a time, straight to disk — ready to try, and a fix for plug-ins on very short Desk Events.
 
 ### Streaming export (new, off by default)
 
@@ -5266,7 +5352,7 @@ Everything else is as in 1.1.95.
 <a name="v1-1-95"></a>
 ## 1.1.95 — 2026-09-25
 
-Plug-ins in Edit Groups, plug-in latency, and playback that no longer drops out when the disk falls behind.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Plug-ins in Edit Groups, plug-in latency, and playback that no longer drops out when the disk falls behind.
 
 ### Plug-ins in an Edit Group
 
@@ -5341,7 +5427,7 @@ Everything else is as in 1.1.94.
 <a name="v1-1-94"></a>
 ## 1.1.94 — 2026-09-24
 
-One change to the Export window.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** One change to the Export window.
 
 ### Export exports the whole EDL
 
@@ -5368,7 +5454,7 @@ Everything else is as in 1.1.93.
 <a name="v1-1-93"></a>
 ## 1.1.93 — 2026-09-24
 
-Export fixes and a better question at the end of every export.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Export fixes and a better question at the end of every export.
 
 ### After an export: open it in an EDL
 
@@ -5421,7 +5507,7 @@ Export fixes and a better question at the end of every export.
 <a name="v1-1-92"></a>
 ## 1.1.92 — 2026-09-24
 
-Two things testers asked for.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Two things testers asked for.
 
 ### Track meters show every channel
 
@@ -5464,7 +5550,7 @@ Two things testers asked for.
 <a name="v1-1-91"></a>
 ## 1.1.91 — 2026-09-24
 
-DDEX arrives in the Preview, plus layout and header fixes.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** DDEX arrives in the Preview, plus layout and header fixes.
 
 ### DDEX (ERN 4.3) — in the Preview
 
@@ -5533,7 +5619,7 @@ DDEX arrives in the Preview, plus layout and header fixes.
 <a name="v1-1-90"></a>
 ## 1.1.90 — 2026-09-23
 
-A small follow-up to 1.1.89.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** A small follow-up to 1.1.89.
 
 ### Cover images
 
@@ -5559,7 +5645,7 @@ Preview and compact-header work.
 <a name="v1-1-89"></a>
 ## 1.1.89 — 2026-09-23
 
-Metadata you can gather, import and deliver: a metadata record beside every file, import from CSV or Excel into Mark Info and the Preview, a cover image for the album, and exported songs that carry it all with them. Plus a compact EDL header for locked EDLs.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Metadata you can gather, import and deliver: a metadata record beside every file, import from CSV or Excel into Mark Info and the Preview, a cover image for the album, and exported songs that carry it all with them. Plus a compact EDL header for locked EDLs.
 
 ### Metadata
 
@@ -5646,7 +5732,7 @@ covered by the in-app test suite (Tools > Run Test Suite: "Metadata record" and
 <a name="v1-1-88"></a>
 ## 1.1.88 — 2026-09-22
 
-Speaker naming in SMPTE or ITU-R, a Room view seen from the listener's seat, diffuse objects heard as diffuse, and ADM object timing read correctly. This release also carries the playback corrections prepared as 1.1.87, which was withdrawn before most testers received it.
+**soundBlade 3.0 Beta. An NDA must be signed to use this software.** Speaker naming in SMPTE or ITU-R, a Room view seen from the listener's seat, diffuse objects heard as diffuse, and ADM object timing read correctly. This release also carries the playback corrections prepared as 1.1.87, which was withdrawn before most testers received it.
 
 ### Read this first
 
