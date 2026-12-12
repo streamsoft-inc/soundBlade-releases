@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.194](#v1-1-194)** — 2026-12-12
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.193](#v1-1-193)** — 2026-12-11
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.192](#v1-1-192)** — 2026-12-11
@@ -388,6 +390,56 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-194"></a>
+## 1.1.194 — 2026-12-12
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **No extra files in your audio folders.** The app no longer writes anything beside your audio. Waveform caches are
+  kept in the app's own cache folder (up to 6 GB, oldest removed first) and metadata records in the app's own folder.
+  A folder you share carries only your files. Caches and records an earlier version left beside audio are still read,
+  so nothing rescans, but nothing new is written there. A read-only or network drive now works as well as any other.
+- **Clear Cached Files...** (Application Settings ▸ Accounts) shows what the waveform cache holds and clears it,
+  streamed files' waveforms included; each waveform is simply drawn again the next time its file is opened. It can
+  also sweep a folder you choose for the `.data` files earlier versions left beside audio. Metadata records are
+  never removed by it.
+- **Gapless between streamed tracks** in the Preview: albums played over AC Connect and Artist Connection tracks in
+  the file list run from one track into the next without a gap. If the next track has not arrived by the end of the
+  current one, playback pauses briefly in silence and starts it on its first sample, instead of a gap with a click.
+  AURO-3D albums join cleanly when streamed, too.
+- **The headphone button has a menu.** Right-click or Ctrl-click it, in the EDL and in the Preview, to choose the
+  binaural renderer; a plain click still turns headphones on and off. SOFA is shown as PHRTF. An EDL's headphone
+  monitoring now follows the renderer you choose here.
+- **AC Connect:** the cover now survives a relaunch, and a line under the album says "AC Connect: <app name>" or
+  "device not connected".
+
+### Fixed
+
+- **The Preview's Monitor could not be changed** after pinning it to Stereo with an AURO-3D file selected. The file
+  now always keeps its Monitor button, and the Source menu also opens the Monitor menu.
+- Pause, seek and stop from the phone during a join now act on the track actually playing.
+
+### For testers
+
+The log says more about playback, to track down a track stopping part-way over AC Connect and the Monitor setting
+changing by itself. If either happens, please send the log (**Help ▸ Log File…**) and the time.
+
+Everything in 1.1.193 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Open a few files and check that no `.data` folder or `.sbmeta.xml` file appears beside them, and that waveforms
+  still draw. Does Clear Cached Files... do what it says?
+- Play a whole album over AC Connect: are the joins between tracks gapless?
+
+[Back to the list of versions](#versions)
 
 ---
 
