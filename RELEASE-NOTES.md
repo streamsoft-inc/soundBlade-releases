@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.195](#v1-1-195)** — 2026-12-12
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.194](#v1-1-194)** — 2026-12-12
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.193](#v1-1-193)** — 2026-12-11
@@ -393,6 +395,65 @@ Every release, newest first. Each links to its full notes below.
 
 ---
 
+<a name="v1-1-195"></a>
+## 1.1.195 — 2026-12-12
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Headphones on their own outputs.** Assign Speakers has a **BIN** page: choose the two outputs your headphones
+  are on, and binaural plays there instead of outputs 1 and 2. Set per output device.
+- **Speaker sets.** On the same device you can add up to **two** more sets of speakers (**+ Add Speaker Set…** in
+  Assign Speakers), each with a short name, its own layout and its own outputs: a stereo pair of nearfields, a
+  5.1 set, whatever you need beside the room.
+- **MON | sets | BIN in the EDL header.** Once your device has a speaker set, the move and zoom buttons give way to
+  one switch. The lit key is what you hear: **MON** the room, a set's name that set, **BIN** the headphones. It works
+  as an A/B, and each EDL remembers its choice. With no speaker set the header is as it was.
+- **Folders in the Preview.** A dropped or opened folder is one row with a triangle that opens and closes it. Each
+  folder has its own album information and cover, and **Write Album to Files...** puts the album's title, artist,
+  genre and cover into the files' own tags.
+- **Measure Album.** Select two or more files, or a folder's row, and Measure gives the album's loudness: the files
+  joined end to end, measured as one programme, with each song as a row of the report. Files at different sample
+  rates ask first.
+- **CSV, Excel and DDEX files** dropped on the metadata window are imported.
+- **PASS needs no FFmpeg any more**, and is always available: Dolby Digital, Digital Plus and TrueHD files go into
+  the Preview's list and can be sent to a receiver undecoded. Without PASS such a file warns when played.
+- **Audio I/O Settings: Set All / Clear All** for outputs and inputs.
+
+### Changed
+
+- **Capture** files have handles, so the cross-fades at both ends of a captured stretch overlap as the Default
+  CrossFade says. While a capture runs, the captured tracks are drawn red.
+- Dialogs show the soundBlade logo instead of the large icon; a warning adds a red "!".
+- **Close** (Cmd-W) closes the Preview when it is the window in front.
+- An AURO-3D trademark notice is in About and the user guide.
+
+### Fixed
+
+- **DDP images from HOFA CD-Burn open** (their track list file is named `PQDESCR`).
+- Dropping a large folder on the Preview no longer stalls the window (it scans with a progress bar), and closing a
+  folder row no longer hangs.
+
+Everything in 1.1.194 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Put your headphones on outputs other than 1 and 2 (Assign Speakers ▸ BIN): does binaural play there, and only there?
+- Add a speaker set and switch MON / set / BIN in the EDL header while playing: does each key play on the right
+  outputs, and does the EDL come back on the same key after saving and reopening?
+- Drop a folder of an album on the Preview and use Measure Album: does the album figure match what you expect?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
+
+---
+
 <a name="v1-1-194"></a>
 ## 1.1.194 — 2026-12-12
 
@@ -438,6 +499,10 @@ Everything in 1.1.193 is included.
 - Open a few files and check that no `.data` folder or `.sbmeta.xml` file appears beside them, and that waveforms
   still draw. Does Clear Cached Files... do what it says?
 - Play a whole album over AC Connect: are the joins between tracks gapless?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
 
 [Back to the list of versions](#versions)
 
