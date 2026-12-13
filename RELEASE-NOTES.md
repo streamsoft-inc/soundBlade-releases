@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.198](#v1-1-198)** — 2026-12-13
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.197](#v1-1-197)** — 2026-12-13
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.196](#v1-1-196)** — 2026-12-13
@@ -396,6 +398,48 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-198"></a>
+## 1.1.198 — 2026-12-13
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **A disc image's tracks as a table.** In the Preview, the triangle on a DDP or MTFF row opens a table of its
+  tracks: one row per track, and an Album row with the disc's own fields. Columns appear only where the disc states
+  something. A DDP's CD-Text is read too (title, performer, songwriter, composer, arranger, message, genre, UPC
+  and ISRC). Album Info is no longer filled in from a DDP or an MTFF; a DDP opened as an EDL fills Mark Info's
+  blank album fields, as an MTFF does.
+
+### Fixed
+
+- **Desk Event edges are easier to grab** at any zoom. An edge can be grabbed from just outside the Desk Event as
+  well as just inside it, a short one can still be moved from its middle, and the cursor shows a resize arrow over
+  an edge.
+- **Headroom (HR) figures refresh on every track** after a zoom or scroll, so the right channel of a stereo pair no
+  longer keeps its old figure until it is clicked.
+- **AURO-3D on headphones (BIN) above 96 kHz.** A 176.4, 192, 352.8 or 384 kHz file played silent on Binaural; it now
+  plays.
+
+Everything in 1.1.197 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Drag the start and end of Desk Events at a far zoom, including very short ones and two that touch.
+- Zoom in and out on a stereo pair: do both HR figures change at once?
+- Play a 352.8 or 384 kHz AURO-3D file on Binaural.
+- Open a DDP with CD-Text in the Preview: are its titles, performers and ISRCs right in the table?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
