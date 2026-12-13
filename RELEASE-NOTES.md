@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.197](#v1-1-197)** — 2026-12-13
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.196](#v1-1-196)** — 2026-12-13
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.195](#v1-1-195)** — 2026-12-12
@@ -394,6 +396,25 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-197"></a>
+## 1.1.197 — 2026-12-13
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- Maintenance build for testing.
+
+Everything in 1.1.196 is included.
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
