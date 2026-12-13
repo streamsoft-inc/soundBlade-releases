@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-198"><span class="v">1.1.198</span><span class="d">2026-12-13</span></a></li>
 <li><a href="#v1-1-197"><span class="v">1.1.197</span><span class="d">2026-12-13</span></a></li>
 <li><a href="#v1-1-196"><span class="v">1.1.196</span><span class="d">2026-12-13</span></a></li>
 <li><a href="#v1-1-195"><span class="v">1.1.195</span><span class="d">2026-12-12</span></a></li>
@@ -229,6 +230,16 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-198"><h2>1.1.198 <span class="date">2026-12-13</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><p><strong>A disc image's tracks as a table.</strong> In the Preview, the triangle on a DDP or MTFF row opens a table of its tracks: one row per track, and an Album row with the disc's own fields. Columns appear only where the disc states something. A DDP's CD-Text is read too (title, performer, songwriter, composer, arranger, message, genre, UPC and ISRC). Album Info is no longer filled in from a DDP or an MTFF; a DDP opened as an EDL fills Mark Info's blank album fields, as an MTFF does.</p></li></ul>
+<h3>Fixed</h3>
+<ul><li><strong>Desk Event edges are easier to grab</strong> at any zoom. An edge can be grabbed from just outside the Desk Event as well as just inside it, a short one can still be moved from its middle, and the cursor shows a resize arrow over an edge.</li><li><strong>Headroom (HR) figures refresh on every track</strong> after a zoom or scroll, so the right channel of a stereo pair no longer keeps its old figure until it is clicked.</li><li><p><strong>AURO-3D on headphones (BIN) above 96 kHz.</strong> A 176.4, 192, 352.8 or 384 kHz file played silent on Binaural; it now plays.</p></li></ul>
+<p>Everything in 1.1.197 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Drag the start and end of Desk Events at a far zoom, including very short ones and two that touch.</li><li>Zoom in and out on a stereo pair: do both HR figures change at once?</li><li>Play a 352.8 or 384 kHz AURO-3D file on Binaural.</li><li><p>Open a DDP with CD-Text in the Preview: are its titles, performers and ISRCs right in the table?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-197"><h2>1.1.197 <span class="date">2026-12-13</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
 <ul><li><p>Maintenance build for testing.</p></li></ul>
 <p>Everything in 1.1.196 is included.</p>
