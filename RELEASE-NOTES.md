@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.199](#v1-1-199)** — 2026-12-13
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.198](#v1-1-198)** — 2026-12-13
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.197](#v1-1-197)** — 2026-12-13
@@ -398,6 +400,43 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-199"></a>
+## 1.1.199 — 2026-12-13
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Option-click a Desk Event to bypass it.** Ctrl-click still changes the plug-in, and Shift-click still bypasses
+  too. Option-drag still zooms.
+- **SACD needs the Sonic SACD Creator licence on your iLok.** Without it, Export SACD Image, Import SACD Image,
+  Convert SACD Cutting Master and extracting tracks from an SACD image stop and say the licence was not found. With
+  the licence, nothing changes.
+
+### Fixed
+
+- **AC Connect: a new album from the phone could keep playing the old album's tracks.** Sending a new playlist now
+  stops everything still playing from the old one.
+
+Everything in 1.1.198 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Bypass and un-bypass Desk Events with Option-click, including shared ones on an Edit Group.
+- If you use SACD: export and import an SACD image as before, and tell us if any SACD command says the licence is
+  missing while your iLok is attached.
+- From the Pure Audio Streaming app, play an album, then send another one while it plays.
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
