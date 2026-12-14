@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.200](#v1-1-200)** — 2026-12-14
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.199](#v1-1-199)** — 2026-12-13
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.198](#v1-1-198)** — 2026-12-13
@@ -400,6 +402,65 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-200"></a>
+## 1.1.200 — 2026-12-14
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Edit button for Desk Events.** Beside the second **P** at the top of a track's plug-in rows. Lit (the default):
+  cutting, deleting, rippling, moving, copying, pasting, Source to Destination and a recorded take take the track's
+  Desk Events with the audio, as before. Unlit: those edits change only the audio and leave the Desk Events where
+  they are. Set for the whole Edit Group, saved with the EDL. Capture and Export's insert always replace the Desk
+  Events under them.
+- **Desk Events show on the waveform while their rows are hidden.** Each is a thin black box over its span with its
+  name, higher or lower by its row. They are a reminder only: open the rows with **P** to move or change one.
+- **Select several Desk Events with Shift-click**, and drag them together. Option-click bypasses (Shift-click no
+  longer does).
+- **Drag Desk Events up or down to another row.** The plug-in keeps running with its settings. If there is no room
+  on that row, it goes back where it was.
+- **Desk Events never overlap on a row.** A drag or an edge stops at the next one; a pasted or added Desk Event is
+  shortened to the room there is, and refused if it would start inside another.
+- **Paste a Desk Event into a time selection:** it goes to the selection's start, shortened to the selection.
+- **Project Folders** (Application Settings ▸ General). A new Project's first save makes Audio/Sources, Audio/Comps,
+  Audio/Exports and Audio/Captures beside its EDLs folder. Rename any of them, add your own, or remove the ones you
+  do not want. With **Use Project Folders** ticked (the default), recordings and captures go to the Captures folder,
+  and exports and Album Renders to the Exports folder.
+
+### Changed
+
+- A Desk Event's name stays in view when its start is scrolled off.
+- Opening and closing a plug-in's window adds an Undo step only when its settings changed, and Undo puts the
+  plug-in's settings back while it plays.
+- Audio I/O Settings: the USB volume tooltip says to turn on USB volume in the DAC's own menu if the level does not
+  change.
+
+### Fixed
+
+- **Deleting one of two copies of the same plug-in on a row, or an Undo, could give the other one its neighbour's
+  settings.** Each running plug-in now stays with its own Desk Event.
+
+Everything in 1.1.199 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Turn **Edit** off on a track (or an Edit Group), then delete, ripple, paste and Source-to-Destination over its Desk
+  Events: do they stay where they are? Does it behave the way you want, or would you rather be asked?
+- Close a track's plug-in rows: do the black boxes and names match the Desk Events?
+- Drag Desk Events to another row while playing; select several with Shift-click and move them.
+- Save a new Project: are the four folders there, and do your recordings and exports land in them?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
