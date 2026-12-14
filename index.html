@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-200"><span class="v">1.1.200</span><span class="d">2026-12-14</span></a></li>
 <li><a href="#v1-1-199"><span class="v">1.1.199</span><span class="d">2026-12-13</span></a></li>
 <li><a href="#v1-1-198"><span class="v">1.1.198</span><span class="d">2026-12-13</span></a></li>
 <li><a href="#v1-1-197"><span class="v">1.1.197</span><span class="d">2026-12-13</span></a></li>
@@ -231,6 +232,18 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-200"><h2>1.1.200 <span class="date">2026-12-14</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><strong>Edit button for Desk Events.</strong> Beside the second <strong>P</strong> at the top of a track's plug-in rows. Lit (the default): cutting, deleting, rippling, moving, copying, pasting, Source to Destination and a recorded take take the track's Desk Events with the audio, as before. Unlit: those edits change only the audio and leave the Desk Events where they are. Set for the whole Edit Group, saved with the EDL. Capture and Export's insert always replace the Desk Events under them.</li><li><strong>Desk Events show on the waveform while their rows are hidden.</strong> Each is a thin black box over its span with its name, higher or lower by its row. They are a reminder only: open the rows with <strong>P</strong> to move or change one.</li><li><strong>Select several Desk Events with Shift-click</strong>, and drag them together. Option-click bypasses (Shift-click no longer does).</li><li><strong>Drag Desk Events up or down to another row.</strong> The plug-in keeps running with its settings. If there is no room on that row, it goes back where it was.</li><li><strong>Desk Events never overlap on a row.</strong> A drag or an edge stops at the next one; a pasted or added Desk Event is shortened to the room there is, and refused if it would start inside another.</li><li><strong>Paste a Desk Event into a time selection:</strong> it goes to the selection's start, shortened to the selection.</li><li><p><strong>Project Folders</strong> (Application Settings ▸ General). A new Project's first save makes Audio/Sources, Audio/Comps, Audio/Exports and Audio/Captures beside its EDLs folder. Rename any of them, add your own, or remove the ones you do not want. With <strong>Use Project Folders</strong> ticked (the default), recordings and captures go to the Captures folder, and exports and Album Renders to the Exports folder.</p></li></ul>
+<h3>Changed</h3>
+<ul><li>A Desk Event's name stays in view when its start is scrolled off.</li><li>Opening and closing a plug-in's window adds an Undo step only when its settings changed, and Undo puts the plug-in's settings back while it plays.</li><li><p>Audio I/O Settings: the USB volume tooltip says to turn on USB volume in the DAC's own menu if the level does not change.</p></li></ul>
+<h3>Fixed</h3>
+<ul><li><p><strong>Deleting one of two copies of the same plug-in on a row, or an Undo, could give the other one its neighbour's settings.</strong> Each running plug-in now stays with its own Desk Event.</p></li></ul>
+<p>Everything in 1.1.199 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Turn <strong>Edit</strong> off on a track (or an Edit Group), then delete, ripple, paste and Source-to-Destination over its Desk Events: do they stay where they are? Does it behave the way you want, or would you rather be asked?</li><li>Close a track's plug-in rows: do the black boxes and names match the Desk Events?</li><li>Drag Desk Events to another row while playing; select several with Shift-click and move them.</li><li><p>Save a new Project: are the four folders there, and do your recordings and exports land in them?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-199"><h2>1.1.199 <span class="date">2026-12-13</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
 <ul><li><strong>Option-click a Desk Event to bypass it.</strong> Ctrl-click still changes the plug-in, and Shift-click still bypasses too. Option-drag still zooms.</li><li><p><strong>SACD needs the Sonic SACD Creator licence on your iLok.</strong> Without it, Export SACD Image, Import SACD Image, Convert SACD Cutting Master and extracting tracks from an SACD image stop and say the licence was not found. With the licence, nothing changes.</p></li></ul>
 <h3>Fixed</h3>
