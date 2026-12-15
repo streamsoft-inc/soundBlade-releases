@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.203](#v1-1-203)** — 2026-12-15
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.202](#v1-1-202)** — 2026-12-15
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.201](#v1-1-201)** — 2026-12-15
@@ -406,6 +408,35 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-203"></a>
+## 1.1.203 — 2026-12-15
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **The EDL's Monitor menu now matches the Preview's.** After Native it lists the room's own layout (the layout set
+  in Assign Speakers) and every narrower layout whose speakers the room has; every other layout is shown greyed, so
+  the list is complete. Until now the room's own layout was missing (only Native played it) and layouts the room
+  could not play were hidden. To monitor on a wider layout, set the room to it in Monitor > Assign Speakers...
+
+Everything in 1.1.202 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With the room set to 9.1.6 in Assign Speakers, can you choose 9.1.6 (and 7.1.4, Auro 11.1) from an EDL's Monitor menu?
+- Do the greyed layouts make clear what the room cannot play?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
