@@ -425,6 +425,9 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **An Auro-3D carrier stored as FLAC in an .mp4 is no longer converted to WAV** when it is added to an EDL: it plays
   from the file itself.
 
+- **Track header:** the Edit Group X now sits at the bottom, left of the track name, at every track height, and the
+  name is longer. The Source / Destination (S / D) button moved to the left column, under R.
+
 ### Fixed
 
 - Auro-Cx files added to an EDL were converted to a large WAV file instead of being decoded from the file itself
