@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.202](#v1-1-202)** — 2026-12-15
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.201](#v1-1-201)** — 2026-12-15
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.200](#v1-1-200)** — 2026-12-14
@@ -404,6 +406,47 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-202"></a>
+## 1.1.202 — 2026-12-15
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **A movie with an Auro-Cx track and a binaural track opens on its binaural track** when Auro-Cx is not decoded
+  (the Preview, an EDL, Open Video). Such a file used to be refused as "not supported".
+- **Open Video: FLAC audio in a movie is added at once**, read from the movie as it is, with no question and no
+  conversion (it is lossless). An Auro-3D carrier stored as FLAC in the movie is decoded as it plays.
+- **FLAC audio in a .mov is refused**, with a message: soundBlade cannot read it exactly from a .mov. The picture still
+  opens; rewrap the movie as .mp4 (nothing re-encoded) to use its audio.
+- **An Auro-3D carrier stored as FLAC in an .mp4 is no longer converted to WAV** when it is added to an EDL: it plays
+  from the file itself.
+
+### Fixed
+
+- Auro-Cx files added to an EDL were converted to a large WAV file instead of being decoded from the file itself
+  (internal testing builds only).
+- Export Video + Auro-Cx refused the binaural track for a 96 kHz Auro-Cx; it is now made at 48 kHz (44.1 kHz for
+  88.2 / 176.4 kHz) beside the untouched Cx (internal testing builds only).
+
+Everything in 1.1.201 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Open a movie whose audio is FLAC (.mp4): does its audio appear at once, and does it play in step with the picture?
+- If you have an Auro-3D movie with FLAC audio: does it play with its heights?
+- A movie with Auro-Cx and binaural audio: does it open and play the binaural mix?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
