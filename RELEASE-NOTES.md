@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.201](#v1-1-201)** — 2026-12-15
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.200](#v1-1-200)** — 2026-12-14
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.199](#v1-1-199)** — 2026-12-13
@@ -402,6 +404,68 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-201"></a>
+## 1.1.201 — 2026-12-15
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Keep your undo list between sessions.** Tick **Project Settings ▸ General ▸ Save Undo History** (saved with the
+  Project, off by default): every save of the Project's EDLs also saves their undo lists, Auto-Save included, and
+  opening the Project brings them back, so **Edit ▸ Undo** reaches the edits of earlier sessions. Untick it and
+  soundBlade asks before deleting the saved lists; Undo still works for that session. It keeps track edits (clips, fades, gains, Desk Events and their plug-in settings), marks and
+  SRPs, the newest 10,000 steps and at most 100 MB per EDL. The list is kept in soundBlade's folder in Application
+  Support, never beside your EDL or audio. If the EDL was changed anywhere else since, the list no longer fits and is
+  refused.
+- **Application Settings ▸ Editing Tools** is in three groups: **Editing Auto Tools**, **Edit with Audio** and
+  **Editing Options**.
+  - **Edit with Audio ▸ Desk Events** (ticked): audio edits take Desk Events with them on every track whose **Edit**
+    button is lit. Unticked, no edit carries a Desk Event and the Edit buttons are greyed.
+  - **Edit Group Selection Menu** (ticked): untick it and every grouped track shows an **X** button. Grey (the
+    default): edits on the track change its whole Edit Group. Click it green: edits made on that track change it alone
+    (plus tracks you selected), while edits on its group-mates still reach it. The track stays in its group, and the X
+    is grey again when the EDL is reopened.
+- **Cache Folder** (Application Settings ▸ General): choose where soundBlade keeps its cached files (waveforms,
+  streamed audio, MKV indexes and pictures). **Clear Cached Files** moved there and clears all of them except
+  streamed audio, in the old folder too.
+
+### Changed
+
+- **Undo uses far less memory.** Each step now keeps only the tracks it changed (it kept two copies of every track).
+  An Undo now leaves alone tracks the step did not change, so a mute or volume change made on another track since is
+  kept.
+- **EDL ▸ Measure Loudness...** with the Preview in front measures in the Preview.
+- Loudness figures and reports say "For review only, may not be acceptable for distribution."
+- The menu reads **NoNOISE**.
+- Mini tracks are 42 px tall; at Tiny and Mini the Edit Group X sits left of the name.
+- Export: the SR tag in a name shows the rate the format writes (44.1k for DDP), not always "48k".
+
+### Fixed
+
+- soundBlade could crash at launch while reopening the Project left open at Quit (a Project with plug-ins that take a
+  moment to load). Holding Shift at launch was the way round it; it is no longer needed.
+
+Everything in 1.1.200 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Tick **Save Undo History** in Project Settings, make some edits, save, quit. Reopen the Project and undo all the
+  way back: does every step come back right, marks included?
+- Is Undo still quick on your biggest EDLs, and does soundBlade use less memory over a long session?
+- Edit Group Selection Menu unticked: do the X buttons do what you expect?
+- Does every launch reopen your last Project without a crash?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
