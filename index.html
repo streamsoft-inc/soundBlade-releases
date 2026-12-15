@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-203"><span class="v">1.1.203</span><span class="d">2026-12-15</span></a></li>
 <li><a href="#v1-1-202"><span class="v">1.1.202</span><span class="d">2026-12-15</span></a></li>
 <li><a href="#v1-1-201"><span class="v">1.1.201</span><span class="d">2026-12-15</span></a></li>
 <li><a href="#v1-1-200"><span class="v">1.1.200</span><span class="d">2026-12-14</span></a></li>
@@ -234,6 +235,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-203"><h2>1.1.203 <span class="date">2026-12-15</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
+<ul><li><p><strong>The EDL's Monitor menu now matches the Preview's.</strong> After Native it lists the room's own layout (the layout set in Assign Speakers) and every narrower layout whose speakers the room has; every other layout is shown greyed, so the list is complete. Until now the room's own layout was missing (only Native played it) and layouts the room could not play were hidden. To monitor on a wider layout, set the room to it in Monitor &gt; Assign Speakers...</p></li></ul>
+<p>Everything in 1.1.202 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>With the room set to 9.1.6 in Assign Speakers, can you choose 9.1.6 (and 7.1.4, Auro 11.1) from an EDL's Monitor menu?</li><li><p>Do the greyed layouts make clear what the room cannot play?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-202"><h2>1.1.202 <span class="date">2026-12-15</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
 <ul><li><strong>A movie with an Auro-Cx track and a binaural track opens on its binaural track</strong> when Auro-Cx is not decoded (the Preview, an EDL, Open Video). Such a file used to be refused as "not supported".</li><li><strong>Open Video: FLAC audio in a movie is added at once</strong>, read from the movie as it is, with no question and no conversion (it is lossless). An Auro-3D carrier stored as FLAC in the movie is decoded as it plays.</li><li><strong>FLAC audio in a .mov is refused</strong>, with a message: soundBlade cannot read it exactly from a .mov. The picture still opens; rewrap the movie as .mp4 (nothing re-encoded) to use its audio.</li><li><p><strong>An Auro-3D carrier stored as FLAC in an .mp4 is no longer converted to WAV</strong> when it is added to an EDL: it plays from the file itself.</p></li><li><p><strong>Track header:</strong> the Edit Group X now sits at the bottom, left of the track name, at every track height, and the name is longer. The Source / Destination (S / D) button moved to the left column, under R.</p></li></ul>
 <h3>Fixed</h3>
