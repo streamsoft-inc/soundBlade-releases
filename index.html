@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-204"><span class="v">1.1.204</span><span class="d">2026-12-17</span></a></li>
 <li><a href="#v1-1-203"><span class="v">1.1.203</span><span class="d">2026-12-15</span></a></li>
 <li><a href="#v1-1-202"><span class="v">1.1.202</span><span class="d">2026-12-15</span></a></li>
 <li><a href="#v1-1-201"><span class="v">1.1.201</span><span class="d">2026-12-15</span></a></li>
@@ -235,6 +236,16 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-204"><h2>1.1.204 <span class="date">2026-12-17</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><strong>Clip Gain from the keyboard.</strong> Edit &gt; Clip Gain +1 dB / -1 dB on Shift+Cmd+Up / Down, and +0.1 / -0.1 dB with Option added. Zoom In and Zoom Out are now View menu commands (Cmd+=, Cmd+-, Up / Down), all listed in Keyboard Shortcuts.</li><li><strong>A movie with an Auro-Cx track and a binaural track lists both under its triangle</strong> in the Preview. Click a row to play that track; the choice is kept for the file.</li><li><p><strong>Opening an EDL warns "Unsupported Format"</strong> for clip files that will not play, instead of leaving them silent.</p></li></ul>
+<h3>Fixed</h3>
+<ul><li><strong>Assign Speakers wiring was ignored when the input and output are different devices.</strong> The wiring is now found under the output device's name everywhere, so speakers go to the outputs you assigned.</li><li><p>A movie streamed from Artist Connection whose Auro-Cx and binaural tracks disagreed with its rows played its binaural track upmixed over the speakers. Rows and audio now read the same track, and a binaural track is never upmixed.</p></li></ul>
+<p>Everything in 1.1.203 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>With input and output on two different devices, do your Assign Speakers outputs now play on the right speakers?</li><li><p>Do the Clip Gain shortcuts behave as you expect on a selected clip and on an Edit Group?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-203"><h2>1.1.203 <span class="date">2026-12-15</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
 <ul><li><p><strong>The EDL's Monitor menu now matches the Preview's.</strong> After Native it lists the room's own layout (the layout set in Assign Speakers) and every narrower layout whose speakers the room has; every other layout is shown greyed, so the list is complete. Until now the room's own layout was missing (only Native played it) and layouts the room could not play were hidden. To monitor on a wider layout, set the room to it in Monitor &gt; Assign Speakers...</p></li></ul>
 <p>Everything in 1.1.202 is included.</p>
