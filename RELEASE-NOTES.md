@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.204](#v1-1-204)** — 2026-12-17
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.203](#v1-1-203)** — 2026-12-15
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.202](#v1-1-202)** — 2026-12-15
@@ -408,6 +410,43 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-204"></a>
+## 1.1.204 — 2026-12-17
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Clip Gain from the keyboard.** Edit > Clip Gain +1 dB / -1 dB on Shift+Cmd+Up / Down, and +0.1 / -0.1 dB with
+  Option added. Zoom In and Zoom Out are now View menu commands (Cmd+=, Cmd+-, Up / Down), all listed in Keyboard Shortcuts.
+- **A movie with an Auro-Cx track and a binaural track lists both under its triangle** in the Preview. Click a row to
+  play that track; the choice is kept for the file.
+- **Opening an EDL warns "Unsupported Format"** for clip files that will not play, instead of leaving them silent.
+
+### Fixed
+
+- **Assign Speakers wiring was ignored when the input and output are different devices.** The wiring is now found
+  under the output device's name everywhere, so speakers go to the outputs you assigned.
+- A movie streamed from Artist Connection whose Auro-Cx and binaural tracks disagreed with its rows played its
+  binaural track upmixed over the speakers. Rows and audio now read the same track, and a binaural track is never upmixed.
+
+Everything in 1.1.203 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With input and output on two different devices, do your Assign Speakers outputs now play on the right speakers?
+- Do the Clip Gain shortcuts behave as you expect on a selected clip and on an Edit Group?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
