@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.205](#v1-1-205)** — 2026-12-18
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.204](#v1-1-204)** — 2026-12-17
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.203](#v1-1-203)** — 2026-12-15
@@ -410,6 +412,34 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-205"></a>
+## 1.1.205 — 2026-12-18
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **Clicking DROP on the Desk no longer skips when nothing is wrong.** With "Input device sets the rate" (input and
+  output on two devices), DROP now empties the monitor buffer only when it really holds extra audio. Before, it also
+  cut the small amount the buffer always holds, which could be heard as a short skip.
+
+Everything in 1.1.204 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With input and output on two devices, does DROP still bring monitoring back in time after a dropout, and is it
+  silent when clicked during normal playback?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
