@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-206"><span class="v">1.1.206</span><span class="d">2026-12-18</span></a></li>
 <li><a href="#v1-1-205"><span class="v">1.1.205</span><span class="d">2026-12-18</span></a></li>
 <li><a href="#v1-1-204"><span class="v">1.1.204</span><span class="d">2026-12-17</span></a></li>
 <li><a href="#v1-1-203"><span class="v">1.1.203</span><span class="d">2026-12-15</span></a></li>
@@ -237,6 +238,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-206"><h2>1.1.206 <span class="date">2026-12-18</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
+<ul><li><p><strong>AC Connect: choosing another album on the phone plays the track you picked.</strong> Switching albums from the Artist Connection / Pure Audio Streaming app could start the album's next track instead of the one chosen. In the moment between the track being read and its audio starting, soundBlade took the silence as the track having played out and moved on. It now moves to the next track only when a track has really reached its end, and the phone shows the track as loading until its audio starts.</p></li></ul>
+<p>Everything in 1.1.205 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li><p>Play a track of one album from the phone, then pick a track of another album, a few times over (also near the end of a track). Does it always start the track you picked?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-205"><h2>1.1.205 <span class="date">2026-12-18</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
 <ul><li><p><strong>Clicking DROP on the Desk no longer skips when nothing is wrong.</strong> With "Input device sets the rate" (input and output on two devices), DROP now empties the monitor buffer only when it really holds extra audio. Before, it also cut the small amount the buffer always holds, which could be heard as a short skip.</p></li></ul>
 <p>Everything in 1.1.204 is included.</p>
