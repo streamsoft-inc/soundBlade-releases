@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-205"><span class="v">1.1.205</span><span class="d">2026-12-18</span></a></li>
 <li><a href="#v1-1-204"><span class="v">1.1.204</span><span class="d">2026-12-17</span></a></li>
 <li><a href="#v1-1-203"><span class="v">1.1.203</span><span class="d">2026-12-15</span></a></li>
 <li><a href="#v1-1-202"><span class="v">1.1.202</span><span class="d">2026-12-15</span></a></li>
@@ -236,6 +237,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-205"><h2>1.1.205 <span class="date">2026-12-18</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
+<ul><li><p><strong>Clicking DROP on the Desk no longer skips when nothing is wrong.</strong> With "Input device sets the rate" (input and output on two devices), DROP now empties the monitor buffer only when it really holds extra audio. Before, it also cut the small amount the buffer always holds, which could be heard as a short skip.</p></li></ul>
+<p>Everything in 1.1.204 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li><p>With input and output on two devices, does DROP still bring monitoring back in time after a dropout, and is it silent when clicked during normal playback?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-204"><h2>1.1.204 <span class="date">2026-12-17</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
 <ul><li><strong>Clip Gain from the keyboard.</strong> Edit &gt; Clip Gain +1 dB / -1 dB on Shift+Cmd+Up / Down, and +0.1 / -0.1 dB with Option added. Zoom In and Zoom Out are now View menu commands (Cmd+=, Cmd+-, Up / Down), all listed in Keyboard Shortcuts.</li><li><strong>A movie with an Auro-Cx track and a binaural track lists both under its triangle</strong> in the Preview. Click a row to play that track; the choice is kept for the file.</li><li><p><strong>Opening an EDL warns "Unsupported Format"</strong> for clip files that will not play, instead of leaving them silent.</p></li></ul>
 <h3>Fixed</h3>
