@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.206](#v1-1-206)** — 2026-12-18
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.205](#v1-1-205)** — 2026-12-18
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.204](#v1-1-204)** — 2026-12-17
@@ -412,6 +414,36 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-206"></a>
+## 1.1.206 — 2026-12-18
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **AC Connect: choosing another album on the phone plays the track you picked.** Switching albums from the Artist
+  Connection / Pure Audio Streaming app could start the album's next track instead of the one chosen. In the
+  moment between the track being read and its audio starting, soundBlade took the silence as the track having played
+  out and moved on. It now moves to the next track only when a track has really reached its end, and the phone shows
+  the track as loading until its audio starts.
+
+Everything in 1.1.205 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Play a track of one album from the phone, then pick a track of another album, a few times over (also near the end
+  of a track). Does it always start the track you picked?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
