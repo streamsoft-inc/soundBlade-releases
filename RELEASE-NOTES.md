@@ -457,7 +457,6 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
   the exact length is then read from the whole file in the background (a progress bar the first time) and the rows
   are redrawn. Clicking a chapter row plays from there.
 
-
 ### Fixed
 
 - **Up and Down zoom again.** In an EDL the arrow keys scrolled the lanes sideways instead of zooming in and out.
