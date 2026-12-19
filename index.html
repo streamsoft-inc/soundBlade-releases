@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-207"><span class="v">1.1.207</span><span class="d">2026-12-19</span></a></li>
 <li><a href="#v1-1-206"><span class="v">1.1.206</span><span class="d">2026-12-18</span></a></li>
 <li><a href="#v1-1-205"><span class="v">1.1.205</span><span class="d">2026-12-18</span></a></li>
 <li><a href="#v1-1-204"><span class="v">1.1.204</span><span class="d">2026-12-17</span></a></li>
@@ -238,6 +239,18 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-207"><h2>1.1.207 <span class="date">2026-12-19</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><strong>Interleaved recordings and captures.</strong> Windows ▸ New Soundfile Settings has a new <strong>Type</strong> box: <strong>Mono</strong> (as before, one file per track) or <strong>Interleaved</strong>. The choice is kept. - <strong>Recording:</strong> with Interleaved, a take is one file holding every armed track, one channel each in track order. Each track's new segment plays its own channel of that file. A track recording from an M input still gets a file of its own. - <strong>Capture:</strong> with Interleaved, two or more mono tracks are captured into one file. A stereo track is always captured as one stereo file.</li><li><p><strong>The Project window can be narrower</strong> (down to 1186 px, was 1302), so the Desk window fits beside it on a 13" laptop. Below 1302 px the right-hand side of the EDL header is cropped.</p></li></ul>
+<h3>Changed</h3>
+<ul><li><strong>A plain click on a selected segment clears every segment selection in the EDL.</strong> Shift-click still adds a segment to the selection or takes it out, and dragging a selected segment still moves them all.</li><li><strong>The Capture area is red where you can see it.</strong> The red was drawn behind the segments, so it barely showed. It is now drawn over them, growing from the capture's start to the playhead.</li><li><strong>An export shows its tracks and span in red</strong> while it runs (File ▸ Export window).</li><li><strong>The monitoring dither question</strong> (turning dither On with a float output device) now reads "Output device is set to float so dither is not applied. Do you want to dither?" with <strong>No</strong> and <strong>Yes</strong>.</li><li><strong>AC Connect</strong> opens the Preview without first asking about input monitoring: the phone cannot answer that question, so its first playlist was refused.</li><li><p><strong>Preview: a film with TrueHD or DTS audio</strong> shows its chapter rows even when those codecs are not decoded.</p></li></ul>
+<h3>Fixed</h3>
+<ul><li><p><strong>Up and Down zoom again.</strong> In an EDL the arrow keys scrolled the lanes sideways instead of zooming in and out.</p></li></ul>
+<p>Everything in 1.1.206 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Record two or more armed tracks with Type set to <strong>Interleaved</strong>: is the take one file, and does each track play its own input?</li><li>Capture two mono tracks with <strong>Interleaved</strong>, then a stereo track: is the red visible during the capture, and does each track play its own audio afterwards?</li><li>Up / Down and Cmd+Up / Down in an EDL: do they zoom?</li><li><p>Narrow the Project window below 1302 px with the Desk open beside it: is anything you need cut off?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-206"><h2>1.1.206 <span class="date">2026-12-18</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
 <ul><li><p><strong>AC Connect: choosing another album on the phone plays the track you picked.</strong> Switching albums from the Artist Connection / Pure Audio Streaming app could start the album's next track instead of the one chosen. In the moment between the track being read and its audio starting, soundBlade took the silence as the track having played out and moved on. It now moves to the next track only when a track has really reached its end, and the phone shows the track as loading until its audio starts.</p></li></ul>
 <p>Everything in 1.1.205 is included.</p>
