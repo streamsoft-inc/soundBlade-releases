@@ -447,11 +447,22 @@ Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
   to float so dither is not applied. Do you want to dither?" with **No** and **Yes**.
 - **AC Connect** opens the Preview without first asking about input monitoring: the phone cannot answer that question,
   so its first playlist was refused.
-- **Preview: a film with TrueHD or DTS audio** shows its chapter rows even when those codecs are not decoded.
+- **New Projects start on Stereo.** The factory speaker layout was 5.1; it is now Stereo until you save a default of
+  your own (Assign Speakers > Save As Default). The New Project window's **Stereo** tile now sets the Project to
+  Stereo too (it set only the tracks, and the layout came from the saved default).
+- **Cmd-W closes the window in front**: Settings, an alert or question (as its Cancel / No button), the Desk, the
+  Preview, a Project window, and any other window.
+- **Preview: a film (MKV) with Dolby TrueHD or DTS audio shows its chapter rows** even when those codecs are not
+  decoded (they are off unless Ctrl-Shift is held at launch). The rows appear at once from the length the file states;
+  the exact length is then read from the whole file in the background (a progress bar the first time) and the rows
+  are redrawn. Clicking a chapter row plays from there.
+
 
 ### Fixed
 
 - **Up and Down zoom again.** In an EDL the arrow keys scrolled the lanes sideways instead of zooming in and out.
+- **Settings > Keyboard Shortcuts opened behind the Settings window**, where it could not be reached. It now opens in
+  front (Settings closes first).
 
 Everything in 1.1.206 is included.
 
@@ -465,6 +476,9 @@ Everything in 1.1.206 is included.
   each track play its own audio afterwards?
 - Up / Down and Cmd+Up / Down in an EDL: do they zoom?
 - Narrow the Project window below 1302 px with the Desk open beside it: is anything you need cut off?
+- Open an MKV film with Dolby TrueHD or DTS audio in the Preview: do its chapter rows appear, and does a click play
+  from that chapter (with PASS on to a receiver)?
+- Start a New Project with the Stereo tile: is the Speaker Layout Stereo?
 
 ---
 
