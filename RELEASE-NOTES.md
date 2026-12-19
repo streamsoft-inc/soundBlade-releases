@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.207](#v1-1-207)** — 2026-12-19
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.206](#v1-1-206)** — 2026-12-18
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.205](#v1-1-205)** — 2026-12-18
@@ -414,6 +416,61 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-207"></a>
+## 1.1.207 — 2026-12-19
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Interleaved recordings and captures.** Windows ▸ New Soundfile Settings has a new **Type** box:
+  **Mono** (as before, one file per track) or **Interleaved**. The choice is kept.
+  - **Recording:** with Interleaved, a take is one file holding every armed track, one channel each in track order.
+    Each track's new segment plays its own channel of that file. A track recording from an M input still gets a file
+    of its own.
+  - **Capture:** with Interleaved, two or more mono tracks are captured into one file. A stereo track is always
+    captured as one stereo file.
+- **The Project window can be narrower** (down to 1186 px, was 1302), so the Desk window fits beside it on a 13"
+  laptop. Below 1302 px the right-hand side of the EDL header is cropped.
+
+### Changed
+
+- **A plain click on a selected segment clears every segment selection in the EDL.** Shift-click still adds a
+  segment to the selection or takes it out, and dragging a selected segment still moves them all.
+- **The Capture area is red where you can see it.** The red was drawn behind the segments, so it barely showed. It is
+  now drawn over them, growing from the capture's start to the playhead.
+- **An export shows its tracks and span in red** while it runs (File ▸ Export window).
+- **The monitoring dither question** (turning dither On with a float output device) now reads "Output device is set
+  to float so dither is not applied. Do you want to dither?" with **No** and **Yes**.
+- **AC Connect** opens the Preview without first asking about input monitoring: the phone cannot answer that question,
+  so its first playlist was refused.
+- **Preview: a film with TrueHD or DTS audio** shows its chapter rows even when those codecs are not decoded.
+
+### Fixed
+
+- **Up and Down zoom again.** In an EDL the arrow keys scrolled the lanes sideways instead of zooming in and out.
+
+Everything in 1.1.206 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Record two or more armed tracks with Type set to **Interleaved**: is the take one file, and does each track play
+  its own input?
+- Capture two mono tracks with **Interleaved**, then a stereo track: is the red visible during the capture, and does
+  each track play its own audio afterwards?
+- Up / Down and Cmd+Up / Down in an EDL: do they zoom?
+- Narrow the Project window below 1302 px with the Desk open beside it: is anything you need cut off?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
