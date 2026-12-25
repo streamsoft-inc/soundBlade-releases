@@ -7,6 +7,12 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.210](#v1-1-210)** — 2026-12-25
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release brings together everything from test builds 1.1.208, 1.1.209 and 1.1.210. The main changes: - Edits can no longer be moved by accident: moving one now needs keys held (see Changed). - SACD exports are checked against Scarlet Book Annex D.3. - Dolby Atmos MP4 files play in the Preview. - Clips and EDLs that cannot be opened are kept, not dropped at the next Save. - Many corrections to the audio engine, file formats, plug-ins, saving and undo.
+- **[1.1.209](#v1-1-209)** — 2026-12-24
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build is mostly about SACD.
+- **[1.1.208](#v1-1-208)** — 2026-12-23
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release is mostly a correctness pass over the audio engine, file formats, the Preview, plug-ins, saving and undo. Only the changes you can see or hear are listed.
 - **[1.1.207](#v1-1-207)** — 2026-12-19
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[1.1.206](#v1-1-206)** — 2026-12-18
@@ -416,6 +422,272 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-210"></a>
+## 1.1.210 — 2026-12-25
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release brings together everything from test builds 1.1.208, 1.1.209 and 1.1.210. The main changes: - **Edits can no longer be moved by accident**: moving one now needs keys held (see Changed). - **SACD exports are checked against Scarlet Book Annex D.3.** - **Dolby Atmos MP4 files play in the Preview.** - **Clips and EDLs that cannot be opened are kept**, not dropped at the next Save. - **Many corrections** to the audio engine, file formats, plug-ins, saving and undo.
+
+### New
+
+- **The EDL and Mark Info highlight together.** Click a track name or a mark in the EDL and its row lights in Mark Info;
+  click a row and its track name lights in the EDL. The highlight stays with its mark when marks are added, deleted or moved.
+- **A track's name shows as soon as its Start PQ is placed.** Until the End PQ is set it is dimmer, and runs to the end of
+  the audio.
+- **Export SACD Image checks Scarlet Book Annex D.3** (maximum SACD audio peak level) on every channel, reading the DSD
+  itself. A plant rejects a disc that fails it, so the export is refused before anything is built: the message names the
+  channel and the first places, and a report file beside the export lists them. The finished message says when every
+  channel passed. The meters cannot show this: they read the PCM decoded from the DSD.
+- **Measure on a DSF warns when it fails Annex D.3** (Preview; Measure Album too). Only a warning, and the file is not
+  changed. The Loudness Report has a section with each channel's result. DSD64 only: other rates say "Not checked".
+- **Dolby Atmos playback in the Preview.** An MP4 whose Dolby Digital Plus carries Atmos plays through Apple's own
+  Atmos renderer, with its heights: select it and press Play, and the DIRECT lamp reads **ATMOS**. Set your speakers
+  in Audio MIDI Setup (Configure Speakers), which is what Apple renders to; without heights there the lamp is amber.
+  Local MP4 files only. An Atmos file cannot go into an EDL for now ("Unsupported Format"); a movie with Atmos audio
+  opens with its picture only. See "Dolby Atmos" in the user guide.
+- **A clip whose file cannot be found or read is kept, offline.** It used to be dropped when the EDL opened (Skip at
+  the missing-file question, or a file that would not open), and the next Save deleted it for good. It now stays in
+  the EDL at its place, plays silence, is saved back, and an export that includes it is refused. A **Clips Offline**
+  window lists them after the open. Legacy soundBlade HD EDLs do the same.
+- **An EDL that could not be opened stays in its Project.** Skipped or damaged, it keeps its place in the Project and
+  is written back at the next Save; the message says which EDLs are missing and which are damaged.
+- **A file found automatically in a moved folder is listed** after the open (Files Found Elsewhere), and is used only
+  when it is long enough and has the clip's channel.
+- **A Desk Event whose plug-in did not load is drawn red** in the lane, "(not loaded)", with the reason in its tooltip.
+- **Apple Spatial Audio head tracking (AirPods):** a tick in the headphone menu while Apple Spatial Audio is the
+  binaural renderer. Monitoring only, off by default; renders are never head-tracked.
+
+### Changed
+
+- **Moving an edit needs its keys held**, as in legacy soundBlade. With no keys, a drag at an edit makes a time selection.
+  - **Control-Option-Command** drag: slides the whole edit, both sides together.
+  - **Control-Option** drag: the left (Out) side only.
+  - **Option-Command** drag: the right (In) side only.
+- **Option-Command drag away from an edit** makes a time selection and zooms to it. It used to move the clip.
+- **The Fade Tool setting** (Application Settings > Editing Tools) no longer lets a drag with no keys move an edit that has
+  no fade. Fades themselves can still be dragged with no keys while it is on. It is off unless you turned it on.
+- **The Export SACD Image window can be resized**, and its track list shows each track's time on the disc and its Index
+  points.
+- **Export SACD Image checks the free disk space first**, and says how much it needs.
+- **Segments to Start Marks** no longer puts "Ch 1" in the mark titles of a file split into one track per channel.
+- **Undo.**
+  - Add Track and Delete Track can be undone.
+  - Mark Info edits (title, artist, ISRC, emphasis, SCMS, lock), dragging a mark or an SRP, and SRP text can be undone,
+    one step each.
+  - A plug-in automation Write pass is its own undo step.
+  - Undo no longer puts back a fader, Mute, Solo, record-arm, track height, Featured, or a plug-in's settings and
+    automation, unless the step being undone changed them.
+  - With Edit Lock on, Cmd-Z undoes in the other locked EDLs only the edits Edit Lock made there.
+  - A step that can no longer be undone is refused with a message, and the rest of the undo list is kept.
+- **A saved undo history follows its EDL** when the EDL is renamed or moved in the Finder. When a Project keeps undo
+  history and an EDL's history cannot be used, a message says so at the open.
+- **Saving.**
+  - A failed save says so, naming the file (Auto-Save says it once until a save works again).
+  - **Save Project As** to a new place puts the EDLs into the new Project's EDLs folder; the old Project is left as it
+    was (the two used to share the same EDL files).
+  - A Project or an EDL already open cannot be opened a second time: its window comes to the front.
+  - Auto-Save keeps its three backups at least 15 minutes apart (a Save by hand always makes one), and never runs
+    while an Open or Save window is up.
+  - A change made in a plug-in's own editor now counts as a change: Quit asks, and Auto-Save saves it.
+  - The Album View's Album Bus plug-ins and its stereo reference are saved with the Project.
+- **Closing a file's metadata window with unsaved edits asks** whether to save them (Escape and Cmd-W too).
+- **A track joining an Edit Group gets the group's shared Desk Events whole**; its own Desk Events in that row are cut
+  out of their span (as a paste would).
+- **MKV files are for the Preview only**; an EDL refuses them.
+- **The binaural renderer you choose plays every file, AURO-3D included** (Auro, PHRTF, Apple Spatial Audio).
+- **The headphone button names the renderer you are hearing** (Auro, PHRTF or Apple Spatial) while Binaural is on
+  (Preview and EDL). Its tooltip describes each one, and says so when another renderer had to be used.
+- **Auro plays 7.1.6, 9.1.4 and 9.1.6 on headphones**, folded to 7.1.4 first; PHRTF was used instead before.
+  Binaural exports of these layouts with Auro chosen use Auro too, so they sound different from earlier ones.
+- **Preview: clicking in the Layout list's waveform** moves playback there, and it plays on to the end of the file.
+- **Preview: Loop 1 loops a selection.** With Loop 1 on, drag a selection in the waveform and it loops at once; click to
+  clear it and the whole file loops again. Loop All still loops the tracks.
+- **Preview: a new look:** raised buttons, a shaded background behind the meters and transport, and with Binaural on the
+  meters sit beside the main fader.
+- **Preview: |<< and >>| step through a film's chapters and a disc image's tracks**, then to the previous / next file.
+- **AC Connect is no longer offered in soundBlade** (Settings > Accounts); the Sonic Reference Player keeps it.
+- **Legacy soundBlade HD EDLs** import each segment's channel, gain, mute and polarity, and each mark's artist.
+- **File > Export to Reaper** writes track volume and clip gain and mute, and then says what a Reaper project does not
+  carry.
+
+### Fixed
+
+- **An object that starts to move** could do so up to 64 samples late, depending on how the audio was divided for playback or
+  export, so two renders of the same EDL could differ very slightly. They now follow the object's keyframes exactly.
+- **A disk that filled up during an SACD export** could quit soundBlade, or give an unclear error at a later step. The
+  export now stops where it happened and says why. This includes "Writing the Sony CMF files failed", which now gives the
+  reason. Every step of an SACD export is also written to the log.
+- Tag edits on WAV files could damage the file's chunk list or move its audio; they no longer do.
+- A muted segment was heard in an export.
+- Several faults in exports of edited ADM objects, DDP images and DDP CD-Text, MTFF marks, and MP4 / MKV reading.
+- **A Project save that failed** could push out good Auto-Save backups. It no longer does.
+
+Everything in 1.1.207 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Try the three key combinations on a plain edit, a cross-fade and a grouped stereo pair. Does only the side you expect move?
+- Add a Start PQ with no End: is the right name in the track strip straight away?
+- Export an SACD from a master you know: does it pass or fail Annex D.3 as you expect? If an export fails, please send the
+  whole message and the log (`~/Library/Logs/soundBlade`).
+- Rename or move a sound file used by an EDL, then open the EDL: is the clip kept (offline), and does it come back when the
+  file is put back?
+- Delete a track, then Undo; type a title in Mark Info, then Undo: does Undo do exactly that?
+- Listen to a 7.1.6 or 9.1.6 master on headphones with Auro: does the fold to 7.1.4 sound right?
+- **Command-M (Mark Info):** if it hides or shrinks the Project window for you, please tell us whether the window goes to the
+  Dock or to its title bar, and whether you use a window utility.
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
+
+---
+
+<a name="v1-1-209"></a>
+## 1.1.209 — 2026-12-24
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This build is mostly about SACD.
+
+### New
+
+- **Export SACD Image checks Scarlet Book Annex D.3** (maximum SACD audio peak level) on every channel, reading the DSD
+  itself. A plant rejects a disc that fails it, so the export is refused before anything is built: the message names the
+  channel and the first places, and a report file beside the export lists them. The finished message says when every
+  channel passed. The meters cannot show this: they read the PCM decoded from the DSD.
+- **Measure on a DSF warns when it fails Annex D.3** (Preview; Measure Album too). Only a warning, and the file is not
+  changed. The Loudness Report has a section with each channel's result. DSD64 only: other rates say "Not checked".
+
+### Changed
+
+- **The Export SACD Image window can be resized**, and its track list shows each track's time on the disc and its Index
+  points.
+- **Export SACD Image checks the free disk space first**, and says how much it needs.
+- **Segments to Start Marks** no longer puts "Ch 1" in the mark titles of a file split into one track per channel.
+
+### Fixed
+
+- **A disk that filled up during an SACD export** could quit soundBlade, or give an unclear error at a later step. The
+  export now stops where it happened and says why. This includes "Writing the Sony CMF files failed", which now gives the
+  reason. Every step of an SACD export is also written to the log.
+
+Everything in test build 1.1.208 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Export an SACD with **Also write Sony CMF** ticked. If it fails, please send the whole message, the disc type, whether a
+  Multichannel EDL was chosen, how much space is free on the drive and how it is formatted, and the log
+  (`~/Library/Logs/soundBlade`).
+- Does a master you know passes Annex D.3 pass here, and does one you know fails get refused, at the right places?
+- Resize the Export SACD Image window: are all your Index points listed, at the right times?
+- Segments to Start Marks: are the titles right?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
+
+---
+
+<a name="v1-1-208"></a>
+## 1.1.208 — 2026-12-23
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release is mostly a correctness pass over the audio engine, file formats, the Preview, plug-ins, saving and undo. Only the changes you can see or hear are listed.
+
+### New
+
+- **Dolby Atmos playback in the Preview.** An MP4 whose Dolby Digital Plus carries Atmos plays through Apple's own
+  Atmos renderer, with its heights: select it and press Play, and the DIRECT lamp reads **ATMOS**. Set your speakers
+  in Audio MIDI Setup (Configure Speakers), which is what Apple renders to; without heights there the lamp is amber.
+  Local MP4 files only. An Atmos file cannot go into an EDL for now ("Unsupported Format"); a movie with Atmos audio
+  opens with its picture only. See "Dolby Atmos" in the user guide.
+- **A clip whose file cannot be found or read is kept, offline.** It used to be dropped when the EDL opened (Skip at
+  the missing-file question, or a file that would not open), and the next Save deleted it for good. It now stays in
+  the EDL at its place, plays silence, is saved back, and an export that includes it is refused. A **Clips Offline**
+  window lists them after the open. Legacy soundBlade HD EDLs do the same.
+- **An EDL that could not be opened stays in its Project.** Skipped or damaged, it keeps its place in the Project and
+  is written back at the next Save; the message says which EDLs are missing and which are damaged.
+- **A file found automatically in a moved folder is listed** after the open (Files Found Elsewhere), and is used only
+  when it is long enough and has the clip's channel.
+- **A Desk Event whose plug-in did not load is drawn red** in the lane, "(not loaded)", with the reason in its tooltip.
+- **Apple Spatial Audio head tracking (AirPods):** a tick in the headphone menu while Apple Spatial Audio is the
+  binaural renderer. Monitoring only, off by default; renders are never head-tracked.
+
+### Changed
+
+- **Undo.**
+  - Add Track and Delete Track can be undone.
+  - Mark Info edits (title, artist, ISRC, emphasis, SCMS, lock), dragging a mark or an SRP, and SRP text can be undone,
+    one step each.
+  - A plug-in automation Write pass is its own undo step.
+  - Undo no longer puts back a fader, Mute, Solo, record-arm, track height, Featured, or a plug-in's settings and
+    automation, unless the step being undone changed them.
+  - With Edit Lock on, Cmd-Z undoes in the other locked EDLs only the edits Edit Lock made there.
+  - A step that can no longer be undone is refused with a message, and the rest of the undo list is kept.
+- **A saved undo history follows its EDL** when the EDL is renamed or moved in the Finder. When a Project keeps undo
+  history and an EDL's history cannot be used, a message says so at the open.
+- **Saving.**
+  - A failed save says so, naming the file (Auto-Save says it once until a save works again).
+  - **Save Project As** to a new place puts the EDLs into the new Project's EDLs folder; the old Project is left as it
+    was (the two used to share the same EDL files).
+  - A Project or an EDL already open cannot be opened a second time: its window comes to the front.
+  - Auto-Save keeps its three backups at least 15 minutes apart (a Save by hand always makes one), and never runs
+    while an Open or Save window is up.
+  - A change made in a plug-in's own editor now counts as a change: Quit asks, and Auto-Save saves it.
+  - The Album View's Album Bus plug-ins and its stereo reference are saved with the Project.
+- **Closing a file's metadata window with unsaved edits asks** whether to save them (Escape and Cmd-W too).
+- **A track joining an Edit Group gets the group's shared Desk Events whole**; its own Desk Events in that row are cut
+  out of their span (as a paste would).
+- **MKV files are for the Preview only**; an EDL refuses them.
+- **The binaural renderer you choose plays every file, AURO-3D included** (Auro, PHRTF, Apple Spatial Audio).
+- **The headphone button names the renderer you are hearing** (Auro, PHRTF or Apple Spatial) while Binaural is on
+  (Preview and EDL). Its tooltip describes each one, and says so when another renderer had to be used.
+- **Auro plays 7.1.6, 9.1.4 and 9.1.6 on headphones**, folded to 7.1.4 first; PHRTF was used instead before.
+  Binaural exports of these layouts with Auro chosen use Auro too, so they sound different from earlier ones.
+- **Preview: clicking in the Layout list's waveform** moves playback there, and it plays on to the end of the file.
+- **Preview: Loop 1 loops a selection.** With Loop 1 on, drag a selection in the waveform and it loops at once; click to
+  clear it and the whole file loops again. Loop All still loops the tracks.
+- **Preview: a new look:** raised buttons, a shaded background behind the meters and transport, and with Binaural on the
+  meters sit beside the main fader.
+- **Preview: |<< and >>| step through a film's chapters and a disc image's tracks**, then to the previous / next file.
+- **AC Connect is no longer offered in soundBlade** (Settings > Accounts); the Sonic Reference Player keeps it.
+- **Legacy soundBlade HD EDLs** import each segment's channel, gain, mute and polarity, and each mark's artist.
+- **File > Export to Reaper** writes track volume and clip gain and mute, and then says what a Reaper project does not
+  carry.
+
+### Fixed
+
+- Tag edits on WAV files could damage the file's chunk list or move its audio; they no longer do.
+- A muted segment was heard in an export.
+- Several faults in exports of edited ADM objects, DDP images and DDP CD-Text, MTFF marks, and MP4 / MKV reading.
+
+Everything in 1.1.207 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Rename or move a sound file used by an EDL, then open the EDL: is the clip kept (offline), and does it come back when
+  the file is put back?
+- Preview: click in the waveform while playing, and drag a selection with Loop 1 on: does it do what you expect?
+- Listen to a 7.1.6 or 9.1.6 master on headphones with Auro: does the fold to 7.1.4 sound right?
+- Delete a track, then Undo; type a title in Mark Info, then Undo: does Undo do exactly that?
+- Save Project As into a new folder, then open the old Project: is it unchanged?
+- With Save Undo History on, rename an EDL in the Finder and reopen the Project: is its undo history there?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
