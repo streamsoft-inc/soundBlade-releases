@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.211](#v1-1-211)** — 2026-12-26
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The main changes: - DDP exports now apply Mark Info's PQ offsets. Please read the first item under Changed before your next DDP. - DDP and SACD exports can be checked against the Project after they are written. - Mark Info has a new top section, rows that select on any click, and text reports. - Solo and Mute show what they silence, and Ctrl-click means "only this one".
 - **[1.1.210](#v1-1-210)** — 2026-12-25
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release brings together everything from test builds 1.1.208, 1.1.209 and 1.1.210. The main changes: - Edits can no longer be moved by accident: moving one now needs keys held (see Changed). - SACD exports are checked against Scarlet Book Annex D.3. - Dolby Atmos MP4 files play in the Preview. - Clips and EDLs that cannot be opened are kept, not dropped at the next Save. - Many corrections to the audio engine, file formats, plug-ins, saving and undo.
 - **[1.1.209](#v1-1-209)** — 2026-12-24
@@ -422,6 +424,88 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-211"></a>
+## 1.1.211 — 2026-12-26
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The main changes: - **DDP exports now apply Mark Info's PQ offsets.** Please read the first item under Changed before your next DDP. - **DDP and SACD exports can be checked against the Project** after they are written. - **Mark Info** has a new top section, rows that select on any click, and text reports. - **Solo and Mute** show what they silence, and Ctrl-click means "only this one".
+
+### Changed: DDP and PQ
+
+- **The DDP has the PQ offsets.** The offsets in Mark Info were shown there but never written to the disc. Now what
+  Display Offsets shows is what the disc gets: Start and Index points earlier, End marks later. No audio is moved.
+  Track 1 is never moved to before the start of the disc, nor to less than 2 seconds into it when it was marked later than that.
+  - **A DDP exported from an EDL with the default offsets is different from one made with 1.1.210.** To get the marks
+    exactly as you placed them, tick **Disable Offsets** in Mark Info.
+  - **An imported DDP or MTFF comes in with Disable Offsets ticked**, because its times already have the offsets in them.
+    **One you imported and saved with an earlier version does not: tick it by hand before exporting.**
+- **Project Settings > Delivery > Disable PQ Offsets** turns the offsets off or on for every EDL of the Project, and for
+  new ones. It can still be changed for one EDL in Mark Info.
+- **The DDP's audio ends at the last End mark.** The End offset after it is silence, and the disc ends there.
+- **The album title, artist and UPC/EAN** from Mark Info go on the disc, and the DDP folder gets a `checksum.md5`.
+
+### New
+
+- **Check against the Project**, in the Export window for a DDP and in Export SACD Image (off each time). It reads the
+  finished set back and compares it with the Project: the audio, every mark and ISRC, titles and text, and the checksums.
+  It says what differs and where, and saves a report. With Burn CD, a DDP that differs is not burned. It shows
+  that the disc is the Project, not that the Project is right. A hybrid SACD's CD layer has only its checksums checked.
+- **Import SACD Image: Both areas.** Extract can write the stereo and the multichannel area together, into a Stereo and a
+  Multichannel folder.
+- **Import SACD Image: Open as EDLs when done** (off, DSF only) opens the extracted files in a new window, one EDL per
+  area, with their marks and text.
+- **Track List, Export List and PQ Log can be saved as text** (Save TXT) as well as PDF.
+- **Preview: Waveform Detail**, Low (the default) or High, in Application Settings > General. High draws the channel
+  list's waveforms more finely.
+- **Preview: channel row heights.** With the Preview in front, Option-0, Option-1 and Option-2 make the rows normal,
+  twice or four times as tall, for files with more than two channels.
+
+### Changed
+
+- **Mark Info.**
+  - A click anywhere on a row selects it and its song in the EDL. Double-click a cell to edit it.
+  - While playing, a click on a row only lights the song; playback carries on where it is.
+  - The buttons are Track List, Export List and **PQ Log**, which replaces Open Log File: the offsets, then every
+    track's pause, indexes and totals in CD time.
+  - An image can be dropped on the album cover.
+- **Ctrl-click S or M is "only this one"** in every row that has them (EDL tracks, channel rows, Desk, meters, Album
+  View): it clears the other solos (or mutes) and lights that one; again turns it off. On an EDL track it used to act
+  on every selected track.
+- **Solo shows what it silences** in the Preview's channel rows, the Monitor meters and the Album View too: the M of every
+  channel it silences lights in a dimmer orange. Their own mutes are not changed.
+- **An imported SACD image has no spare tracks**, and both its stereo and multichannel tracks come in as Destination,
+  ready for Export SACD Image.
+- **Preview: the Monitor read-out while Auro-Matic is upmixing** starts with what is being upmixed: "7.1 -> 7.1.4
+  (Auro-Matic)".
+
+### Fixed
+
+- **A DDP file that could not be written completely** now stops the export and says so.
+- **Command-click on a fade** selects the fade, never the segment, and a Command drag there no longer moves the segment.
+  (Also in the current 1.1.210 download, but not in its notes.)
+- The Export window cut off the reason a DDP was refused, and named a DDP with the wrong bit depth.
+- Preview: scrolling with the pointer over the waveforms now scrolls the channel list.
+
+Everything in 1.1.210 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Export a DDP with **Check against the Project** ticked: does it match? If not, please send the report.
+- Open that DDP in another player: are the track starts, the lead-out, the album text and the UPC/EAN what you expect?
+- Import a DDP and export it again: are its track times unchanged?
+- Export an SACD with the check ticked, and extract both areas of a disc you know: do they open as you expect?
+- Save the Track List, Export List and PQ Log as text: is the layout what your plant needs?
+- Ctrl-click S and M in the EDL and the Preview: is it clear what you are hearing?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
