@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.212](#v1-1-212)** — 2026-12-26
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release corrects Mark Info's reports. If you made a PQ Log or Export List from an EDL whose songs run straight into each other, please make it again with this version.
 - **[1.1.211](#v1-1-211)** — 2026-12-26
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The main changes: - DDP exports now apply Mark Info's PQ offsets. Please read the first item under Changed before your next DDP. - DDP and SACD exports can be checked against the Project after they are written. - Mark Info has a new top section, rows that select on any click, and text reports. - Solo and Mute show what they silence, and Ctrl-click means "only this one".
 - **[1.1.210](#v1-1-210)** — 2026-12-25
@@ -424,6 +426,48 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-212"></a>
+## 1.1.212 — 2026-12-26
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release corrects Mark Info's reports. **If you made a PQ Log or Export List from an EDL whose songs run straight into each other, please make it again with this version.**
+
+### Fixed
+
+- **The PQ Log and Export List no longer list a pause where there is none.** A song with no End mark before it was given
+  a 2-second pause. In the PQ Log its CD Time, every later one and the disc total then came out too long. A pause is now
+  listed only for track 1 (the CD's standard 2 seconds) and after an End mark that leaves a gap once the PQ offsets are
+  applied. Your marks were never changed by this.
+- **Edit Fade Mode: Overlap** is shown for a fade to or from black too, not only for a cross-fade.
+
+### Changed
+
+- **Track List, Export List and PQ Log use the Project's Timecode Display** (Project Settings > View), as PDF and as text.
+  Track List and PQ Log were always in 75 fps CD frames, and Export List always in 30 fps.
+  - Timecode Display is 30 fps unless you changed it, so **Track List and PQ Log now read in 30 fps** for most of you. For CD
+    frames, choose **75 fps CD Frames** there.
+  - The PQ Log's **CD Time** column and disc total are always in CD frames.
+  - The reports name the format they use, except the Export List's text file.
+
+Everything in 1.1.211 is included. That version changed DDP exports: they now apply Mark Info's PQ offsets. If you have not
+read its notes, please do so before your next DDP.
+
+---
+
+**What we would like to hear from testers**
+
+- Make a PQ Log and an Export List from an album you know, with songs that run on and songs with a gap: are the pauses, the CD
+  times and the total right?
+- Is each report in the frame rate you expect?
+- In Edit Fade Mode, change Overlap on a fade-in from black and on a fade-out to black: does it do what you expect?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
