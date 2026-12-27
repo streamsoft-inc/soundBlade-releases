@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.215](#v1-1-215)** — 2026-12-27
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release fixes four editing and mark reports from testers. Everything in 1.1.214 is included.
 - **[1.1.214](#v1-1-214)** — 2026-12-27
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release makes Mute easy to read while a Solo is on. Everything in 1.1.213 is included.
 - **[1.1.213](#v1-1-213)** — 2026-12-27
@@ -430,6 +432,47 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-215"></a>
+## 1.1.215 — 2026-12-27
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release fixes four editing and mark reports from testers. Everything in 1.1.214 is included.
+
+### Fixed
+
+- **Delete and Ripple works on empty space.** Select part of the digital black between two segments and press **Delete** to
+  shorten the pause. Before, the command was unavailable unless the selection touched a segment.
+  - It works with a time selection or with In and Out points, and when there is audio after the selection.
+  - Deleting the whole gap leaves the two segments meeting with a straight cut, with no cross-fade.
+  - Option-Delete and Cut leave the space open, so they do nothing in empty space.
+- **Marks move when you shorten a pause.** Marks after the deleted space move with the audio, as they do for edits in music.
+  - Locked marks stay where they are.
+  - If the EDL has a Destination, marks move only with edits on the Destination tracks.
+
+### Changed
+
+- **[ and ] use the time selection.** With a time selection, **[** sets the In point at its start and **]** sets the Out point at
+  its end. With no selection, or while playing, they use the playhead as before.
+- **Marks in an EDL have new colors, the same as in soundBlade HD.**
+  - Green: unlocked. Red: locked, now bright enough to read.
+  - Gray: the End mark that closes the master, until you lock it.
+  - The shape tells you the type: a Start points right, an End points left, an Index points up.
+  - Marks in the Preview keep their colors.
+
+---
+
+**What we would like to hear from testers**
+
+- Shorten a pause with **Delete**: do the later marks move with the audio?
+- If marks stay in place after an edit in music, tell us which command you used, and whether the marks were locked.
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
