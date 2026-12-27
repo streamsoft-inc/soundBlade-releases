@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-214"><span class="v">1.1.214</span><span class="d">2026-12-27</span></a></li>
 <li><a href="#v1-1-213"><span class="v">1.1.213</span><span class="d">2026-12-27</span></a></li>
 <li><a href="#v1-1-212"><span class="v">1.1.212</span><span class="d">2026-12-26</span></a></li>
 <li><a href="#v1-1-211"><span class="v">1.1.211</span><span class="d">2026-12-26</span></a></li>
@@ -245,6 +246,13 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-214"><h2>1.1.214 <span class="date">2026-12-27</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release makes Mute easy to read while a Solo is on. Everything in 1.1.213 is included.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release makes Mute easy to read while a Solo is on. Everything in 1.1.213 is included.</p><h3>Changed</h3>
+<ul><li><p><strong>While a Solo is on, only the channels you muted have a filled orange M.</strong> A channel silenced only by the Solo now shows an orange letter on a dark button. Before, its M was filled in dim orange, so Ctrl-click on <strong>M</strong> (mute only this one) seemed to do nothing during a Solo. - This is the same in the Preview's channel rows, the Desk, the Monitor meters, the EDL's track headers and the Album View. - Ctrl-click on <strong>M</strong> changes only the mutes: your Solos stay on. - What you hear has not changed. In the channel rows, the Desk and the track headers, a mute made during a Solo is heard when the Solo ends.</p></li></ul>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li><p>Solo one channel, mute two others, then Ctrl-click <strong>M</strong> on a fourth: is only that one filled orange?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-213"><h2>1.1.213 <span class="date">2026-12-27</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release corrects many faults in recording, editing, DeClick and Projects, found in a full review of the code. Some edits now behave differently: please read &quot;Changed&quot; first.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release corrects many faults in recording, editing, DeClick and Projects, found in a full review of the code. <strong>Some edits now behave differently: please read "Changed" first.</strong></p><h3>Changed</h3>
 <ul><li><strong>Marks move with ripples.</strong> When an edit moves later audio along (an insert, Delete and Ripple, Ripple All, AutoSpace), the marks go with it, in the same Undo. Lock a mark to keep it where it is. If the EDL has a Destination, only edits to the Destination move the marks.</li><li><strong>Edit Lock repeats every edit that changes when audio plays or how it fades</strong>, not just some of them. Audio you insert in one EDL opens a silent gap of the same length in the others.</li><li><strong>Desk Events and object positions go with their audio</strong> in every kind of move, automation included. An insert in the middle of a Desk Event splits it. A track's Edit button still turns this off for Desk Events.</li><li><strong>A plain click in a track clears the clip selection</strong>, wherever you click.</li><li><strong>Recording asks about the sample rate before a take</strong>, not after it.</li><li><p><strong>The PQ Log's CD times and disc total match the DDP.</strong></p></li></ul>
 <h3>New</h3>
