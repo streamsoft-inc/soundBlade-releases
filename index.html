@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-215"><span class="v">1.1.215</span><span class="d">2026-12-27</span></a></li>
 <li><a href="#v1-1-214"><span class="v">1.1.214</span><span class="d">2026-12-27</span></a></li>
 <li><a href="#v1-1-213"><span class="v">1.1.213</span><span class="d">2026-12-27</span></a></li>
 <li><a href="#v1-1-212"><span class="v">1.1.212</span><span class="d">2026-12-26</span></a></li>
@@ -246,6 +247,15 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-215"><h2>1.1.215 <span class="date">2026-12-27</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release fixes four editing and mark reports from testers. Everything in 1.1.214 is included.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release fixes four editing and mark reports from testers. Everything in 1.1.214 is included.</p><h3>Fixed</h3>
+<ul><li><strong>Delete and Ripple works on empty space.</strong> Select part of the digital black between two segments and press <strong>Delete</strong> to shorten the pause. Before, the command was unavailable unless the selection touched a segment. - It works with a time selection or with In and Out points, and when there is audio after the selection. - Deleting the whole gap leaves the two segments meeting with a straight cut, with no cross-fade. - Option-Delete and Cut leave the space open, so they do nothing in empty space.</li><li><p><strong>Marks move when you shorten a pause.</strong> Marks after the deleted space move with the audio, as they do for edits in music. - Locked marks stay where they are. - If the EDL has a Destination, marks move only with edits on the Destination tracks.</p></li></ul>
+<h3>Changed</h3>
+<ul><li><strong>[ and ] use the time selection.</strong> With a time selection, <strong>[</strong> sets the In point at its start and <strong>]</strong> sets the Out point at its end. With no selection, or while playing, they use the playhead as before.</li><li><p><strong>Marks in an EDL have new colors, the same as in soundBlade HD.</strong> - Green: unlocked. Red: locked, now bright enough to read. - Gray: the End mark that closes the master, until you lock it. - The shape tells you the type: a Start points right, an End points left, an Index points up. - Marks in the Preview keep their colors.</p></li></ul>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Shorten a pause with <strong>Delete</strong>: do the later marks move with the audio?</li><li><p>If marks stay in place after an edit in music, tell us which command you used, and whether the marks were locked.</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-214"><h2>1.1.214 <span class="date">2026-12-27</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release makes Mute easy to read while a Solo is on. Everything in 1.1.213 is included.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release makes Mute easy to read while a Solo is on. Everything in 1.1.213 is included.</p><h3>Changed</h3>
 <ul><li><p><strong>While a Solo is on, only the channels you muted have a filled orange M.</strong> A channel silenced only by the Solo now shows an orange letter on a dark button. Before, its M was filled in dim orange, so Ctrl-click on <strong>M</strong> (mute only this one) seemed to do nothing during a Solo. - This is the same in the Preview's channel rows, the Desk, the Monitor meters, the EDL's track headers and the Album View. - Ctrl-click on <strong>M</strong> changes only the mutes: your Solos stay on. - What you hear has not changed. In the channel rows, the Desk and the track headers, a mute made during a Solo is heard when the Solo ends.</p></li></ul>
 <hr>
