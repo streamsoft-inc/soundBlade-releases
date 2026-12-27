@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.213](#v1-1-213)** — 2026-12-27
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release corrects many faults in recording, editing, DeClick and Projects, found in a full review of the code. Some edits now behave differently: please read "Changed" first.
 - **[1.1.212](#v1-1-212)** — 2026-12-26
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release corrects Mark Info's reports. If you made a PQ Log or Export List from an EDL whose songs run straight into each other, please make it again with this version.
 - **[1.1.211](#v1-1-211)** — 2026-12-26
@@ -426,6 +428,92 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-213"></a>
+## 1.1.213 — 2026-12-27
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release corrects many faults in recording, editing, DeClick and Projects, found in a full review of the code. **Some edits now behave differently: please read "Changed" first.**
+
+### Changed
+
+- **Marks move with ripples.** When an edit moves later audio along (an insert, Delete and Ripple, Ripple All, AutoSpace),
+  the marks go with it, in the same Undo. Lock a mark to keep it where it is. If the EDL has a Destination, only edits to
+  the Destination move the marks.
+- **Edit Lock repeats every edit that changes when audio plays or how it fades**, not just some of them. Audio you insert in
+  one EDL opens a silent gap of the same length in the others.
+- **Desk Events and object positions go with their audio** in every kind of move, automation included. An insert in the
+  middle of a Desk Event splits it. A track's Edit button still turns this off for Desk Events.
+- **A plain click in a track clears the clip selection**, wherever you click.
+- **Recording asks about the sample rate before a take**, not after it.
+- **The PQ Log's CD times and disc total match the DDP.**
+
+### New
+
+- **Mark > Delete All Marks** needs no selection and takes locked marks too. Delete Mark straight after Select All does
+  the same. One Undo brings them back.
+- **The song you click** in the track strip or Mark Info is yellow behind its waveform on every track. Click in a track to
+  clear it.
+- **Fade Tool**: drag the dot at the top of an edge with no fade to make one. Hold Shift at a join for a cross-fade.
+- **PMF files** (Pyramix) open in the Preview and in EDLs, one track per channel. Read-only, 32-bit float only for now.
+- **M channels** can now record from tracks in the same EDL.
+- **Help > Send Report...** opens our report page in your web browser, with soundBlade already chosen.
+- **The user guide is rewritten**: much shorter, with steps and tables.
+
+### Fixed
+
+**Recording and Capture**
+
+- A take is placed where you heard it, plug-in delay included, and a punch covers exactly its own window.
+- Closing an EDL or Project, or quitting, during a take asks first. A full or disconnected disk stops the take and says so.
+- After a crash, the file holds all but the last few seconds of the take.
+- Capture is refused when it could not be right: at two sample rates, or while an ARA plug-in is not ready.
+
+**Editing**
+
+- **Find & Set Points** works from a plain click in a clip. It could act on a clip selected elsewhere, or stop at a single
+  zero sample.
+- Every track of an Edit Group stays in step through inserts, ripples, fade edits and gain.
+- An insert at a cross-fade no longer leaves the next clip under the new audio.
+- Several clips dragged together keep their spacing and order.
+- Set Fade to CrossFade now really overlaps the two clips.
+
+**DeClick**
+
+- Cancelling a batch ends it. The rest could carry on with the next repair.
+- Repairs stay in the right place after a trim or a split.
+- A repair that is stopped while writing puts the file back as it was.
+
+**Projects and Undo**
+
+- A failed Save Project As puts everything back, and it asks before it replaces another Project.
+- A Project is not opened while one of its EDLs is open in another window.
+- Renaming a track can be undone, and is saved. Undo no longer takes back faders, mutes or plug-in settings on other tracks.
+
+**Playback and the Preview**
+
+- **Sample-rate conversion** could, rarely, put out a wrong value.
+- An AURO-3D file is read again when you turn on Binaural or change to a wider device. It could play only two channels.
+- The next file starts after one played by PASS, DoP or Dolby Atmos.
+- Loop, chapter rows and `>>|` behave correctly around a selection and a gapless join.
+- The "Outputs Turned Off" message no longer comes back.
+
+---
+
+**What we would like to hear from testers**
+
+- Record a take over an EDL with plug-ins: is it exactly where you played it?
+- Edit an album with marks in it, inserting and rippling: do the marks stay with their songs?
+- With Edit Lock on, edit a stereo and an immersive EDL: do they stay in time?
+- Close or quit in the middle of a take: are you asked, and is the take kept?
+- Open a full-length PMF: does it open, and does it match a WAV of the same take?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
