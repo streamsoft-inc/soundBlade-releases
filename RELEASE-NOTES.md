@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.214](#v1-1-214)** — 2026-12-27
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release makes Mute easy to read while a Solo is on. Everything in 1.1.213 is included.
 - **[1.1.213](#v1-1-213)** — 2026-12-27
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release corrects many faults in recording, editing, DeClick and Projects, found in a full review of the code. Some edits now behave differently: please read "Changed" first.
 - **[1.1.212](#v1-1-212)** — 2026-12-26
@@ -428,6 +430,35 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-214"></a>
+## 1.1.214 — 2026-12-27
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release makes Mute easy to read while a Solo is on. Everything in 1.1.213 is included.
+
+### Changed
+
+- **While a Solo is on, only the channels you muted have a filled orange M.** A channel silenced only by the Solo now shows an
+  orange letter on a dark button. Before, its M was filled in dim orange, so Ctrl-click on **M** (mute only this one) seemed
+  to do nothing during a Solo.
+  - This is the same in the Preview's channel rows, the Desk, the Monitor meters, the EDL's track headers and the Album View.
+  - Ctrl-click on **M** changes only the mutes: your Solos stay on.
+  - What you hear has not changed. In the channel rows, the Desk and the track headers, a mute made during a Solo is heard
+    when the Solo ends.
+
+---
+
+**What we would like to hear from testers**
+
+- Solo one channel, mute two others, then Ctrl-click **M** on a fourth: is only that one filled orange?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
