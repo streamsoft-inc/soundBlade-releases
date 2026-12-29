@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-220"><span class="v">1.1.220</span><span class="d">2026-12-29</span></a></li>
 <li><a href="#v1-1-219"><span class="v">1.1.219</span><span class="d">2026-12-29</span></a></li>
 <li><a href="#v1-1-218"><span class="v">1.1.218</span><span class="d">2026-12-29</span></a></li>
 <li><a href="#v1-1-217"><span class="v">1.1.217</span><span class="d">2026-12-29</span></a></li>
@@ -251,6 +252,22 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-220"><h2>1.1.220 <span class="date">2026-12-29</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk&#x27;s outputs now stand in the order of your speakers in Assign Speakers. Desk plug-ins are selected with a click, and Desk Events can be copied and pasted together. An ADM whose wides stand still now opens in 9.1.4 or 9.1.6 where it should.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk's outputs now stand in the order of your speakers in Assign Speakers. Desk plug-ins are selected with a click, and Desk Events can be copied and pasted together. An ADM whose wides stand still now opens in 9.1.4 or 9.1.6 where it should.</p><h3>Changed in the Desk: outputs in your room's order</h3>
+<ul><li>The output meters, faders and plug-ins stand in the order of your outputs in <strong>Assign Speakers</strong>. In a room set to <strong>P&amp;E Wing</strong>, Lw and Rw come last, on 15 and 16. Left and right always stay side by side.</li><li>The gold number under each name is the output it plays on. It is blank for a speaker your monitoring does not have.</li><li><p>The Album Desk does the same. Only the picture changes: your mix and the channel order of your exports do not.</p></li></ul>
+<h3>Changed: plug-ins on the Desk</h3>
+<ul><li><strong>Click</strong> selects a plug-in. <strong>Double-click</strong> or Cmd-click opens it. Shift-click selects several, and <strong>Delete</strong> removes them.</li><li><p>On the Master Bus, Delete asks first, because Undo cannot bring those plug-ins back.</p></li></ul>
+<h3>New: Desk Events together</h3>
+<ul><li>Shift-click several, or right-click and choose <strong>Select All in Row</strong> or <strong>Select All</strong>. Copy, Cut, Delete and Paste then take all of them, keeping their rows and spacing.</li><li>Cmd-V pastes what you copied last: Desk Events or audio.</li><li><p><strong>Zoom to Desk Event</strong> and <strong>Bypass All</strong> are in the right-click menu.</p></li></ul>
+<h3>Fixed</h3>
+<ul><li>An ADM with objects parked at the wide speakers could open without Lw and Rw, in 7.1.6 instead of 9.1.6. <strong>Import the ADM again</strong> to correct an EDL you already made.</li><li><p>Some plug-ins, such as Wholegrain's Quartet, could open an empty window.</p></li></ul>
+<h3>Good to know: listening on fewer speakers</h3>
+<p>When your Monitor has fewer speakers than the mix, soundBlade folds the mix down so that you still hear all of its main channels. The LFE is left out when the Monitor has none.</p>
+<ul><li>5.1 to stereo follows a published standard, ITU-R BS.775.</li><li>For anything else, such as 9.1.6 to 5.1, a speaker you have plays its own channel. A speaker you do not have goes to the two nearest, at its own height if there are any.</li><li><p>This is <strong>not Dolby's own downmix</strong>, and we have not compared the two yet. To approve a Dolby 5.1 or stereo, listen to a re-render from the Dolby Atmos Renderer.</p></li></ul>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Do the Desk's columns and gold numbers match your room? Tell us your layout and preset if they do not.</li><li>If you have the Dolby Atmos Renderer, compare its 5.1 re-render with soundBlade's Monitor set to 5.1, on the same ADM. What do you hear differently?</li><li>Would you want soundBlade's folds to match Dolby's, or stay as they are?</li><li><p>Does any plug-in still open an empty window? Tell us which one, and whether it was an Audio Unit or a VST3.</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-219"><h2>1.1.219 <span class="date">2026-12-29</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Plug-in windows can be resized again. AutoSpace, linked Desk plug-ins and the OL light are fixed. Everything in 1.1.217 is included, and everything that was planned for 1.1.218, which was not released.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Plug-in windows can be resized again. AutoSpace, linked Desk plug-ins and the OL light are fixed. Everything in 1.1.217 is included, and everything that was planned for 1.1.218, which was not released.</p><h3>New in the Desk: more track strips</h3>
 <p>The Desk showed eight track strips at most. There are now two ways to see more:</p>
 <ul><li><strong>Drag the left or right edge</strong> of the Desk window. Strips are added one at a time, up to every track or the width of your screen. The meters, plug-ins and Main fader keep their size.</li><li><p><strong>Put the strips in their own window.</strong> Click the small arrow button beside <strong>Tracks</strong>. You can drag that window wider or taller. Close it, or click the <strong>Tracks</strong> triangle in the Desk, to put the strips back.</p></li></ul>
