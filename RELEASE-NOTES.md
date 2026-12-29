@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.218](#v1-1-218)** — 2026-12-29
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Everything in 1.1.217 is included.
 - **[1.1.217](#v1-1-217)** — 2026-12-29
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Tracks can now play through another track's plug-ins, using the internal M channels. Everything in 1.1.216 is included.
 - **[1.1.216](#v1-1-216)** — 2026-12-29
@@ -436,6 +438,44 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-218"></a>
+## 1.1.218 — 2026-12-29
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Everything in 1.1.217 is included.
+
+### New in the Desk: more track strips
+
+The Desk showed eight track strips at most. There are now two ways to see more:
+
+- **Drag the left or right edge** of the Desk window. Strips are added one at a time, up to every track or the width of your
+  screen. The meters, plug-ins and Main fader keep their size.
+- **Put the strips in their own window.** Click the small arrow button beside **Tracks**. You can drag that window wider or
+  taller. Close it, or click the **Tracks** triangle in the Desk, to put the strips back.
+
+The strips start in the Desk, as before. Each EDL remembers its own width and window.
+
+### New in the Desk: fader levels at a glance
+
+- With the output faders closed, each one's level shows beside the triangle, under its own meter. The word "Faders" is gone to make room.
+- **Double-click a level to type a new one**, with the faders open or closed. Option-click a level to set 0 dB.
+- As before, the triangle turns amber when a fader or a polarity changes the export.
+- The Album Desk has the levels too.
+
+---
+
+**What we would like to hear from testers**
+
+- On a session with many tracks, do you prefer the wider Desk or the separate Tracks window?
+- If you use two screens, does the Tracks window come back where you left it?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
