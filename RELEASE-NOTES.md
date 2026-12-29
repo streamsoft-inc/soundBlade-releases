@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.219](#v1-1-219)** — 2026-12-29
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Plug-in windows can be resized again. AutoSpace, linked Desk plug-ins and the OL light are fixed. Everything in 1.1.217 is included, and everything that was planned for 1.1.218, which was not released.
 - **[1.1.218](#v1-1-218)** — 2026-12-29
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Plug-in windows can be resized again. Everything in 1.1.217 is included.
 - **[1.1.217](#v1-1-217)** — 2026-12-29
@@ -438,6 +440,67 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-219"></a>
+## 1.1.219 — 2026-12-29
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Plug-in windows can be resized again. AutoSpace, linked Desk plug-ins and the OL light are fixed. Everything in 1.1.217 is included, and everything that was planned for 1.1.218, which was not released.
+
+### New in the Desk: more track strips
+
+The Desk showed eight track strips at most. There are now two ways to see more:
+
+- **Drag the left or right edge** of the Desk window. Strips are added one at a time, up to every track or the width of your
+  screen. The meters, plug-ins and Main fader keep their size.
+- **Put the strips in their own window.** Click the small arrow button beside **Tracks**. You can drag that window wider or
+  taller. Close it, or click the **Tracks** triangle in the Desk, to put the strips back.
+
+The strips start in the Desk, as before. Each EDL remembers its own width and window.
+
+### New in the Desk: fader levels at a glance
+
+- With the output faders closed, each one's level shows beside the triangle, under its own meter. The word "Faders" is gone to make room.
+- **Double-click a level to type a new one**, with the faders open or closed. Option-click a level to set 0 dB.
+- As before, the triangle turns amber when a fader or a polarity changes the export.
+- The Album Desk has the levels too.
+
+### Fixed: plug-in windows can be resized
+
+- The window of many plug-ins jumped back when you dragged its edge. It now stays the size you make it.
+- Audio Units that can be resized, such as Wholegrain's Quartet, now fill the window. Others keep their own size in the middle of it.
+
+### Fixed in the Desk
+
+- **AutoSpace** switched off a track strip's own plug-ins at the start of the EDL, in playback and in exports. They now stay on
+  throughout. If you used AutoSpace in 1.1.216 or 1.1.217 on an EDL with plug-ins in the track strips, **export it again**.
+- **Linked strip plug-ins:** with a plug-in that reports a moving meter, such as gain reduction, a control you moved might not
+  reach the other plug-ins in the group while playing. It now does.
+- **OL** did not light on 16-bit and 24-bit files clipped at full scale. It now does, after 3 samples in a row as before.
+- The separate Tracks window comes back at the height you left it.
+
+### Changed: plug-ins waiting for an iLok licence
+
+- A plug-in that opens its iLok activation window during a scan is no longer treated as crashed. soundBlade waits up to 5 minutes
+  for you to answer it.
+- If it still has no licence, **Settings > Plugins** lists it as needing one. Click **Try Again** once you have the licence.
+
+---
+
+**What we would like to hear from testers**
+
+- On a session with many tracks, do you prefer the wider Desk or the separate Tracks window?
+- Drag the edge of your plug-ins' windows, in Desk Events and in the Master rows. Does any plug-in draw wrongly, or have controls
+  you cannot reach? Tell us which one and send a picture.
+- Link two compressors in the track strips and move their controls while playing. Do both follow, whichever one you move?
+- If you use two screens, does the Tracks window come back where you left it?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
