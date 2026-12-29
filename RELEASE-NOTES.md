@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.216](#v1-1-216)** — 2026-12-29
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk has been rebuilt after soundBlade HD: a strip for each track, plug-ins of its own, groups, and high-resolution output meters. Everything in 1.1.215 is included.
 - **[1.1.215](#v1-1-215)** — 2026-12-27
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release fixes four editing and mark reports from testers. Everything in 1.1.214 is included.
 - **[1.1.214](#v1-1-214)** — 2026-12-27
@@ -432,6 +434,66 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-216"></a>
+## 1.1.216 — 2026-12-29
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk has been rebuilt after soundBlade HD: a strip for each track, plug-ins of its own, groups, and high-resolution output meters. Everything in 1.1.215 is included.
+
+### New: the Desk
+
+- **Track strips.** The Desk shows a strip for each track, eight at a time: input, output, Solo, Mute, Record, Input monitor,
+  fader and meter. The **Tracks** triangle hides them.
+- **Four plug-ins on each strip**, separate from the Desk Events in the EDL.
+  - They are always on. Editing never cuts or moves them.
+  - They run after the track's Desk Events and before its fader.
+  - They are in exports and stems. **Capture** and **Export Selection and Insert** leave them out, because that audio goes back
+    through them.
+  - The track header's **P** does not mute them. Use **Bypass Strip** in the slot's menu.
+- **Plug-in groups, A to H.** Ctrl-click a slot and choose a letter, or **Link Pair** or **Link Pairs**. A control, preset or
+  bypass changed on one changes on all.
+  - Each strip keeps its own copy, so linked compressors react to their own track only. For one compressor across a pair, share
+    a Desk Event across an Edit Group.
+- **Track fader groups, a to h.** Ctrl-click a track fader. Linked faders move by the same number of dB. Ctrl-drag moves one alone.
+- **Tall output meters**, one for each output, showing the mix as it will be delivered.
+  - **OL** lights after 3 samples in a row at full scale, separately for each output, and stays lit until you click it.
+  - **Details** opens Meter Details: Peak, RMS and VU, the scale (down to the top 6 dB) and how fast the meters fall.
+- **MONO**, above DIM, on the Desk, the Album Desk and in the Preview. For listening only: it is never in an export.
+
+### Changed
+
+- **The output faders are folded.** Click the **Faders** triangle to open them. They are in the export even while folded, so
+  **Faders** turns amber when one is not at 0 dB or its polarity is inverted.
+- **The Desk's Monitor meters are hidden for now.** The Preview still has them.
+- **The Main fader has no level bar.** It changed color as you played and told you nothing the meters do not.
+- **A click on a Desk that is behind another window only brings it forward.** Click again to change something.
+- **A drag from one EDL to another copies.** The original stays where it was, and one Undo removes the copy. To move, use Cut and Paste.
+- **A paste from another EDL goes to the In point**, if one is set, then the Edit Point, then the playhead.
+- **Find & Set Points after a click** uses the segment's own edges. Digital black inside the segment no longer counts as an edge.
+- **New Projects:** 4 Track Source / Dest and 2 EDLs start on Stereo. A new EDL never starts on a speaker layout your room cannot play.
+- **Assign Speakers:** the BIN page can be removed, and **+ Add…** brings it back.
+
+### Fixed
+
+- Track meters no longer drop to zero for a moment while playing, on the Desk and in the EDL.
+- Save As Default in Assign Speakers no longer ticks itself.
+- The Preview no longer shows a lighter blue box where the object view was hidden.
+
+---
+
+**What we would like to hear from testers**
+
+- Link the same plug-in on two strips and move its controls: does the other follow every time? Tell us which plug-in.
+- Export with plug-ins on the strips: does it sound the same as playback?
+- Do the output meters show enough detail near full scale? If not, which Meter Details settings do you use?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
