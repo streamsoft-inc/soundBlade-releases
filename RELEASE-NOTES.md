@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.220](#v1-1-220)** — 2026-12-29
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk's outputs now stand in the order of your speakers in Assign Speakers. Desk plug-ins are selected with a click, and Desk Events can be copied and pasted together. An ADM whose wides stand still now opens in 9.1.4 or 9.1.6 where it should.
 - **[1.1.219](#v1-1-219)** — 2026-12-29
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Plug-in windows can be resized again. AutoSpace, linked Desk plug-ins and the OL light are fixed. Everything in 1.1.217 is included, and everything that was planned for 1.1.218, which was not released.
 - **[1.1.218](#v1-1-218)** — 2026-12-29
@@ -440,6 +442,65 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-220"></a>
+## 1.1.220 — 2026-12-29
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk's outputs now stand in the order of your speakers in Assign Speakers. Desk plug-ins are selected with a click, and Desk Events can be copied and pasted together. An ADM whose wides stand still now opens in 9.1.4 or 9.1.6 where it should.
+
+### Changed in the Desk: outputs in your room's order
+
+- The output meters, faders and plug-ins stand in the order of your outputs in **Assign Speakers**. In a room set to **P&E
+  Wing**, Lw and Rw come last, on 15 and 16. Left and right always stay side by side.
+- The gold number under each name is the output it plays on. It is blank for a speaker your monitoring does not have.
+- The Album Desk does the same. Only the picture changes: your mix and the channel order of your exports do not.
+
+### Changed: plug-ins on the Desk
+
+- **Click** selects a plug-in. **Double-click** or Cmd-click opens it. Shift-click selects several, and **Delete** removes them.
+- On the Master Bus, Delete asks first, because Undo cannot bring those plug-ins back.
+
+### New: Desk Events together
+
+- Shift-click several, or right-click and choose **Select All in Row** or **Select All**. Copy, Cut, Delete and Paste then
+  take all of them, keeping their rows and spacing.
+- Cmd-V pastes what you copied last: Desk Events or audio.
+- **Zoom to Desk Event** and **Bypass All** are in the right-click menu.
+
+### Fixed
+
+- An ADM with objects parked at the wide speakers could open without Lw and Rw, in 7.1.6 instead of 9.1.6. **Import the ADM
+  again** to correct an EDL you already made.
+- Some plug-ins, such as Wholegrain's Quartet, could open an empty window.
+
+### Good to know: listening on fewer speakers
+
+When your Monitor has fewer speakers than the mix, soundBlade folds the mix down so that you still hear all of its main
+channels. The LFE is left out when the Monitor has none.
+
+- 5.1 to stereo follows a published standard, ITU-R BS.775.
+- For anything else, such as 9.1.6 to 5.1, a speaker you have plays its own channel. A speaker you do not have goes to the two
+  nearest, at its own height if there are any.
+- This is **not Dolby's own downmix**, and we have not compared the two yet. To approve a Dolby 5.1 or stereo, listen to a
+  re-render from the Dolby Atmos Renderer.
+
+---
+
+**What we would like to hear from testers**
+
+- Do the Desk's columns and gold numbers match your room? Tell us your layout and preset if they do not.
+- If you have the Dolby Atmos Renderer, compare its 5.1 re-render with soundBlade's Monitor set to 5.1, on the same ADM. What
+  do you hear differently?
+- Would you want soundBlade's folds to match Dolby's, or stay as they are?
+- Does any plug-in still open an empty window? Tell us which one, and whether it was an Audio Unit or a VST3.
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
