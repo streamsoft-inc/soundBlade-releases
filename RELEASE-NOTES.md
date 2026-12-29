@@ -8,7 +8,7 @@ Every release, newest first. Each links to its full notes below.
 ## Versions
 
 - **[1.1.218](#v1-1-218)** — 2026-12-29
-  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Everything in 1.1.217 is included.
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Plug-in windows can be resized again. Everything in 1.1.217 is included.
 - **[1.1.217](#v1-1-217)** — 2026-12-29
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Tracks can now play through another track's plug-ins, using the internal M channels. Everything in 1.1.216 is included.
 - **[1.1.216](#v1-1-216)** — 2026-12-29
@@ -444,7 +444,7 @@ Every release, newest first. Each links to its full notes below.
 <a name="v1-1-218"></a>
 ## 1.1.218 — 2026-12-29
 
-Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Everything in 1.1.217 is included.
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk can show more tracks at once, and shows its fader levels without opening the faders. Plug-in windows can be resized again. Everything in 1.1.217 is included.
 
 ### New in the Desk: more track strips
 
@@ -464,11 +464,18 @@ The strips start in the Desk, as before. Each EDL remembers its own width and wi
 - As before, the triangle turns amber when a fader or a polarity changes the export.
 - The Album Desk has the levels too.
 
+### Fixed: plug-in windows can be resized
+
+- The window of many plug-ins jumped back when you dragged its edge. It now stays the size you make it.
+- Audio Units that can be resized, such as Wholegrain's Quartet, now fill the window. Others keep their own size in the middle of it.
+
 ---
 
 **What we would like to hear from testers**
 
 - On a session with many tracks, do you prefer the wider Desk or the separate Tracks window?
+- Drag the edge of your plug-ins' windows, in Desk Events and in the Master rows. Does any plug-in draw wrongly, or have controls
+  you cannot reach? Tell us which one and send a picture.
 - If you use two screens, does the Tracks window come back where you left it?
 
 ---
