@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.217](#v1-1-217)** — 2026-12-29
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Tracks can now play through another track's plug-ins, using the internal M channels. Everything in 1.1.216 is included.
 - **[1.1.216](#v1-1-216)** — 2026-12-29
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk has been rebuilt after soundBlade HD: a strip for each track, plug-ins of its own, groups, and high-resolution output meters. Everything in 1.1.215 is included.
 - **[1.1.215](#v1-1-215)** — 2026-12-27
@@ -434,6 +436,55 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-217"></a>
+## 1.1.217 — 2026-12-29
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Tracks can now play through another track's plug-ins, using the internal **M** channels. Everything in 1.1.216 is included.
+
+### New: play tracks through another track
+
+Within one EDL, send tracks to an **M** channel and hear them through the plug-ins of the track that receives it.
+
+1. Set the sending tracks' **Output** to **M1**.
+2. On the receiving track, choose **M1** in the **In** menu.
+3. Click the button under **M** until it shows **I**.
+
+- The receiving track's Desk Events, group plug-ins and Desk plug-ins all work on it. For stereo, use two receiving tracks: one on
+  **M1**, one on **M2**.
+- **I** plays the M channel all the time, and **exports include it**. The track does not need to be armed.
+- **A** plays it only while you record onto that track, and exports leave it out.
+- Soloing a sending track plays it through the receiving one.
+- An M channel that would feed back into its own track, or into its Edit Group, is greyed.
+- After you record or capture the receiving track, its button changes to **A**, so you do not hear the M channel on top of the new audio.
+
+**Not included yet.** Measure Loudness, one file per track (Mono, Export Selection and Insert), ADM and SACD cannot include an M
+channel, and say so. A DDP can, when the receiving tracks are the Destination tracks. For the others, use **EDL > Capture
+Selection** first, or set the button to **A**.
+
+### New: the Main fader shows your listening level
+
+- The Desk's Main fader has a bar for each speaker, behind its knob. They show the level going to your speakers or headphones,
+  after the fader, DIM and MONO, and turn red at full scale. The output meters still show the mix as it will be delivered.
+
+### Fixed
+
+- The Preview's headphone meters follow the outputs you chose on the BIN page of Assign Speakers. They always read outputs 1 and 2.
+
+---
+
+**What we would like to hear from testers**
+
+- Send tracks through another track's plug-ins, then export: does it sound the same as playback? Tell us which plug-ins.
+- Do the bars in the Main fader help, or get in the way?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
