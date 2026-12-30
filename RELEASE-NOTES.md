@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.221](#v1-1-221)** — 2026-12-30
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Songs dragged from one EDL to another now land where you drop them, and you can scroll to empty space after the last song. The disk image includes Sonic Mastering EQ 1.0.2.
 - **[1.1.220](#v1-1-220)** — 2026-12-29
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk's outputs now stand in the order of your speakers in Assign Speakers. Desk plug-ins are selected with a click, and Desk Events can be copied and pasted together. An ADM whose wides stand still now opens in 9.1.4 or 9.1.6 where it should.
 - **[1.1.219](#v1-1-219)** — 2026-12-29
@@ -442,6 +444,56 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-221"></a>
+## 1.1.221 — 2026-12-30
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Songs dragged from one EDL to another now land where you drop them, and you can scroll to empty space after the last song. The disk image includes Sonic Mastering EQ 1.0.2.
+
+### Fixed: dragging between EDLs
+
+- A song dragged from another EDL now **starts at the white line**, wherever you took hold of it. Before, it landed earlier by
+  as much as you had grabbed into the song, and often at 00:00.
+- With several clips selected, the first one starts at the line and the others keep their spacing.
+- If the copy would **overlap** audio already there, soundBlade names the clips and asks before copying.
+- When you drag a clip to another track in the same EDL, the line now shows where the clip will start.
+
+### New: empty space after the last song
+
+- Scroll right past the last clip for up to one window's width of empty space, at any zoom.
+- The overview bar shows that space once you scroll to it.
+
+### Fixed: Find & Set Points
+
+- After a click beyond the last clip, the command (Cmd and the backslash key) sets In at that clip's end and clears Out.
+
+### Sonic Mastering EQ 1.0.2
+
+Run **Install Sonic Mastering EQ 1.0.2 (AU, VST3).pkg** from this disk image, then restart soundBlade. The same file was in
+1.1.220, whose notes did not mention it.
+
+- Loud bursts or silent channels, which could occur while filters were adjusted or automated, are fixed.
+- Gain moves, filter changes and switching bands on or off are smooth, without clicks.
+- The EQ works from the first sample of playback, and automation plays the same live as in an export.
+- It uses less CPU, most of all with its window closed.
+- Your sessions open unchanged. With its settings held still, it sounds the same as 1.0.1.
+
+---
+
+**What we would like to hear from testers**
+
+- Drag songs from a Source EDL to a Destination EDL, holding them at the start, middle and end. Do they land at the line?
+- Is the overlap question helpful, or does it get in your way?
+- If a keyboard shortcut with Ctrl, Option and Cmd together is refused, tell us the key, the command, and what the shortcut
+  window said.
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
