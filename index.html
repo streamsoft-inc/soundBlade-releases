@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-221"><span class="v">1.1.221</span><span class="d">2026-12-30</span></a></li>
 <li><a href="#v1-1-220"><span class="v">1.1.220</span><span class="d">2026-12-29</span></a></li>
 <li><a href="#v1-1-219"><span class="v">1.1.219</span><span class="d">2026-12-29</span></a></li>
 <li><a href="#v1-1-218"><span class="v">1.1.218</span><span class="d">2026-12-29</span></a></li>
@@ -252,6 +253,20 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-221"><h2>1.1.221 <span class="date">2026-12-30</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Songs dragged from one EDL to another now land where you drop them, and you can scroll to empty space after the last song. The disk image includes Sonic Mastering EQ 1.0.2.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Songs dragged from one EDL to another now land where you drop them, and you can scroll to empty space after the last song. The disk image includes Sonic Mastering EQ 1.0.2.</p><h3>Fixed: dragging between EDLs</h3>
+<ul><li>A song dragged from another EDL now <strong>starts at the white line</strong>, wherever you took hold of it. Before, it landed earlier by as much as you had grabbed into the song, and often at 00:00.</li><li>With several clips selected, the first one starts at the line and the others keep their spacing.</li><li>If the copy would <strong>overlap</strong> audio already there, soundBlade names the clips and asks before copying.</li><li><p>When you drag a clip to another track in the same EDL, the line now shows where the clip will start.</p></li></ul>
+<h3>New: empty space after the last song</h3>
+<ul><li>Scroll right past the last clip for up to one window's width of empty space, at any zoom.</li><li><p>The overview bar shows that space once you scroll to it.</p></li></ul>
+<h3>Fixed: Find &amp; Set Points</h3>
+<ul><li><p>After a click beyond the last clip, the command (Cmd and the backslash key) sets In at that clip's end and clears Out.</p></li></ul>
+<h3>Sonic Mastering EQ 1.0.2</h3>
+<p>Run <strong>Install Sonic Mastering EQ 1.0.2 (AU, VST3).pkg</strong> from this disk image, then restart soundBlade. The same file was in 1.1.220, whose notes did not mention it.</p>
+<ul><li>Loud bursts or silent channels, which could occur while filters were adjusted or automated, are fixed.</li><li>Gain moves, filter changes and switching bands on or off are smooth, without clicks.</li><li>The EQ works from the first sample of playback, and automation plays the same live as in an export.</li><li>It uses less CPU, most of all with its window closed.</li><li><p>Your sessions open unchanged. With its settings held still, it sounds the same as 1.0.1.</p></li></ul>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Drag songs from a Source EDL to a Destination EDL, holding them at the start, middle and end. Do they land at the line?</li><li>Is the overlap question helpful, or does it get in your way?</li><li><p>If a keyboard shortcut with Ctrl, Option and Cmd together is refused, tell us the key, the command, and what the shortcut window said.</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-220"><h2>1.1.220 <span class="date">2026-12-29</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk&#x27;s outputs now stand in the order of your speakers in Assign Speakers. Desk plug-ins are selected with a click, and Desk Events can be copied and pasted together. An ADM whose wides stand still now opens in 9.1.4 or 9.1.6 where it should.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. The Desk's outputs now stand in the order of your speakers in Assign Speakers. Desk plug-ins are selected with a click, and Desk Events can be copied and pasted together. An ADM whose wides stand still now opens in 9.1.4 or 9.1.6 where it should.</p><h3>Changed in the Desk: outputs in your room's order</h3>
 <ul><li>The output meters, faders and plug-ins stand in the order of your outputs in <strong>Assign Speakers</strong>. In a room set to <strong>P&amp;E Wing</strong>, Lw and Rw come last, on 15 and 16. Left and right always stay side by side.</li><li>The gold number under each name is the output it plays on. It is blank for a speaker your monitoring does not have.</li><li><p>The Album Desk does the same. Only the picture changes: your mix and the channel order of your exports do not.</p></li></ul>
 <h3>Changed: plug-ins on the Desk</h3>
