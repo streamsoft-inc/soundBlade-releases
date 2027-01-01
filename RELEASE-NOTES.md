@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.222](#v1-1-222)** — 2027-01-01
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. soundBlade opens DSDIFF files, plain or DST compressed, with their track markers. The green X boxes now choose exactly which tracks an edit changes, and Undo brings back a deleted Desk plug-in. Everything in 1.1.221 is included.
 - **[1.1.221](#v1-1-221)** — 2026-12-30
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Songs dragged from one EDL to another now land where you drop them, and you can scroll to empty space after the last song. The disk image includes Sonic Mastering EQ 1.0.2.
 - **[1.1.220](#v1-1-220)** — 2026-12-29
@@ -444,6 +446,58 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-222"></a>
+## 1.1.222 — 2027-01-01
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. soundBlade opens DSDIFF files, plain or DST compressed, with their track markers. The green X boxes now choose exactly which tracks an edit changes, and Undo brings back a deleted Desk plug-in. Everything in 1.1.221 is included.
+
+### New: DSDIFF files (.dff)
+
+- Open a **DSDIFF** in the Preview or drag it into an EDL. Plain DSD and **DST** compressed files (DSD64) both work, and play
+  converted to PCM, as DSF files do.
+- The **track markers** in an Edited Master come with it: as tracks under the file in the Preview, and as marks in an EDL.
+- The file's title fills an empty album title, unless it is only the name of one of the tracks.
+- **Measure** checks the SACD peak limit of a DSD64 DSDIFF.
+- **Export SACD Image** accepts DSDIFF clips as well as DSF.
+- **Play DSD as DoP** covers stereo and mono DSDIFF files in the Preview. We have not yet tried a DSDIFF on a DSD DAC.
+
+### Changed: the green X boxes choose the tracks
+
+With **Application Settings > Editing Tools > Edit Group Selection Menu** unticked, every track in the active EDL shows an **X** box.
+
+- **Edits change every green track, and only those**, whatever their Edit Groups. Before, green meant "this track only".
+- With no track green, edits follow the Edit Groups.
+- Paste puts the copied tracks on the green ones, from the top. If more tracks were copied than are green, soundBlade tells you
+  and pastes nothing.
+
+### Changed: Desk plug-ins on the Master Bus
+
+- **Undo brings back a deleted plug-in**, with its settings. Delete no longer asks first.
+- Delete in the Ctrl-click menu now removes the plug-in completely. Before, parts of it could keep playing.
+
+### New and changed
+
+- A track named for a speaker takes the new speaker's name when you change its output. Tracks already named wrongly in an older
+  EDL are corrected when you choose their output again.
+- **Show Tooltips**, in Application Settings > General, turns the pop-up explanations off.
+- Waveforms of DSF files are drawn much faster, most of all while nothing is playing.
+
+---
+
+**What we would like to hear from testers**
+
+- Open a DSDIFF Edited Master: are all the tracks there, with the right names, and do they start in the right place?
+- If you have a DSD DAC, does a DSDIFF play through it as DoP?
+- Tick two or three X boxes and edit: did only those tracks change?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
