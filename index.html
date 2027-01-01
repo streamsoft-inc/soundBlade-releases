@@ -54,6 +54,7 @@
 <header><h1>soundBlade Mastering — Release Notes</h1><p class="nda">soundBlade Mastering Beta. An NDA must be signed to use this software.</p></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-1-222"><span class="v">1.1.222</span><span class="d">2027-01-01</span></a></li>
 <li><a href="#v1-1-221"><span class="v">1.1.221</span><span class="d">2026-12-30</span></a></li>
 <li><a href="#v1-1-220"><span class="v">1.1.220</span><span class="d">2026-12-29</span></a></li>
 <li><a href="#v1-1-219"><span class="v">1.1.219</span><span class="d">2026-12-29</span></a></li>
@@ -253,6 +254,20 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-1-222"><h2>1.1.222 <span class="date">2027-01-01</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. soundBlade opens DSDIFF files, plain or DST compressed, with their track markers. The green X boxes now choose exactly which tracks an edit changes, and Undo brings back a deleted Desk plug-in. Everything in 1.1.221 is included.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. soundBlade opens DSDIFF files, plain or DST compressed, with their track markers. The green X boxes now choose exactly which tracks an edit changes, and Undo brings back a deleted Desk plug-in. Everything in 1.1.221 is included.</p><h3>New: DSDIFF files (.dff)</h3>
+<ul><li>Open a <strong>DSDIFF</strong> in the Preview or drag it into an EDL. Plain DSD and <strong>DST</strong> compressed files (DSD64) both work, and play converted to PCM, as DSF files do.</li><li>The <strong>track markers</strong> in an Edited Master come with it: as tracks under the file in the Preview, and as marks in an EDL.</li><li>The file's title fills an empty album title, unless it is only the name of one of the tracks.</li><li><strong>Measure</strong> checks the SACD peak limit of a DSD64 DSDIFF.</li><li><strong>Export SACD Image</strong> accepts DSDIFF clips as well as DSF.</li><li><p><strong>Play DSD as DoP</strong> covers stereo and mono DSDIFF files in the Preview. We have not yet tried a DSDIFF on a DSD DAC.</p></li></ul>
+<h3>Changed: the green X boxes choose the tracks</h3>
+<p>With <strong>Application Settings &gt; Editing Tools &gt; Edit Group Selection Menu</strong> unticked, every track in the active EDL shows an <strong>X</strong> box.</p>
+<ul><li><strong>Edits change every green track, and only those</strong>, whatever their Edit Groups. Before, green meant "this track only".</li><li>With no track green, edits follow the Edit Groups.</li><li><p>Paste puts the copied tracks on the green ones, from the top. If more tracks were copied than are green, soundBlade tells you and pastes nothing.</p></li></ul>
+<h3>Changed: Desk plug-ins on the Master Bus</h3>
+<ul><li><strong>Undo brings back a deleted plug-in</strong>, with its settings. Delete no longer asks first.</li><li><p>Delete in the Ctrl-click menu now removes the plug-in completely. Before, parts of it could keep playing.</p></li></ul>
+<h3>New and changed</h3>
+<ul><li>A track named for a speaker takes the new speaker's name when you change its output. Tracks already named wrongly in an older EDL are corrected when you choose their output again.</li><li><strong>Show Tooltips</strong>, in Application Settings &gt; General, turns the pop-up explanations off.</li><li><p>Waveforms of DSF files are drawn much faster, most of all while nothing is playing.</p></li></ul>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Open a DSDIFF Edited Master: are all the tracks there, with the right names, and do they start in the right place?</li><li>If you have a DSD DAC, does a DSDIFF play through it as DoP?</li><li><p>Tick two or three X boxes and edit: did only those tracks change?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-1-221"><h2>1.1.221 <span class="date">2026-12-30</span></h2><ul class="headlines"><li>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Songs dragged from one EDL to another now land where you drop them, and you can scroll to empty space after the last song. The disk image includes Sonic Mastering EQ 1.0.2.</li></ul><details><summary>Full notes</summary><p>Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Songs dragged from one EDL to another now land where you drop them, and you can scroll to empty space after the last song. The disk image includes Sonic Mastering EQ 1.0.2.</p><h3>Fixed: dragging between EDLs</h3>
 <ul><li>A song dragged from another EDL now <strong>starts at the white line</strong>, wherever you took hold of it. Before, it landed earlier by as much as you had grabbed into the song, and often at 00:00.</li><li>With several clips selected, the first one starts at the line and the others keep their spacing.</li><li>If the copy would <strong>overlap</strong> audio already there, soundBlade names the clips and asks before copying.</li><li><p>When you drag a clip to another track in the same EDL, the line now shows where the clip will start.</p></li></ul>
 <h3>New: empty space after the last song</h3>
