@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.224](#v1-1-224)** — 2027-01-02
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. You can now make an SACD image from a PCM EDL, and a DDP prints the track and Desk faders. Everything in 1.1.223 is included.
 - **[1.1.223](#v1-1-223)** — 2027-01-02
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Set the inputs or outputs of many tracks in one step, import SACD images as DSDIFF as well as DSF, and play DSD files that follow one another without a break at the join. Everything in 1.1.222 is included.
 - **[1.1.222](#v1-1-222)** — 2027-01-01
@@ -448,6 +450,68 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-224"></a>
+## 1.1.224 — 2027-01-02
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. You can now make an SACD image from a PCM EDL, and a DDP prints the track and Desk faders. Everything in 1.1.223 is included.
+
+### Please read: a DDP now includes your faders
+
+- A **DDP** (and **Burn CD**) now prints each Destination track's fader, and the Desk's faders and polarity, as you hear them.
+  Until now a DDP left all three out. Only the plug-ins were in it.
+- If you moved a fader or inverted a polarity in an EDL, **its DDP will be different from one made with an earlier version**.
+  Check the faders before you export, and compare any DDP you have already delivered.
+- Solo, Mute, DIM, MONO and the Main fader are still for listening only.
+- Stems are unchanged: they never include the faders.
+
+### New: SACD images from PCM
+
+**File > Export > Export SACD Image** has a new **Audio** choice:
+
+- **Copy DSD (bit-exact)** works as before. Your DSF or DSDIFF files go on the disc bit for bit.
+- **Convert to DSD** renders the EDL first, with its plug-ins, gain, faders and fades, then converts the result to DSD. The
+  files can be PCM or DSD, and the EDL can be at any standard rate from 44.1 to 384 kHz. It also works for a 5.1 area and for the Album View.
+
+Good to know:
+
+- **Level** at 0 dB puts 0 dBFS at 0 dB on the SACD. In an EDL, DSD files play 6 dB lower than on a disc: if all your files
+  are DSD, **+6 dB** gives them their own level back.
+- If the programme is too loud for an SACD, the export stops before converting and tells you the highest Level that fits.
+- Converting takes about half the length of the programme, or more on a slower Mac. The window shows the time and the free
+  disk space it needs.
+
+This is new, and no plant has tried a disc made this way. **Please do not send one for manufacture without checking it
+first.**
+
+### New: a check when ADMs differ
+
+- **Assemble Album > Import ADMs** compares the files first. If a song's beds or objects are on different tracks from the
+  others, it lists them and asks before it imports.
+- Exporting one ADM for the whole album also asks, when objects on the same channel have different names.
+- Nothing is moved or matched for you.
+
+### Fixed
+
+- In an Album View export, a song whose Desk had never been touched was printed without the Album Bus. It now gets it, as the
+  other songs do. **If you use the Album Bus, compare albums you have already exported.**
+
+---
+
+**What we would like to hear from testers**
+
+- Pull down one track fader and one Desk fader, export a DDP and import it again: does it match what you hear?
+- Make an SACD image from a PCM EDL with **Verify** and **Check against the Project** ticked: does it pass, and how does it sound?
+- How long did Convert to DSD take, and on which Mac?
+- Import the ADMs of an album whose songs have different beds: does the list name the right songs and tracks?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
