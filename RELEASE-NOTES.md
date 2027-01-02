@@ -7,6 +7,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.1.223](#v1-1-223)** — 2027-01-02
+  - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Set the inputs or outputs of many tracks in one step, import SACD images as DSDIFF as well as DSF, and play DSD files that follow one another without a break at the join. Everything in 1.1.222 is included.
 - **[1.1.222](#v1-1-222)** — 2027-01-01
   - Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. soundBlade opens DSDIFF files, plain or DST compressed, with their track markers. The green X boxes now choose exactly which tracks an edit changes, and Undo brings back a deleted Desk plug-in. Everything in 1.1.221 is included.
 - **[1.1.221](#v1-1-221)** — 2026-12-30
@@ -446,6 +448,57 @@ Every release, newest first. Each links to its full notes below.
   - The Mark menu generates marks from the edit
   - Plugin automation
   - The EDL Desk
+
+---
+
+<a name="v1-1-223"></a>
+## 1.1.223 — 2027-01-02
+
+Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. Set the inputs or outputs of many tracks in one step, import SACD images as DSDIFF as well as DSF, and play DSD files that follow one another without a break at the join. Everything in 1.1.222 is included.
+
+### New: Auto-Increment for track inputs and outputs
+
+- Choose the first track's input, then click **In** again and pick **Auto-Increment** and how many tracks. The tracks below
+  take the next inputs in order. On a track with No Input it starts from Input 1.
+- The **output** menu has it too, and so do the track strips on the Desk.
+- To set only some tracks, select them and **Ctrl-click In** on the first. They count up from the input you choose. Outputs
+  already worked this way.
+
+### Changed: SACD and DSD
+
+- **Import SACD Image** now writes the **Format** you choose: DSF, DSDIFF, or DSDIFF with the DST kept. Before, Import always
+  wrote DSF.
+- **Open as EDLs when done** works with DSDIFF files as well as DSF.
+- **DSD files that meet in an EDL** are read across the join, in playback and in exports, so files cut from one recording
+  should play on without a click. Files that were converted to DSD separately can still click where they meet.
+- The Desk shows **DSD > PCM** while an EDL holds DSD files. An EDL always plays DSD converted to PCM, so edits, gain and
+  plug-ins work on it. To send DSD to a DSD DAC as DoP, play the file in the Preview.
+
+### Changed: Import DDP Image
+
+- The disc's **UPC/EAN** is kept when the DDP has no album title, and 12-digit UPCs are read.
+- An image named **cover**, **folder** or **front** in the DDP's folder becomes the album artwork.
+
+### Fixed
+
+- **Track names in older EDLs**: a track named for one speaker but sent to another is renamed for the speaker it plays on, once,
+  when the EDL opens. The EDL then shows as changed. Names you typed yourself are kept.
+- A possible crash when clicking **add-your-own** in the name tags after closing a Project window.
+
+---
+
+**What we would like to hear from testers**
+
+- Set 16 inputs with Auto-Increment: does each track record from the right one?
+- Import an SACD image as DSDIFF: does it open with the right tracks, names and start times?
+- Put DSD tracks cut from one recording end to end in an EDL: do you hear anything at the joins?
+- Import a DDP: are the UPC and the artwork there in Mark Info?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
